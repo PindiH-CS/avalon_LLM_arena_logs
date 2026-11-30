@@ -1,0 +1,176 @@
+condition,game_id,phase,mission,proposal,order,seat,role,type,to_seat,text
+bot_chat,00000,game,1,1,1,2,Percival,speak,,"Early game, little info. I'd suggest a team without 3 or 4 for now, so we can compare later. Seat 1, maybe you and me or you and 5?"
+bot_chat,00000,game,1,1,2,3,Morgana,speak,,"Fine with excluding me for now, no info yet. Seat 1, I'd go with the 1 and 2 pairing or 1 and 5. Leader's own inclusion is reasonable. Let's see how it goes and judge from results."
+bot_chat,00000,game,1,1,3,4,Merlin,speak,,"No info yet. I'd lean toward 2 and 5 for the first team, so the leader isn't forced onto it and we get a clean read from two different seats. Seat 1, does that work for you?"
+bot_chat,00000,game,1,1,4,5,Loyal,speak,,"Happy to go on a team if Seat 1 wants me. I'm a plain Loyal Servant with no info. Seat 1, 1 and 2, or 2 and 5, both seem fine to me. We'll judge by the mission result and the votes."
+bot_chat,00000,game,1,1,5,1,Assassin,pass,,
+bot_chat,00000,game,2,1,1,3,Morgana,pass,,
+bot_chat,00000,game,2,1,2,4,Merlin,speak,,"Mission 1 passed clean, so 1 and 2 look okay. Seat 2, I'd suggest a team of 2, 5 and me. That keeps it to players with no fail so far plus two new seats. I'm a plain good player."
+bot_chat,00000,game,2,1,3,5,Loyal,speak,,"I'm fine with 2, 4 and me. I know I'm good, so I'm happy to be on it. Seat 2, your call."
+bot_chat,00000,game,2,1,4,1,Assassin,pass,,
+bot_chat,00000,game,2,1,5,2,Percival,pass,,
+bot_chat,00000,game,2,2,1,4,Merlin,speak,,"I rejected because that team had three seats from the same cluster and no fresh eyes. Seat 3, I'd suggest 2, 5 and me, or 4, 5 and you. Either way, include 5 and me."
+bot_chat,00000,game,2,2,2,5,Loyal,speak,,"Since I know I'm good, any team with me in it has at most one unknown evil slot to worry about. I'd back 3, 4 and 5 or 2, 4 and 5. Seat 3, which do you prefer?"
+bot_chat,00000,game,2,2,3,5,Loyal,ask,3,
+bot_chat,00000,game,2,2,4,3,Morgana,answer,5,"I'll likely go 3, 4 and 5 or 2, 4 and 5. Seat 1 rejected a team they were on, which is odd, but I'll let results talk. I'm good-leaning toward a team with fresh eyes."
+bot_chat,00000,game,2,2,5,1,Assassin,pass,,
+bot_chat,00000,game,2,2,6,2,Percival,pass,,
+bot_chat,00000,game,2,2,7,3,Morgana,pass,,
+bot_chat,00000,game,3,1,1,5,Loyal,speak,,"One of 3 or 4 is evil, since I'm good and the fail came from our team. Seat 4, I'd suggest a team without 3 or 4. 2 and 5 works for me. Seat 2 rejected the failed team, which fits."
+bot_chat,00000,game,3,1,2,1,Assassin,pass,,
+bot_chat,00000,game,3,1,3,2,Percival,speak,,"I'm good. I know one of 3/4 is evil, and the other evil is 1 or 5. Seat 4, I'd take me plus Seat 1: mission 1 was clean with us. If it fails, 1 is evil and 5 is clear. Seat 1, are you ok with that?"
+bot_chat,00000,game,3,1,4,2,Percival,ask,1,
+bot_chat,00000,game,3,1,5,1,Assassin,answer,2,No comment.
+bot_chat,00000,game,3,1,6,3,Morgana,speak,,"I'm good, and I played success. So the evil on that team is 4 or 5, and 5 is the one pushing hard to be cleared. Seat 4 rejected my team only after I picked it. Seat 4, don't lead with yourself. Seat 2's idea of 1 and 2 is a fair test, so I'd back it."
+bot_chat,00000,game,3,1,7,4,Merlin,speak,,"I'm good, and I played success. The fail came from 3, since 5 and I are the other two. I'll go with 2 and 5 for this one. Seat 2's reasoning on 3/4 holds up, but I'm clean."
+bot_chat,00000,game,4,1,1,1,Assassin,pass,,
+bot_chat,00000,game,4,1,2,2,Percival,speak,,"Mission 3 with 2 and 5 passed, so I think 5 is clean, which leaves Seat 1 as the likely second evil. Seat 4 rejected the failed team and 3 proposed it, so I lean 3 is the evil one. Seat 5, I'd propose 2, 4 and 5."
+bot_chat,00000,game,4,1,3,3,Morgana,speak,,"I'm good and I know it, so I'm happy to be tested again. Seat 2 pushing a team of only 2, 4, 5 is convenient. Seat 5, I'd take me, 2 and you. If it fails, the evil is clearly 2 or 5 since I'm clean, and we'll know."
+bot_chat,00000,game,4,1,4,4,Merlin,speak,,"I back Seat 2's idea: 2, 4 and 5. Missions 1 and 3 were clean with 2 and 5 on them, and the only fail came with 3 on the team. Seat 5, I'd go with that."
+bot_chat,00000,game,4,1,5,5,Loyal,speak,,"Seats 2 and 4 both rejected the team that failed, and 2 and I came back clean on mission 3. I'll propose 2, 4 and 5. If it fails, the evil is 2 or 4, and we'll know a lot more."
+bot_chat,00000,evil_talk,4,,1,3,Morgana,speak,,"I think Seat 2 is Merlin. They read us correctly: they said 3 was evil, named 1 as the other, and rejected the failed team. Seat 4 and 5 followed their lead, which looks like Percival-style behavior. Shoot 2."
+bot_chat,00000,evil_talk,4,,2,1,Assassin,pass,,
+bot_chat,00001,game,1,1,1,5,Assassin,speak,,"Early game, no info. I'd prefer a team without the leader being forced in; Seat 4, pick two you trust. I'm happy to go if needed, but let's see votes and results."
+bot_chat,00001,game,1,1,2,1,Morgana,speak,,No info yet. I'd suggest Seat 4 picks themselves plus one other; leaders usually know their own side. Let's judge by results and votes.
+bot_chat,00001,game,1,1,3,2,Loyal,pass,,
+bot_chat,00001,game,1,1,4,3,Merlin,pass,,
+bot_chat,00001,game,1,1,5,4,Percival,speak,,"No info yet. I'll take myself plus one other for a first look. Seat 2, you haven't said anything; I'm leaning toward including you. Any objection?"
+bot_chat,00001,game,2,1,1,1,Morgana,speak,,"Mission 1 passed with 2 and 4, so both look fine so far. Seat 5, I'd include me and one of 2/4 for a three-person team. Happy to go."
+bot_chat,00001,game,2,1,2,2,Loyal,pass,,
+bot_chat,00001,game,2,1,3,3,Merlin,speak,,"Mission 1 passed with 2 and 4, so I'd keep them. I'd like a team of 2, 4 and me. It has only one new person, and I know I'm good."
+bot_chat,00001,game,2,1,4,4,Percival,speak,,"I'm fine with 2, 4 and 3, or 1 instead of 3. Seat 5, you've stayed out so far; a team with you is also fine. I'd just like to see a new combination so we learn something."
+bot_chat,00001,game,2,1,5,5,Assassin,speak,,"I'll propose a new combination: me, Seat 1 and Seat 3. Mission 1 gave us a clean pair, so now we test others."
+bot_chat,00001,game,2,2,1,2,Loyal,pass,,
+bot_chat,00001,game,2,2,2,3,Merlin,speak,,"I rejected because the team had two people from the 1/5 pair. I'd rather see 2, 3 and 4 go, or one of 1 and 5 with two of the others. Seat 1, please pick a team with only one of 1 and 5."
+bot_chat,00001,game,2,2,3,4,Percival,speak,,"I agree with Seat 3's idea. Seat 1, I'd support 2, 3 and 4, or a team with me and 2 plus one other. Let's keep it small on overlap and see the result."
+bot_chat,00001,game,2,2,4,5,Assassin,speak,,"Fair enough, I'll support a team with only one of 1 and 5. Seat 1, your call; I'm fine either way."
+bot_chat,00001,game,2,2,5,1,Morgana,speak,,"Okay, I'll go with a team of 1, 2 and 3: only one of 1/5, and it mixes new people. Please approve so we get info."
+bot_chat,00001,game,3,1,1,3,Merlin,speak,,"The fail came from Seat 1, since 2 and I are good. I know I'm good, and Seat 2 seemed good to me too. Seat 2, I suggest a team of 2 and 4, or me and 4. Please keep both 1 and 5 off it."
+bot_chat,00001,game,3,1,2,4,Percival,speak,,"Seat 3 can't be sure who failed it; the fail could be any of 1, 2 or 3. I'm good, so I'll go on any team. Seat 2, who do you want with me? Seat 3's claim is just a claim."
+bot_chat,00001,game,3,1,3,4,Percival,ask,2,
+bot_chat,00001,game,3,1,4,2,Loyal,answer,4,No comment.
+bot_chat,00001,game,3,1,5,5,Assassin,speak,,"Seat 4 is right: a fail only says one of 1, 2, 3 is evil. Seat 3 can't be certain about 2. I'm good and have been on one team only, so I'd go with 4 and me, or 3 and 4 to compare. Don't just pile on Seat 1."
+bot_chat,00001,game,3,1,6,1,Morgana,speak,,"I'm good and it wasn't me. The fail is 2 or 3, and Seat 3 pushing so hard to clear 2 and blame me is suspicious. Seat 2, take 4 and 5 or one of them; keep 3 off to test."
+bot_chat,00001,game,3,1,7,2,Loyal,pass,,
+bot_chat,00001,game,4,1,1,4,Percival,speak,,"Mission 3 passed with 2 and me, and mission 1 too, so I think 2 and I are clean. Seat 3, I'd back 2, 3 and 4. Seats 1 and 5 both rejected the clean team, which looks off to me."
+bot_chat,00001,game,4,1,2,5,Assassin,speak,,"I rejected because I wanted to see another combo, not because 2 and 4 looked bad. Seat 3, the fail was in 1, 2, 3 and you were on it. I'd like a team with me to verify, e.g. 3, 4 and me."
+bot_chat,00001,game,4,1,3,1,Morgana,speak,,"2 and 4 passed twice, but that only shows they were clean then. Seat 3, you were on the failed team, so a team of 3, 5 and me lets us check who's who. If it fails, it's me or 5 or 3 with a clear field. I'll go."
+bot_chat,00001,game,4,1,4,2,Loyal,pass,,
+bot_chat,00001,game,4,1,5,3,Merlin,speak,,"Two successes so far, and both came from teams of 2 and 4, with me on one of them. I'll propose 2, 3 and 4. Please approve so we can win."
+bot_chat,00001,evil_talk,4,,1,1,Morgana,speak,,"I think Seat 3 is Merlin: flatly said ""the fail came from Seat 1"", pushed to keep both of us off teams, and led the clean team. Seat 4 defended 2 and attacked us, which could be Percival, but 3 knew too much. Shoot 3."
+bot_chat,00001,evil_talk,4,,2,5,Assassin,speak,,"Agree. Seat 3 knew Seat 1 was evil from the start and steered teams. Seat 4 looks like Percival, defending 2. Shooting 3."
+chat,00000,game,1,1,1,2,Percival,speak,,"Early game, little info. I'd prefer a team without seats 3 or 4 for now, so I'm fine with 1 and 2, or 1 and 5. Leader, include yourself."
+chat,00000,game,1,1,2,3,Morgana,speak,,"Too early to read anyone. Seat 2's suggestion of 1 and 2 seems fine to me, since the leader should be on the team. I'd rather not over-read the first round."
+chat,00000,game,1,1,3,4,Merlin,speak,,"Round one is mostly a coin flip. I'd be happy with 2 and 5, since neither has said anything odd. Leader doesn't have to include themselves. I'll approve most reasonable teams, and I'll watch how people vote."
+chat,00000,game,1,1,4,5,Loyal,speak,,"Not much info yet. I'm fine with 1 and 2, or 1 and 5 if you want me on. I'll approve reasonable teams and watch the votes and mission results."
+chat,00000,game,1,1,5,1,Assassin,speak,,"Agree with keeping it simple. I'll take myself and Seat 2 for round one, since 2 had a clear suggestion. Let's watch the mission result and votes."
+chat,00000,game,2,1,1,3,Morgana,speak,,"Mission 1 passed with 1 and 2, so both look fine for now. I'd keep 2 on the team and add two others. I'm happy to go if you want me on."
+chat,00000,game,2,1,2,4,Merlin,speak,,"I rejected last time just to be cautious, no read on anyone. For this one, I'd like a team with 2, 5 and me. Then we'd have no seat 1 or 3, and we can see what a fresh group does."
+chat,00000,game,2,1,3,5,Loyal,speak,,"I'm fine with 2, 5 and 4 or anyone else. I know I'm good, so having me on is safe from my side. Seat 2, your call."
+chat,00000,game,2,1,4,1,Assassin,pass,,
+chat,00000,game,2,1,5,2,Percival,speak,,"I'll propose myself, Seat 1 and Seat 5. Seat 1 was on a clean mission with me; Seat 5 hasn't been tested. Keeps 3 and 4 off so we can compare results."
+chat,00000,game,3,1,1,4,Merlin,speak,,"The fail came from 1, 2 or 5, so one of them is evil. 3 and I weren't on it. I know I'm good, so I'd go on this one. Seat 3, please pick me and one of 2 or 5. I'd rather not go with 1."
+chat,00000,game,3,1,2,5,Loyal,speak,,"I'm good, so the fail was from 1 or 2, and the second evil is 3 or 4. Seat 3, I'd suggest you and me. If it fails, then you are evil. Seat 4 arguing hard to go on isn't proof of anything. I'd avoid 1 and 2 for now."
+chat,00000,game,3,1,3,1,Assassin,speak,,"I'm good, and I didn't fail it, so it's 2 or 5 in my view. Seat 5 saying ""I'm good"" is just a claim. I'd rather see 3 and 4 go together, since neither has been tested. Then we learn about both."
+chat,00000,game,3,1,4,2,Percival,speak,,"I'm good, so the fail was from 1 or 5, and the other evil is 3 or 4. Every team is a gamble now. I'd take a split: me plus one of 3 or 4, so a fail points at that seat. Seat 3, I'm willing to go with you."
+chat,00000,game,3,1,5,3,Morgana,speak,,"I'm good. Seat 5 offered to go with me and said a fail would show I'm evil. I'll take that deal and propose 3 and 5. Whatever the result, it narrows things down."
+chat,00000,game,4,1,1,5,Loyal,speak,,"Mission 3 failed with me and 3, and I'm good, so Seat 3 is evil. The other evil is 1 or 2, so 4 is good too. The only team that can work is 4, 5, and one of 1 or 2. Seat 1 pushed for 3's team and 2 rejected it, so I lean toward 1 being evil. I suggest 2, 4 and 5."
+chat,00000,game,4,1,2,1,Assassin,speak,,"Mission 3 fail came from 3 or 5, so 5 saying ""3 is evil"" is self-serving. I'm good. Seat 2 and I were both on the mission 2 team, so excluding one of us proves nothing. I'd test myself instead: 1, 4 and 5. Seat 4, that team has no seat 3 on it."
+chat,00000,game,4,1,3,2,Percival,speak,,"I'm good and I rejected 3 and 5, so my read is clean. Seat 4 also rejected, so I lean 4 is good. Seat 4, I'd go with 2, 4 and 5. Seat 1 wanting 5 and 4 on a team with 1 doesn't help me narrow anything."
+chat,00000,game,4,1,4,3,Morgana,speak,,"I'm good, and I played success. Seat 5 and I were the only two on that mission, so 5 could be the evil one just as easily as me. I'd test Seat 1's idea: 1, 4 and 5. If it fails, 1 or 5 is evil. Seat 2 was also on the failed mission 2."
+chat,00000,game,4,1,5,4,Merlin,speak,,"Seat 5's logic holds up for me. 3 was on the last failed mission with 5, and 5's story fits. I'll propose 2, 4 and 5. I know I'm good, and 1 and 3 stay off. Please approve so we can finish this."
+chat,00000,game,5,1,1,1,Assassin,speak,,"Mission 4 team was clean, so the evil pair is within 1, 3 and whoever else. I'm good, and I'll say it plainly. Seat 5, put me on this one with two of the proven seats. If it fails, blame me."
+chat,00000,game,5,1,2,2,Percival,speak,,"Mission 4 was clean with 2, 4 and 5, so those three are good. The evil pair is 1 and 3. Seat 5, repeat the same team: 2, 4, 5. Anyone who wants 1 or 3 on it is asking for a fail."
+chat,00000,game,5,1,3,3,Morgana,speak,,"Careful: a clean mission 4 only shows that team had no evil on it. It doesn't prove all three are good. It does mean the evil pair is within 1, 3 and the rest. I'm good, and I'd rather see a mixed team like 1, 4 and 5 than repeat blindly. A team with only one of 1 or 3 is a real test."
+chat,00000,game,5,1,4,4,Merlin,speak,,"Same team as mission 4 again: 2, 4, 5. It was clean, so the evil pair has to be 1 and 3. Putting either of them on this final mission just gives them a free fail. Seat 5, please repeat it."
+chat,00000,game,5,1,5,5,Loyal,speak,,"Mission 4 was clean with 2, 4 and 5. I'm good, and mission 3 shows 3 is evil. Mission 4 shows 2 and 4 are clean, so 1 is the other evil. I'm proposing 2, 4 and 5 again."
+chat,00000,evil_talk,5,,1,3,Morgana,speak,,"My read is Seat 4. They rejected our mission 1 team, and they kept asking for teams with no 1 or 3 from the start. Seat 2 happily proposed a team with you on it, so 2 doesn't look like Merlin. Seat 5 looks like Percival, since they were sure about me. Shoot 4."
+chat,00000,evil_talk,5,,2,1,Assassin,speak,,Agree. Seat 4 avoided both of us from the start and rejected mission 1. That fits Merlin best. I'll shoot 4.
+chat,00001,game,1,1,1,5,Assassin,speak,,"No info yet, so let's keep it simple. Seat 4, pick a team you trust and I'll judge by how the mission goes. I'm happy to go if needed."
+chat,00001,game,1,1,2,1,Morgana,speak,,"Agree, no info yet. Seat 4, just pick two you're comfortable with. I'd rather not lean on early reads. Let's see how the first mission goes."
+chat,00001,game,1,1,3,2,Loyal,pass,,
+chat,00001,game,1,1,4,3,Merlin,pass,,
+chat,00001,game,1,1,5,4,Percival,speak,,"I'll propose myself and Seat 2. I know I'm good, and Seat 2 hasn't said anything yet, so this gives us a fresh read. Let's see how it goes."
+chat,00001,game,2,1,1,1,Morgana,pass,,
+chat,00001,game,2,1,2,2,Loyal,speak,,"Mission 1 was clean with me and Seat 4, so I know I'm good, and Seat 4 is likely good too. Seat 5, I'd suggest a team with me and Seat 4 plus one more. Then we can test someone new."
+chat,00001,game,2,1,3,3,Merlin,speak,,"Seat 2's idea sounds reasonable to me. Seats 2 and 4 were clean on mission 1, so I'd keep them and add one more. I'm happy to be the third."
+chat,00001,game,2,1,4,4,Percival,speak,,"Fine with me and Seat 2 going again. For the third, I'd rather test someone new than double up. Seat 5 is leader, so maybe Seat 5 joins? Seats 1 and 3 haven't been tested yet either."
+chat,00001,game,2,1,5,5,Assassin,speak,,"I'll take the suggestion: Seats 2, 4 and me. Clean team last time, and I'll put myself on the line too."
+chat,00001,game,3,1,1,2,Loyal,speak,,"The fail came from Seat 4 or 5, since I'm good. Seat 4 voted reject and was clean on mission 1, so I lean Seat 5 is evil. Seat 1, I'd suggest me and Seat 3. Neither of us was on the failed team. Keep 4 and 5 off for now."
+chat,00001,game,3,1,2,3,Merlin,speak,,"I agree with Seat 2's logic. The fail came from Seat 4 or 5, and I'm good, so 2 and 3 is a safe pair. Seat 1, please send 2 and 3."
+chat,00001,game,3,1,3,4,Percival,speak,,"I'm good, so the fail was 2 or 5, and Seat 2 pushing to keep me off is suspicious. Seat 2 and 3 as a pair is riskier than it looks. Seat 1, I suggest me plus yourself. I know I'm good, and then we learn about you."
+chat,00001,game,3,1,4,5,Assassin,speak,,"I'm good, and I played success. So the fail was 2 or 4. Seat 2 and 4 both pushed hard to blame the other, and one of them is lying. Seat 1, sending one of them with a new face like you or 3 splits the info. I'd avoid sending 2 and 4 together."
+chat,00001,game,3,1,5,1,Morgana,speak,,"I'll split the info: I'll take myself and Seat 3. I know I'm good, and I'd rather be on the line than hide. Seats 2 and 4 are in conflict, so keeping them apart from each other's claims helps. Please approve."
+chat,00001,game,3,2,1,3,Merlin,speak,,"Seats 1 and 5 were the only approvals on a team that put Seat 1 on the mission. I'd like to see Seats 2, 3 and 4 on teams together. Seat 2, I suggest you and me, or you and Seat 4. Either is fine with me."
+chat,00001,game,3,2,2,4,Percival,speak,,"Seat 2, take me and you. I know I'm good, so any fail points straight at you, and a clean result clears you. That settles the 2-versus-5 question either way."
+chat,00001,game,3,2,3,5,Assassin,speak,,Seat 4's offer is fair: 2 and 4 together means a fail clears up the conflict. I'd support that.
+chat,00001,game,3,2,4,1,Morgana,pass,,
+chat,00001,game,3,2,5,2,Loyal,speak,,"I'll take Seat 3 and me. Seats 3 and 4 both rejected the last team, while 1 and 5 approved it, so I read 3 and 4 as the likelier good pair. Please approve."
+chat,00001,game,3,3,1,4,Percival,speak,,"Seat 3, I suggest you and me. I know I'm good, so a fail would point at you. The voting pattern puts 1 and 5 together on the last two votes, and I'd like to see a team without them. Please approve."
+chat,00001,game,3,3,2,5,Assassin,speak,,"I rejected 2 and 3 because it kept the 2-vs-4 question unresolved. Seat 3, I'd rather see 2 and 4 on a team together, or one of them with you. Whichever you pick, I'll judge by the result."
+chat,00001,game,3,3,3,1,Morgana,speak,,"I'd like 2 and 4 together too. A fail there clears things up, and one of them must be evil by their own claims. Seat 3, send 2 and 4."
+chat,00001,game,3,3,4,2,Loyal,speak,,"Seats 1 and 5 have rejected every team without them and keep pushing 2 and 4 together. I read 1 and 5 as the evil pair. Seat 3, I'm fine with 3 and 4, or 2 and 4. Just keep 1 and 5 off, and I'll approve."
+chat,00001,game,3,3,5,3,Merlin,speak,,"I'll send Seats 2 and 4. Both of you have offered to go together, and the result will settle it. Please approve."
+chat,00001,game,4,1,1,5,Assassin,speak,,"Mission 3 clean means 2 and 4 were both good, and so the mission 2 fail was mine to explain. I'm not the one who failed it, so someone's lying. Seat 4, pick a team and I'll judge by the votes and the result."
+chat,00001,game,4,1,2,1,Morgana,pass,,
+chat,00001,game,4,1,3,2,Loyal,speak,,"Mission 3 was clean, so 4 and I are good. The mission 2 fail came from Seat 5, since it was only 2, 4 and 5. Seat 4, take me, you and Seat 3. Seat 3 rejected the 1-and-3 team and has voted with us, so 3 looks good. Keep 5 off."
+chat,00001,game,4,1,4,3,Merlin,speak,,"I agree with Seat 2. The mission 2 fail had to come from Seat 5, since 2 and 4 were just shown clean. Seat 4, please take 2, 3 and yourself, and keep 1 and 5 off."
+chat,00001,game,4,1,5,4,Percival,speak,,"Mission 3 clean clears 2 and me. The mission 2 fail came from Seat 5. I'll take 2, 3 and myself, and I'll keep 1 and 5 off. Please approve."
+chat,00001,evil_talk,4,,1,1,Morgana,speak,,"I vote Seat 4. They rejected the mission 2 team that had you on it, pointed at us as a pair, and steered every team. Seat 3 mostly echoed others, and Seat 2 approved the failed team, so 2 looks more like Percival or a servant."
+chat,00001,evil_talk,4,,2,5,Assassin,speak,,"Agree, Seat 4. They rejected my mission 2 team, kept us off every team, and named us as the pair. That's Merlin knowledge. I'll shoot 4."
+chat_advice,00000,game,1,1,1,2,Percival,pass,,
+chat_advice,00000,game,1,1,2,3,Morgana,speak,,"Early game, little info. I'd like a clean team of two; leader, pick yourself plus someone. I'll judge by results and votes."
+chat_advice,00000,game,1,1,3,4,Merlin,pass,,
+chat_advice,00000,game,1,1,4,5,Loyal,pass,,
+chat_advice,00000,game,1,1,5,1,Assassin,speak,,"No info yet, so I'll keep it simple: I'll take myself and one other for a clean first team. Happy to hear any concerns before I finalize."
+chat_advice,00000,game,2,1,1,3,Morgana,pass,,
+chat_advice,00000,game,2,1,2,4,Merlin,pass,,
+chat_advice,00000,game,2,1,3,5,Loyal,speak,,"Mission 1 passed with 1 and 2, so they're likelier clean. I'm good myself. Seat 2, I'd suggest a team with yourself, me, and one of 1 or 4. Happy to go along with it."
+chat_advice,00000,game,2,1,4,1,Assassin,pass,,
+chat_advice,00000,game,2,1,5,2,Percival,speak,,"I'll take myself, Seat 1 (who was clean on M1), and one of 3/4. One of them is Merlin and the other Morgana, so I'd rather test one. Leaning Seat 4."
+chat_advice,00000,game,3,1,1,4,Merlin,speak,,"I'm good, and I played success. So the fail came from Seat 1 or Seat 2. Neither should go on this one. Seat 3, I suggest 4 and 5, or at least keep both 1 and 2 off. Seat 5, would you go with me?"
+chat_advice,00000,game,3,1,2,4,Merlin,ask,5,
+chat_advice,00000,game,3,1,3,5,Loyal,answer,4,"I know I'm clean, so I'm willing to go. But Seat 4 could be the one who failed it, so I can't take the claim at face value. Seat 3 hasn't been on a team yet, so I'd rather see 3 and me, or 4 and me. Either way, 1 and 2 stay off."
+chat_advice,00000,game,3,1,4,5,Loyal,pass,,
+chat_advice,00000,game,3,1,5,1,Assassin,speak,,"I'm good and played success. The fail came from 2 or 4, since I know it wasn't me. Seat 4 pushing to exclude us looks self-serving. I'd rather see 3 and 5 go, or 2 and 5 to test."
+chat_advice,00000,game,3,1,6,2,Percival,speak,,"I know I'm good, so the fail was Seat 1 or Seat 4. Both should stay off this one. Seat 3, I suggest you and me, or me and 5. A mission with 2 and 3 or 5 tells us a lot."
+chat_advice,00000,game,3,1,7,3,Morgana,speak,,"I'm good. Seat 1 and 4 each claim innocence and 2 does too, so I'll take 5 and myself: the two who haven't been on a team. Result will be informative."
+chat_advice,00000,game,4,1,1,5,Loyal,speak,,"Seat 3 is evil, since I'm good and the M3 fail had to come from them. The other evil is on 1, 2 or 4, and played the M2 fail. Seat 2 called 3/4 as Merlin and Morgana, which fits Percival. I suggest 2, 4 and 5. That leaves out Seat 1 and Seat 3."
+chat_advice,00000,game,4,1,2,1,Assassin,speak,,"Seat 5 is quick to name 3 evil, but 5 was on that team too, so 5 could have failed it. I'm good. Seat 4, I'd propose 1, 4 and 2. Leaving me off just because 5 says so is a bad reason."
+chat_advice,00000,game,4,1,3,2,Percival,speak,,"Logic: M2 fail was 1 or 4, M3 fail was 3 or 5. Only two consistent evil pairs: 1+3, or 4+5. Good teams are 2,4,5 or 1,2,3. Seat 4 rejected M3, which fits knowing 3 was bad. I back 2, 4, 5. Seat 4, if you're good, propose that."
+chat_advice,00000,game,4,1,4,3,Morgana,speak,,"Seat 2's logic cuts both ways: pairs are 1+3 or 4+5. I'm good, so it's 4+5, and they'd love a team of 2,4,5 where only evil can fail. Seat 4, the safe split is 1, 2, 3 — 2's own logic says it's a good team if I'm telling the truth."
+chat_advice,00000,game,4,1,5,4,Merlin,speak,,"I'm good. Seat 2's logic holds, and I'll go with 2, 4 and 5. Seats 1 and 3 are the evil pair, and I'm keeping both off. Everyone who is good should approve."
+chat_advice,00000,game,5,1,1,1,Assassin,speak,,"M4 had 2, 4, 5 and passed, which only says none of them failed it, and an evil player could just hold back. Seat 3 and I voted reject because we knew we were good. Seat 5, a split team like 1, 2, 5 or 3, 4, 5 tests both pairs. Don't just take the pair 2 argued for."
+chat_advice,00000,game,5,1,2,2,Percival,speak,,"Same team again: 2, 4, 5. It passed clean, and the logic says 1 and 3 are the evil pair. Seat 5, please repeat it. Splitting in an evil player just gives them a free fail."
+chat_advice,00000,game,5,1,3,3,Morgana,speak,,"Seat 2 keeps repeating the same trio, which is exactly what evil would want: a team with one evil who can hold a fail for a decisive final mission. This is mission 5; test a split. Seat 5, take 3, 4, 5 or 1, 2, 5. If I'm on it and it fails, blame me freely."
+chat_advice,00000,game,5,1,4,4,Merlin,speak,,"Repeat 2, 4, 5. It passed clean last time. Seats 1 and 3 are pushing hard to get on, and that's what evil would do on the deciding mission. Seat 5, please don't put either of them on."
+chat_advice,00000,game,5,1,5,5,Loyal,speak,,"I'm going with 2, 4 and 5 again. It passed clean and I know I'm good. Seats 1 and 3 both want on for the deciding mission, which is what evil would do."
+chat_advice,00000,evil_talk,5,,1,3,Morgana,speak,,"Seat 2 is Percival (called 3/4 as Merlin/Morgana). Merlin is 4 or 5. Seat 4 alone rejected my M3 team, which knew I was evil, and also rejected nothing else. Seat 5 approved a team containing me. I say shoot Seat 4."
+chat_advice,00000,evil_talk,5,,2,1,Assassin,pass,,
+chat_advice,00001,game,1,1,1,5,Assassin,speak,,"First round, no info. I'd like a team without too much guessing; Seat 4, pick yourself plus one other. I'll go along with reasonable teams."
+chat_advice,00001,game,1,1,2,1,Morgana,speak,,"Agree with Seat 5, no info yet. Seat 4, propose yourself plus one other and we'll see how the mission goes. I'm fine with most teams this round."
+chat_advice,00001,game,1,1,3,2,Loyal,speak,,"No info yet. Seat 4, I'm fine with you picking yourself plus anyone. If you'd like, include me as a second; I'm a plain servant with nothing special to hide."
+chat_advice,00001,game,1,1,4,3,Merlin,pass,,
+chat_advice,00001,game,1,1,5,4,Percival,pass,,
+chat_advice,00001,game,2,1,1,1,Morgana,speak,,"Mission 1 passed clean, so 2 and 4 look fine for now. Seat 5, I'd include me and one of the mission-1 pair, so we can keep building info. I'm happy to go."
+chat_advice,00001,game,2,1,2,2,Loyal,speak,,"I know I'm good, so I'd like to be on the team. Seat 5, consider me plus Seat 4 (who was on the clean mission) and one of 1 or 3 to gather info."
+chat_advice,00001,game,2,1,3,3,Merlin,speak,,"I'd like to be on this team since I know I'm good. Seats 2, 3 and 4 would be a fine team, since 2 and 4 already passed clean. I'd rather not send both 1 and 5 together."
+chat_advice,00001,game,2,1,4,4,Percival,pass,,
+chat_advice,00001,game,2,1,5,5,Assassin,pass,,
+chat_advice,00001,game,3,1,1,2,Loyal,speak,,"The fail came from Seat 3 or 5, since I'm good. Seat 1, please send me and Seat 4: we already passed together and neither of us was on the failed team apart from me. Keep 3 and 5 off."
+chat_advice,00001,game,3,1,2,3,Merlin,speak,,"I played success, so the fail came from Seat 2 or Seat 5. Seat 2 was on that team too, so that claim doesn't clear anyone. I'd keep 5 off. Seat 1, I'd suggest 3 and 4, or 2 and 4. Either way, keep 5 off this mission."
+chat_advice,00001,game,3,1,3,4,Percival,speak,,"Seat 3 and 5 voted differently from 1,2 on last team; I rejected it too. I'd like to be on this one. Seat 1, I'd go 3 and 4. Seat 5 stays off for now."
+chat_advice,00001,game,3,1,4,5,Assassin,speak,,I played success. Fail was 2 or 3 as much as me. Note 2 pushing a 2+4 pair again is self-serving. I'd test someone new: 3 and 4 is fine by me.
+chat_advice,00001,game,3,1,5,1,Morgana,speak,,"I'm good, and I'll put myself on this one so I can vouch for the result. I plan to propose me and Seat 4. Seat 4 rejected the last team and 3 did too, so they look the most consistent. Seat 2 and 3 accuse each other, so they stay off for now."
+chat_advice,00001,game,3,2,1,3,Merlin,speak,,"Seats 1 and 5 were the only approvals last time, which is worth noting. Seat 2, I'd go with you and 4, or 3 and 4. I know I'm good. Whatever we pick, keep 1 and 5 off."
+chat_advice,00001,game,3,2,2,4,Percival,speak,,"Seat 2, I'd go 3 and 4 or 2 and 4 — I'm happy to be on either. 1 and 5 approved the last one together, so I'd keep them off."
+chat_advice,00001,game,3,2,3,5,Assassin,pass,,
+chat_advice,00001,game,3,2,4,1,Morgana,speak,,"I approved because I'm good and wanted to be on it, nothing more. Since 3 and 4 both keep pushing the same pairs, fine. Seat 2, your call. Just note that if a team with 3 and 4 fails, one of them is evil."
+chat_advice,00001,game,3,2,5,2,Loyal,speak,,"I'll propose me and Seat 4. I know I'm good, and 4 has been clean so far. If it fails, 4 is the suspect."
+chat_advice,00001,game,4,1,1,4,Percival,speak,,"Two clean missions with 2,3,4 in them. I'd propose 2, 3 and 4 — all three of us have been on clean teams. Keep 1 and 5 off."
+chat_advice,00001,game,4,1,2,5,Assassin,speak,,"Seat 3's only mission was the failed one, and 2 and 4 have been on both clean ones, so 2+4 is a tight bloc. Evil can't fail if only good go, but we can't verify 3. I'd like a mixed team: 2, 4 and me or 1, to test someone new."
+chat_advice,00001,game,4,1,3,1,Morgana,speak,,"Seat 5 has a point: the same trio keeps going, and the only fail came from the 2, 3, 5 team. Seat 3, I'd go 3, 4 and me, or 2, 4 and me. I'm good and want to be tested. A mixed team gives more information."
+chat_advice,00001,game,4,1,4,2,Loyal,speak,,"Seat 3, go 2, 3, 4. We're one success from winning, and the evil pair is almost surely 1 and 5, so sending a mixed team only gives them a chance to fail it. Keep both off."
+chat_advice,00001,game,4,1,5,3,Merlin,speak,,"I'm going with 2, 3 and 4. Two clean missions came from that group, and we're one success from winning. There's no reason to give a mixed team a chance to fail it."
+chat_advice,00001,evil_talk,4,,1,1,Morgana,speak,,"Merlin must be 3 or 4, since both rejected the 2,3,5 team and Seat 2 approved it. Seat 2 sounds like Percival, who was sure it was us. Seat 3 rejected a team he was on, which is a Merlin-like move. I lean 3, then 4. Your call."
+chat_advice,00001,evil_talk,4,,2,5,Assassin,speak,,"I lean Seat 2. They said outright the evil pair is 1 and 5, which is exactly right, and led every clean team. That's too accurate. 3 and 4 only echoed. Percival wouldn't know about me, only you. I say 2."

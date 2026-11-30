@@ -1,0 +1,10 @@
+[2026-11-30 10:56:39] preflight 11_30_sonnet_1hr: 5 players ['Merlin', 'Percival', 'Loyal', 'Assassin', 'Morgana'], model sonnet, effort default
+[2026-11-30 10:56:43]   leak test: OK (no seat saw another seat's secrets or the evil channel)
+[2026-11-30 10:56:46]   claude CLI: OK (claude-sonnet-5-5: no tools, canary hidden, 3.3 s per call)
+[2026-11-30 10:56:46] games done so far: {'chat': 0, 'chat_advice': 0, 'silent': 0, 'bot_chat': 0, 'bot_silent': 0}; 5000 to go; 2 at a time; stopping after 1 h
+[2026-11-30 11:00:08]    chat_advice game    0: evil wins (assassin_hit), 55 calls, 0 fallbacks, 3.37 min   [run so far: good 0 · evil 1]
+[2026-11-30 11:01:22]         silent game    0: evil wins (assassin_hit), 32 calls, 0 fallbacks, 1.22 min   [run so far: good 0 · evil 2]
+[2026-11-30 11:01:25]           chat game    0: evil wins (assassin_hit), 66 calls, 0 fallbacks, 4.65 min   [run so far: good 0 · evil 3]
+[2026-11-30 11:02:41]     bot_silent game    0: evil wins (assassin_hit), 34 calls, 0 fallbacks, 1.27 min   [run so far: good 0 · evil 4]
+[2026-11-30 11:03:49]       bot_chat game    0: evil wins (assassin_hit), 39 calls, 0 fallbacks, 2.45 min   [run so far: good 0 · evil 5]
+[2026-11-30 11:04:17] stopped by Ctrl+C; finished games are kept, games in progress are dropped. Rerun to continue.

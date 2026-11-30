@@ -1,0 +1,62 @@
+{
+ "schema_version": 2,
+ "run_id": "smoke_haiku_5p",
+ "status": "test",
+ "notes": "First full game: Haiku, 5 players, stateless memory.",
+ "created": "2026-11-30 01:18:00",
+ "source_commit_at_export": "b2ed155",
+ "conditions": {
+  "main": {
+   "settings": {
+    "players": 5,
+    "roles": [
+     "Merlin",
+     "Percival",
+     "Loyal",
+     "Assassin",
+     "Morgana"
+    ],
+    "model": "haiku",
+    "effort": null,
+    "framing": "neutral",
+    "chat": {
+     "on": true,
+     "max_words": 80,
+     "questions_per_round": 2,
+     "evil_talk": true
+    },
+    "bot": null,
+    "advice": false,
+    "deal_seed": 2026,
+    "memory": "stateless"
+   },
+   "weight": null,
+   "code_hashes": {
+    "claude_cli.py": "93475536fd468ee2",
+    "run.py": "7e9abf31bd6a9853",
+    "arena/__init__.py": "08a7c3626073208d",
+    "arena/bots.py": "ce0b74a8d172b087",
+    "arena/chat.py": "0bddb5a337522442",
+    "arena/engine.py": "8485d224dbb926e9",
+    "arena/leakcheck.py": "3fc95c445113f08a",
+    "arena/players.py": "dd4987cc23544bbe",
+    "arena/setup.py": "db5720e23fca882d",
+    "arena/views.py": "a5456c2f38618ce7",
+    "prompts/chat_off.md": "3ba74691eef915fb",
+    "prompts/chat_on.md": "5648fc9bdd1cb795",
+    "prompts/rules.md": "75efd905151c5155",
+    "prompts/roles/Assassin.md": "9ec7b750d6686070",
+    "prompts/roles/Isolde.md": "d09032bc8eaf3908",
+    "prompts/roles/Loyal.md": "c84f737dc5b351b2",
+    "prompts/roles/Merlin.md": "7621731df98de23d",
+    "prompts/roles/Minion.md": "18d0f4d5368d4ae7",
+    "prompts/roles/Mordred.md": "d8afbd2a5186d7bc",
+    "prompts/roles/Morgana.md": "1520ae854c12292c",
+    "prompts/roles/Oberon.md": "3fa22ea3e25279ce",
+    "prompts/roles/Percival.md": "ea9c2c8d214c5a9f",
+    "prompts/roles/Tristan.md": "c6742950d44477b7"
+   },
+   "games": 1
+  }
+ }
+}

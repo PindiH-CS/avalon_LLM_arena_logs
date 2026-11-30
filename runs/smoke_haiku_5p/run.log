@@ -1,0 +1,6 @@
+[2026-11-30 01:17:54] preflight smoke_haiku_5p: 5 players ['Merlin', 'Percival', 'Loyal', 'Assassin', 'Morgana']
+[2026-11-30 01:17:55]   leak test: OK (fake games; no seat saw another seat's secrets or the evil channel)
+[2026-11-30 01:18:00]   claude CLI: OK (claude-haiku-5-5, no tools, canary hidden, 4.8 s per call)
+[2026-11-30 01:18:00] 0 of 1 games already done; 1 to play, 1 at a time
+[2026-11-30 01:31:33] game     0: evil wins (assassin_hit), 124 calls, 0 retries, 0 fallbacks, 13.55 min
+[2026-11-30 01:31:33] finished: 1 of 1 games done

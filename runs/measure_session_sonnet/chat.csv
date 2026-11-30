@@ -1,0 +1,36 @@
+condition,game_id,phase,mission,proposal,order,seat,role,type,to_seat,text
+main,00000,game,1,1,1,2,Percival,pass,,
+main,00000,game,1,1,2,3,Morgana,speak,,"Early game, no info. I'd like a team that doesn't over-rely on anyone's claims. Seat 1, pick whoever you trust; I'm happy to go if needed, but I'll support a reasonable pair."
+main,00000,game,1,1,3,4,Merlin,speak,,"No info yet. I'd suggest a team of seats 2 and 5, or me and 2. Seat 1, whoever you pick, I'll judge by how missions go. Seat 2, any preference?"
+main,00000,game,1,1,4,5,Loyal,speak,,"I'm a plain servant with no info. Happy to go on any pair, including with Seat 1 or 3. Seat 1, your call; I'll judge by results. Seat 4, you suggested me and 2 — any reason for those two?"
+main,00000,game,1,1,5,5,Loyal,ask,4,
+main,00000,game,1,1,6,4,Merlin,answer,5,"No deep reason. Seats 2 and 5 both spoke plainly and didn't push anyone, and I'm not on the team myself, so I can watch the result. It's a guess, and I'm fine with other pairs."
+main,00000,game,1,1,7,1,Assassin,speak,,"No info yet. I'll go with a simple team: me and Seat 2. I'm a plain servant, so I'll be on the team myself to show good faith. Seat 2 hasn't said anything, so this is a chance to see how you play. Seat 2, any objection?"
+main,00000,game,1,1,8,1,Assassin,ask,2,
+main,00000,game,1,1,9,2,Percival,answer,1,No objection. I'm good and happy to go with Seat 1. Let's see how it plays out.
+main,00000,game,2,1,1,3,Morgana,speak,,"Mission 1 passed with 1 and 2, so they look fine. I'd suggest Seat 2 include themselves plus me and one of 4/5. I'm willing to go. Seat 2, who do you lean toward?"
+main,00000,game,2,1,2,4,Merlin,speak,,"I'd prefer 2, 4, 5. Seat 2 and Seat 5 both came across plainly, and I know I'm clean. Seats 1 and 3 can sit out and watch. If it succeeds, we learn a lot about who's left. Seat 2, does that work for you?"
+main,00000,game,2,1,3,5,Loyal,speak,,"I'm good and happy to go. Seat 1 and 2 passed mission 1, so including one of them is reasonable. I'm fine with 2, 4, 5 or 2, 3, 5. Seat 2, your pick."
+main,00000,game,2,1,4,1,Assassin,speak,,"I'm fine with most teams. I'd lean toward including Seat 2 since they've been on a clean mission. 2, 3, 5 or 2, 4, 5 both work for me. I'll judge by results."
+main,00000,game,2,1,5,2,Percival,speak,,"I'll propose 2, 3, 5. It splits the table so a result tells us something, and I know I'm good. Seats 1 and 4 watch this one."
+main,00000,game,3,1,1,4,Merlin,speak,,"The fail came from 2, 3 or 5. I wasn't on it, so I'm clean. Mission 1 was 1 and 2, which passed. I'd like a team of me and Seat 2 or 5, with no one from 1 or 3. Seat 3, as leader, will you take that?"
+main,00000,game,3,1,2,4,Merlin,ask,3,
+main,00000,game,3,1,3,3,Morgana,answer,4,"I'm not the one who failed it, so I won't hand the team to someone just because they ask. Seat 4 wants to be on it with no 1 or 3, which is convenient. Fail came from 2, 3 or 5 and I know it wasn't me, so it's 2 or 5. I'm leaning toward a team with Seat 1, who was on a clean mission, plus Seat 4 so we can check you."
+main,00000,game,3,1,4,5,Loyal,speak,,"I know I'm good, so the fail came from 2 or 3. Seat 3 can't clear themselves any more than Seat 2 can. I'd keep both off this one. I'd suggest 5 and 1, or 5 and 4. Seat 3, which of those would you take?"
+main,00000,game,3,1,5,5,Loyal,ask,3,
+main,00000,game,3,1,6,3,Morgana,answer,5,"Oops, I said ""it wasn't me"" — to be clear, you can't verify that, and I can't verify you. I'll take 5 and 4: both of you asked for it, and a result there tells us something. Seat 1 and Seat 2 sit out."
+main,00000,game,3,1,7,1,Assassin,speak,,"The fail was among 2, 3 or 5, so 4 is the one unchecked player. I'm happy to go with 4 to check them, or 5 and 4 if that's Seat 3's call. I'd rather not guess who failed yet."
+main,00000,game,3,1,8,2,Percival,speak,,"The fail was from 3 or 5, so I'd keep both off. I'm good, so I'd take 2 with 1 or 4. 5 and 4 together risks both evil with no info. I'd prefer 1 and 2, or 2 and 4. Seats 3 and 5 sit out."
+main,00000,game,3,1,9,3,Morgana,speak,,"I'm proposing 4 and 5. Seat 1 is right that 4 is the unchecked player. If it fails, evil is in 4 or 5 and we narrow things fast. If it passes, 2 and I are the suspects."
+main,00000,game,4,1,1,5,Loyal,speak,,"Logic: I'm good, so one evil is in {2,3} (mission 2) and one in {1,4} (mission 3). A clean team needs me plus one from each pair. Mission 1 (1+2) passed, so 1 and 2 both evil is unlikely. I suggest 5, 1, 2 or 5, 2, 4. Seat 3 is my top suspect."
+main,00000,game,4,1,2,1,Assassin,speak,,"I played success on mission 3, so the fail was Seat 4's. Seat 4 is evil. Seat 5's logic holds: I'd take 5, 1, 2 and keep 4 and 3 off. Seat 4, don't put yourself on."
+main,00000,game,4,1,3,2,Percival,speak,,"Evil is exactly one of {3,5} and one of {1,4}, and Merlin/Morgana are 3 and 4. That leaves two cases: evil is 1 and 3, or evil is 4 and 5. Seat 4 rejected both failed teams, which fits Seat 4 being Merlin. I'm good, so I propose 2, 4, 5. If it fails, 1 and 3 are cleared."
+main,00000,game,4,1,4,3,Morgana,speak,,"Seat 1 and I were both on mission 3 with Seat 4, so Seat 1's claim is unverifiable, and Seat 1 claiming 4 failed is convenient. I'm good. I'll go on any team to prove it. I'd suggest 4, 3, 2: Seat 4 can watch me, and 2 and 4 both claim good. Keep 1 and 5 off this one."
+main,00000,game,4,1,5,4,Merlin,speak,,"I played success on mission 3, so the fail was Seat 1's. Seat 1 has now accused me and is lying. I'm proposing 2, 4, 5. It matches Seat 2's logic and keeps 1 and 3 off. We can't afford another fail."
+main,00000,game,4,2,1,1,Assassin,speak,,"Seat 5, you're the one I trust most on logic. I'd take 5, 1, 2: you and 2 are consistent, and I'll go to be checked. Keep 3 and 4 off, since both were on failed missions."
+main,00000,game,4,2,2,2,Percival,speak,,"Seats 1 and 3 rejected 2,4,5, and 4 and I approved. Either evil is 1 and 3, or 4 and 5. If 4 and 5 were evil, they'd have approved that team. Seat 5, why did you reject? I'd take 2, 4, 5 again. Seat 1 is pushing to get on the team."
+main,00000,game,4,2,3,2,Percival,ask,5,
+main,00000,game,4,2,4,5,Loyal,answer,2,"I rejected because Seat 2's logic dropped himself. I'm good, so the mission 2 fail came from 2 or 3, not ""3 or 5"". Mission 1 (1 and 2) passed, so 1 and 2 are the least likely evil pair. That makes 5, 1, 2 my safest team, and I'm proposing it."
+main,00000,game,4,2,5,3,Morgana,speak,,"Seat 5's logic is sound. 5, 1, 2 includes two of the three players who were on the clean mission 1 team, and I'll back it. If it fails, we know a lot about who's evil. I'd rather test it than keep rejecting."
+main,00000,game,4,2,6,4,Merlin,speak,,"Seat 5, look at the voting. Seats 1 and 3 both want 1 on the team and both rejected 2,4,5. They also keep praising your logic, which is suspicious. If 1 is evil, 5,1,2 fails and we lose. I'd rather risk 5,2,4 than put 1 on. Please take 2, 4, 5."
+main,00000,game,4,2,7,5,Loyal,speak,,"I'm sticking with 5, 1, 2. Seat 2 and Seat 4 both want 2, 4, 5, and I don't see why I should risk that pair. If this fails, we'll know a lot. Rejecting forever just helps evil."

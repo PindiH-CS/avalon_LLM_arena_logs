@@ -1,0 +1,8 @@
+run_id,status,created,conditions,games,models,notes
+11_30_sonnet_1hr,test,2026-11-30 10:56:39,bot_chat bot_silent chat chat_advice silent,5,claude-sonnet-5-5,"Nightly mix, stateless memory; stopped by hand after 5 games."
+11_30_test_run,experiment,2026-11-30 18:55:11,bot_chat bot_silent chat chat_advice silent,59,claude-sonnet-5-5,"Nightly mix (chat, chat + estimate, silent, bot + chat, bot silent), Sonnet, 5 players, session memory."
+11_30_usage_test_sonnet,measurement,2026-11-30 11:36:31,bot_chat bot_silent chat chat_advice silent,10,claude-sonnet-5-5,"Nightly mix, session memory; 10 games used to calibrate usage (about 8% of a 5-hour limit per list-price dollar)."
+measure_session_sonnet,measurement,2026-11-30 11:14:14,main,1,claude-sonnet-5-5,Usage of session memory on deal 0 (first version).
+measure_session_sonnet_v2,measurement,2026-11-30 11:19:50,main,1,claude-sonnet-5-5,"Usage of session memory on deal 0, one answer format for every decision."
+nightly_sonnet_5p,archived,2026-11-30 01:56:17,bot_chat bot_silent chat chat_advice silent,6,claude-sonnet-5-5,"First nightly mix, stateless memory; stopped by a usage-limit bug. Superseded by session memory."
+smoke_haiku_5p,test,2026-11-30 01:18:00,main,1,claude-haiku-5-5,"First full game: Haiku, 5 players, stateless memory."

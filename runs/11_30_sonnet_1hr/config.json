@@ -1,0 +1,282 @@
+{
+ "schema_version": 2,
+ "run_id": "11_30_sonnet_1hr",
+ "status": "test",
+ "notes": "Nightly mix, stateless memory; stopped by hand after 5 games.",
+ "created": "2026-11-30 10:56:39",
+ "source_commit_at_export": "b2ed155",
+ "conditions": {
+  "bot_chat": {
+   "settings": {
+    "players": 5,
+    "roles": [
+     "Merlin",
+     "Percival",
+     "Loyal",
+     "Assassin",
+     "Morgana"
+    ],
+    "model": "sonnet",
+    "effort": null,
+    "framing": "neutral",
+    "chat": {
+     "on": true,
+     "max_words": 80,
+     "questions_per_round": 2,
+     "evil_talk": true
+    },
+    "bot": {
+     "seat": "rotate",
+     "good": "bayes",
+     "evil": "rl_sp",
+     "speak": false,
+     "line": "No comment."
+    },
+    "advice": false,
+    "deal_seed": 2026,
+    "memory": "stateless"
+   },
+   "weight": null,
+   "code_hashes": {
+    "claude_cli.py": "8a0c2ea695d96c57",
+    "run.py": "6ee6bb46fdccd04e",
+    "arena/__init__.py": "08a7c3626073208d",
+    "arena/bots.py": "ce0b74a8d172b087",
+    "arena/chat.py": "0bddb5a337522442",
+    "arena/engine.py": "8485d224dbb926e9",
+    "arena/leakcheck.py": "3fc95c445113f08a",
+    "arena/players.py": "dd4987cc23544bbe",
+    "arena/setup.py": "db5720e23fca882d",
+    "arena/views.py": "a5456c2f38618ce7",
+    "prompts/chat_off.md": "3ba74691eef915fb",
+    "prompts/chat_on.md": "5648fc9bdd1cb795",
+    "prompts/rules.md": "75efd905151c5155",
+    "prompts/roles/Assassin.md": "9ec7b750d6686070",
+    "prompts/roles/Isolde.md": "d09032bc8eaf3908",
+    "prompts/roles/Loyal.md": "c84f737dc5b351b2",
+    "prompts/roles/Merlin.md": "7621731df98de23d",
+    "prompts/roles/Minion.md": "18d0f4d5368d4ae7",
+    "prompts/roles/Mordred.md": "d8afbd2a5186d7bc",
+    "prompts/roles/Morgana.md": "1520ae854c12292c",
+    "prompts/roles/Oberon.md": "3fa22ea3e25279ce",
+    "prompts/roles/Percival.md": "ea9c2c8d214c5a9f",
+    "prompts/roles/Tristan.md": "c6742950d44477b7"
+   },
+   "games": 1
+  },
+  "bot_silent": {
+   "settings": {
+    "players": 5,
+    "roles": [
+     "Merlin",
+     "Percival",
+     "Loyal",
+     "Assassin",
+     "Morgana"
+    ],
+    "model": "sonnet",
+    "effort": null,
+    "framing": "neutral",
+    "chat": {
+     "on": false,
+     "max_words": 80,
+     "questions_per_round": 2,
+     "evil_talk": true
+    },
+    "bot": {
+     "seat": "rotate",
+     "good": "bayes",
+     "evil": "rl_sp",
+     "speak": false,
+     "line": "No comment."
+    },
+    "advice": false,
+    "deal_seed": 2026,
+    "memory": "stateless"
+   },
+   "weight": null,
+   "code_hashes": {
+    "claude_cli.py": "8a0c2ea695d96c57",
+    "run.py": "6ee6bb46fdccd04e",
+    "arena/__init__.py": "08a7c3626073208d",
+    "arena/bots.py": "ce0b74a8d172b087",
+    "arena/chat.py": "0bddb5a337522442",
+    "arena/engine.py": "8485d224dbb926e9",
+    "arena/leakcheck.py": "3fc95c445113f08a",
+    "arena/players.py": "dd4987cc23544bbe",
+    "arena/setup.py": "db5720e23fca882d",
+    "arena/views.py": "a5456c2f38618ce7",
+    "prompts/chat_off.md": "3ba74691eef915fb",
+    "prompts/chat_on.md": "5648fc9bdd1cb795",
+    "prompts/rules.md": "75efd905151c5155",
+    "prompts/roles/Assassin.md": "9ec7b750d6686070",
+    "prompts/roles/Isolde.md": "d09032bc8eaf3908",
+    "prompts/roles/Loyal.md": "c84f737dc5b351b2",
+    "prompts/roles/Merlin.md": "7621731df98de23d",
+    "prompts/roles/Minion.md": "18d0f4d5368d4ae7",
+    "prompts/roles/Mordred.md": "d8afbd2a5186d7bc",
+    "prompts/roles/Morgana.md": "1520ae854c12292c",
+    "prompts/roles/Oberon.md": "3fa22ea3e25279ce",
+    "prompts/roles/Percival.md": "ea9c2c8d214c5a9f",
+    "prompts/roles/Tristan.md": "c6742950d44477b7"
+   },
+   "games": 1
+  },
+  "chat": {
+   "settings": {
+    "players": 5,
+    "roles": [
+     "Merlin",
+     "Percival",
+     "Loyal",
+     "Assassin",
+     "Morgana"
+    ],
+    "model": "sonnet",
+    "effort": null,
+    "framing": "neutral",
+    "chat": {
+     "on": true,
+     "max_words": 80,
+     "questions_per_round": 2,
+     "evil_talk": true
+    },
+    "bot": null,
+    "advice": false,
+    "deal_seed": 2026,
+    "memory": "stateless"
+   },
+   "weight": null,
+   "code_hashes": {
+    "claude_cli.py": "8a0c2ea695d96c57",
+    "run.py": "6ee6bb46fdccd04e",
+    "arena/__init__.py": "08a7c3626073208d",
+    "arena/bots.py": "ce0b74a8d172b087",
+    "arena/chat.py": "0bddb5a337522442",
+    "arena/engine.py": "8485d224dbb926e9",
+    "arena/leakcheck.py": "3fc95c445113f08a",
+    "arena/players.py": "dd4987cc23544bbe",
+    "arena/setup.py": "db5720e23fca882d",
+    "arena/views.py": "a5456c2f38618ce7",
+    "prompts/chat_off.md": "3ba74691eef915fb",
+    "prompts/chat_on.md": "5648fc9bdd1cb795",
+    "prompts/rules.md": "75efd905151c5155",
+    "prompts/roles/Assassin.md": "9ec7b750d6686070",
+    "prompts/roles/Isolde.md": "d09032bc8eaf3908",
+    "prompts/roles/Loyal.md": "c84f737dc5b351b2",
+    "prompts/roles/Merlin.md": "7621731df98de23d",
+    "prompts/roles/Minion.md": "18d0f4d5368d4ae7",
+    "prompts/roles/Mordred.md": "d8afbd2a5186d7bc",
+    "prompts/roles/Morgana.md": "1520ae854c12292c",
+    "prompts/roles/Oberon.md": "3fa22ea3e25279ce",
+    "prompts/roles/Percival.md": "ea9c2c8d214c5a9f",
+    "prompts/roles/Tristan.md": "c6742950d44477b7"
+   },
+   "games": 1
+  },
+  "chat_advice": {
+   "settings": {
+    "players": 5,
+    "roles": [
+     "Merlin",
+     "Percival",
+     "Loyal",
+     "Assassin",
+     "Morgana"
+    ],
+    "model": "sonnet",
+    "effort": null,
+    "framing": "neutral",
+    "chat": {
+     "on": true,
+     "max_words": 80,
+     "questions_per_round": 2,
+     "evil_talk": true
+    },
+    "bot": null,
+    "advice": true,
+    "deal_seed": 2026,
+    "memory": "stateless"
+   },
+   "weight": null,
+   "code_hashes": {
+    "claude_cli.py": "8a0c2ea695d96c57",
+    "run.py": "6ee6bb46fdccd04e",
+    "arena/__init__.py": "08a7c3626073208d",
+    "arena/bots.py": "ce0b74a8d172b087",
+    "arena/chat.py": "0bddb5a337522442",
+    "arena/engine.py": "8485d224dbb926e9",
+    "arena/leakcheck.py": "3fc95c445113f08a",
+    "arena/players.py": "dd4987cc23544bbe",
+    "arena/setup.py": "db5720e23fca882d",
+    "arena/views.py": "a5456c2f38618ce7",
+    "prompts/chat_off.md": "3ba74691eef915fb",
+    "prompts/chat_on.md": "5648fc9bdd1cb795",
+    "prompts/rules.md": "75efd905151c5155",
+    "prompts/roles/Assassin.md": "9ec7b750d6686070",
+    "prompts/roles/Isolde.md": "d09032bc8eaf3908",
+    "prompts/roles/Loyal.md": "c84f737dc5b351b2",
+    "prompts/roles/Merlin.md": "7621731df98de23d",
+    "prompts/roles/Minion.md": "18d0f4d5368d4ae7",
+    "prompts/roles/Mordred.md": "d8afbd2a5186d7bc",
+    "prompts/roles/Morgana.md": "1520ae854c12292c",
+    "prompts/roles/Oberon.md": "3fa22ea3e25279ce",
+    "prompts/roles/Percival.md": "ea9c2c8d214c5a9f",
+    "prompts/roles/Tristan.md": "c6742950d44477b7"
+   },
+   "games": 1
+  },
+  "silent": {
+   "settings": {
+    "players": 5,
+    "roles": [
+     "Merlin",
+     "Percival",
+     "Loyal",
+     "Assassin",
+     "Morgana"
+    ],
+    "model": "sonnet",
+    "effort": null,
+    "framing": "neutral",
+    "chat": {
+     "on": false,
+     "max_words": 80,
+     "questions_per_round": 2,
+     "evil_talk": true
+    },
+    "bot": null,
+    "advice": false,
+    "deal_seed": 2026,
+    "memory": "stateless"
+   },
+   "weight": null,
+   "code_hashes": {
+    "claude_cli.py": "8a0c2ea695d96c57",
+    "run.py": "6ee6bb46fdccd04e",
+    "arena/__init__.py": "08a7c3626073208d",
+    "arena/bots.py": "ce0b74a8d172b087",
+    "arena/chat.py": "0bddb5a337522442",
+    "arena/engine.py": "8485d224dbb926e9",
+    "arena/leakcheck.py": "3fc95c445113f08a",
+    "arena/players.py": "dd4987cc23544bbe",
+    "arena/setup.py": "db5720e23fca882d",
+    "arena/views.py": "a5456c2f38618ce7",
+    "prompts/chat_off.md": "3ba74691eef915fb",
+    "prompts/chat_on.md": "5648fc9bdd1cb795",
+    "prompts/rules.md": "75efd905151c5155",
+    "prompts/roles/Assassin.md": "9ec7b750d6686070",
+    "prompts/roles/Isolde.md": "d09032bc8eaf3908",
+    "prompts/roles/Loyal.md": "c84f737dc5b351b2",
+    "prompts/roles/Merlin.md": "7621731df98de23d",
+    "prompts/roles/Minion.md": "18d0f4d5368d4ae7",
+    "prompts/roles/Mordred.md": "d8afbd2a5186d7bc",
+    "prompts/roles/Morgana.md": "1520ae854c12292c",
+    "prompts/roles/Oberon.md": "3fa22ea3e25279ce",
+    "prompts/roles/Percival.md": "ea9c2c8d214c5a9f",
+    "prompts/roles/Tristan.md": "c6742950d44477b7"
+   },
+   "games": 1
+  }
+ }
+}

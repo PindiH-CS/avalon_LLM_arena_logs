@@ -1,0 +1,326 @@
+{
+ "schema_version": 2,
+ "run_id": "11_30_test_run",
+ "condition": "chat_advice",
+ "game_id": "00010",
+ "deal_seed": 2026,
+ "setup": {
+  "deal_id": 10,
+  "n": 5,
+  "first_leader": 1,
+  "seats": [
+   {
+    "seat": 1,
+    "role": "Morgana",
+    "side": "evil",
+    "player": "claude-sonnet-5-5"
+   },
+   {
+    "seat": 2,
+    "role": "Loyal",
+    "side": "good",
+    "player": "claude-sonnet-5-5"
+   },
+   {
+    "seat": 3,
+    "role": "Percival",
+    "side": "good",
+    "player": "claude-sonnet-5-5"
+   },
+   {
+    "seat": 4,
+    "role": "Merlin",
+    "side": "good",
+    "player": "claude-sonnet-5-5"
+   },
+   {
+    "seat": 5,
+    "role": "Assassin",
+    "side": "evil",
+    "player": "claude-sonnet-5-5"
+   }
+  ]
+ },
+ "result": {
+  "winner": "evil",
+  "how": "assassin_hit",
+  "missions": "SSFS",
+  "assassination": {
+   "assassin": 5,
+   "target": 4,
+   "hit": true
+  }
+ },
+ "missions": [
+  {
+   "mission": 1,
+   "proposals": [
+    {
+     "proposal": 1,
+     "leader": 1,
+     "team_size": 2,
+     "chat": [
+      {
+       "seat": 2,
+       "type": "pass",
+       "text": ""
+      },
+      {
+       "seat": 3,
+       "type": "pass",
+       "text": ""
+      },
+      {
+       "seat": 4,
+       "type": "pass",
+       "text": ""
+      },
+      {
+       "seat": 5,
+       "type": "pass",
+       "text": ""
+      },
+      {
+       "seat": 1,
+       "type": "speak",
+       "text": "I'll propose myself and one other. No info yet, so I'll just pick someone. Be fair, please—I'm good."
+      }
+     ],
+     "team": [
+      1,
+      2
+     ],
+     "approve": [
+      1,
+      2,
+      3,
+      5
+     ],
+     "reject": [
+      4
+     ],
+     "approved": true
+    }
+   ],
+   "result": {
+    "team": [
+     1,
+     2
+    ],
+    "fails": 0,
+    "success": true,
+    "fail_cards_by": []
+   }
+  },
+  {
+   "mission": 2,
+   "proposals": [
+    {
+     "proposal": 1,
+     "leader": 2,
+     "team_size": 3,
+     "chat": [
+      {
+       "seat": 3,
+       "type": "pass",
+       "text": ""
+      },
+      {
+       "seat": 4,
+       "type": "speak",
+       "text": "Mission 1 passed, fine. I'd like a team without repeat members where possible. Seat 2, consider 2, 3, and me — I know I'm good, and that gives you a clean read on the result."
+      },
+      {
+       "seat": 5,
+       "type": "pass",
+       "text": ""
+      },
+      {
+       "seat": 1,
+       "type": "pass",
+       "text": ""
+      },
+      {
+       "seat": 2,
+       "type": "speak",
+       "text": "I know I'm good and mission 1 passed with me and 1. I'll take me, 3 and 4 as suggested. Let's see how it goes."
+      }
+     ],
+     "team": [
+      2,
+      3,
+      4
+     ],
+     "approve": [
+      2,
+      3,
+      4
+     ],
+     "reject": [
+      1,
+      5
+     ],
+     "approved": true
+    }
+   ],
+   "result": {
+    "team": [
+     2,
+     3,
+     4
+    ],
+    "fails": 0,
+    "success": true,
+    "fail_cards_by": []
+   }
+  },
+  {
+   "mission": 3,
+   "proposals": [
+    {
+     "proposal": 1,
+     "leader": 3,
+     "team_size": 2,
+     "chat": [
+      {
+       "seat": 4,
+       "type": "pass",
+       "text": ""
+      },
+      {
+       "seat": 5,
+       "type": "pass",
+       "text": ""
+      },
+      {
+       "seat": 1,
+       "type": "pass",
+       "text": ""
+      },
+      {
+       "seat": 2,
+       "type": "pass",
+       "text": ""
+      },
+      {
+       "seat": 3,
+       "type": "pass",
+       "text": ""
+      }
+     ],
+     "team": [
+      3,
+      5
+     ],
+     "approve": [
+      1,
+      2,
+      3,
+      5
+     ],
+     "reject": [
+      4
+     ],
+     "approved": true
+    }
+   ],
+   "result": {
+    "team": [
+     3,
+     5
+    ],
+    "fails": 1,
+    "success": false,
+    "fail_cards_by": [
+     5
+    ]
+   }
+  },
+  {
+   "mission": 4,
+   "proposals": [
+    {
+     "proposal": 1,
+     "leader": 4,
+     "team_size": 3,
+     "chat": [
+      {
+       "seat": 5,
+       "type": "speak",
+       "text": "Seat 3 and I were the fail team, so one of us is evil. I say I'm good, so I'd suspect 3. Seat 4, leave 3 off and I'd happily go with 1 or 2."
+      },
+      {
+       "seat": 1,
+       "type": "speak",
+       "text": "Seat 5 or 3 is evil, agreed. Seat 5 volunteered to skip 3, which sounds reasonable. I'm good and I'd go on this one. Seat 4, maybe 1, 2, 4 — you and 2 have been clean on the missions you joined."
+      },
+      {
+       "seat": 2,
+       "type": "speak",
+       "text": "One of 3/5 is evil, and likely one of 1/4. 3 and 4 both went on mission 2 with me and it passed. I'd suggest 2, 3, 4 again, since that team has already succeeded."
+      },
+      {
+       "seat": 3,
+       "type": "speak",
+       "text": "I'm good, so the fail came from Seat 5. Seat 5 is evil. Seat 4, please take 2, 3, 4. That team already passed once, and it leaves out 5 and 1."
+      },
+      {
+       "seat": 4,
+       "type": "speak",
+       "text": "Seat 3 and 2 make sense to me. I'll go 2, 3, 4, the team that already passed, and it leaves out 5 and 1."
+      }
+     ],
+     "team": [
+      2,
+      3,
+      4
+     ],
+     "approve": [
+      2,
+      3,
+      4
+     ],
+     "reject": [
+      1,
+      5
+     ],
+     "approved": true
+    }
+   ],
+   "result": {
+    "team": [
+     2,
+     3,
+     4
+    ],
+    "fails": 0,
+    "success": true,
+    "fail_cards_by": []
+   }
+  }
+ ],
+ "evil_talk": [
+  {
+   "seat": 1,
+   "type": "speak",
+   "text": "I say Seat 4. They rejected mission 1 (me on it) and mission 3 (you on it), the only two teams with evil, and approved the clean ones. Seat 3 was on mission 3 too, so less likely."
+  },
+  {
+   "seat": 5,
+   "type": "speak",
+   "text": "Agreed. Seat 4 rejected both evil teams, and Seat 4 was the only one to do that. I'll shoot Seat 4."
+  }
+ ],
+ "usage": {
+  "calls": 49,
+  "retries": 0,
+  "fallbacks": 0,
+  "refusals": 0,
+  "input_tokens": 224740,
+  "output_tokens": 6457,
+  "list_usd": 0.188423,
+  "minutes": 2.69,
+  "llm_seconds": 248.50000000000003,
+  "cache_read_tokens": 198650
+ }
+}

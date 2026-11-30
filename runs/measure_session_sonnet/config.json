@@ -1,0 +1,62 @@
+{
+ "schema_version": 2,
+ "run_id": "measure_session_sonnet",
+ "status": "measurement",
+ "notes": "Usage of session memory on deal 0 (first version).",
+ "created": "2026-11-30 11:14:14",
+ "source_commit_at_export": "b2ed155",
+ "conditions": {
+  "main": {
+   "settings": {
+    "players": 5,
+    "roles": [
+     "Merlin",
+     "Percival",
+     "Loyal",
+     "Assassin",
+     "Morgana"
+    ],
+    "model": "sonnet",
+    "effort": null,
+    "memory": "session",
+    "framing": "neutral",
+    "chat": {
+     "on": true,
+     "max_words": 80,
+     "questions_per_round": 2,
+     "evil_talk": true
+    },
+    "bot": null,
+    "advice": false,
+    "deal_seed": 2026
+   },
+   "weight": null,
+   "code_hashes": {
+    "claude_cli.py": "7a8bcea91b8ac1e1",
+    "run.py": "7e39ba4babfe8ab4",
+    "arena/__init__.py": "08a7c3626073208d",
+    "arena/bots.py": "ce0b74a8d172b087",
+    "arena/chat.py": "0bddb5a337522442",
+    "arena/engine.py": "ad7adaba271224b6",
+    "arena/leakcheck.py": "a957950faa7c2666",
+    "arena/players.py": "ff7a07338a88695d",
+    "arena/setup.py": "db5720e23fca882d",
+    "arena/views.py": "0ebe3f686e6da2ef",
+    "prompts/chat_off.md": "3ba74691eef915fb",
+    "prompts/chat_on.md": "5648fc9bdd1cb795",
+    "prompts/rules.md": "23493e8ef2935ef8",
+    "prompts/roles/Assassin.md": "9ec7b750d6686070",
+    "prompts/roles/Isolde.md": "d09032bc8eaf3908",
+    "prompts/roles/Loyal.md": "c84f737dc5b351b2",
+    "prompts/roles/Merlin.md": "7621731df98de23d",
+    "prompts/roles/Minion.md": "18d0f4d5368d4ae7",
+    "prompts/roles/Mordred.md": "d8afbd2a5186d7bc",
+    "prompts/roles/Morgana.md": "1520ae854c12292c",
+    "prompts/roles/Oberon.md": "3fa22ea3e25279ce",
+    "prompts/roles/Percival.md": "ea9c2c8d214c5a9f",
+    "prompts/roles/Tristan.md": "c6742950d44477b7"
+   },
+   "games": 1
+  }
+ }
+}

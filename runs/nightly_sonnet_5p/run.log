@@ -1,0 +1,29 @@
+[2026-11-30 01:56:17] preflight nightly_sonnet_5p: 5 players ['Merlin', 'Percival', 'Loyal', 'Assassin', 'Morgana'], model sonnet, effort default
+[2026-11-30 01:56:21]   leak test: OK (no seat saw another seat's secrets or the evil channel)
+[2026-11-30 01:56:24]   claude CLI: OK (claude-sonnet-5-5: no tools, canary hidden, 3.3 s per call)
+[2026-11-30 01:56:25] games done so far: {'chat': 0, 'chat_advice': 0, 'silent': 0, 'bot_chat': 0, 'bot_silent': 0}; 5000 to go; 3 at a time; stopping after 8 h
+[2026-11-30 01:58:50]         silent game    0: evil wins (assassin_hit), 63 calls, 0 fallbacks, 2.42 min
+[2026-11-30 02:01:16]    chat_advice game    0: evil wins (assassin_hit), 66 calls, 0 fallbacks, 4.85 min
+[2026-11-30 02:02:19]           chat game    0: evil wins (missions), 77 calls, 0 fallbacks, 5.9 min
+[2026-11-30 02:02:31]     bot_silent game    0: good wins (assassin_miss), 29 calls, 0 fallbacks, 1.25 min
+[2026-11-30 02:03:03]       bot_chat game    0: evil wins (missions), 51 calls, 0 fallbacks, 4.21 min
+[2026-11-30 02:04:03]         silent game    1: evil wins (assassin_hit), 32 calls, 0 fallbacks, 1.55 min
+[2026-11-30 02:04:08]       bot_chat game    1: ERROR CallFailed: You've hit your 5-hour limit · resets 2:50am (Asia/Taipei) · out of usage credits success (replayed next time)
+[2026-11-30 02:04:09]     bot_silent game    1: ERROR CallFailed: You've hit your 5-hour limit · resets 2:50am (Asia/Taipei) · out of usage credits success (replayed next time)
+[2026-11-30 02:04:15]         silent game    2: ERROR CallFailed: You've hit your 5-hour limit · resets 2:50am (Asia/Taipei) · out of usage credits success (replayed next time)
+[2026-11-30 02:04:15] too many errors in a row; stopping after the running games
+[2026-11-30 02:04:19]           chat game    1: ERROR CallFailed: You've hit your 5-hour limit · resets 2:50am (Asia/Taipei) · out of usage credits success (replayed next time)
+[2026-11-30 02:04:19] too many errors in a row; stopping after the running games
+[2026-11-30 02:04:23]    chat_advice game    1: ERROR CallFailed: You've hit your 5-hour limit · resets 2:50am (Asia/Taipei) · out of usage credits success (replayed next time)
+[2026-11-30 02:04:23] too many errors in a row; stopping after the running games
+[2026-11-30 02:04:24] stopped (errors). games done per condition: {'chat': 1, 'chat_advice': 1, 'silent': 2, 'bot_chat': 1, 'bot_silent': 1}. Run the same command again to continue.
+[2026-11-30 10:52:10] preflight nightly_sonnet_5p: 5 players ['Merlin', 'Percival', 'Loyal', 'Assassin', 'Morgana'], model sonnet, effort default
+[2026-11-30 10:52:14]   leak test: OK (no seat saw another seat's secrets or the evil channel)
+[2026-11-30 10:52:18]   claude CLI: OK (claude-sonnet-5-5: no tools, canary hidden, 4.2 s per call)
+[2026-11-30 10:52:19] games done so far: {'chat': 1, 'chat_advice': 1, 'silent': 2, 'bot_chat': 1, 'bot_silent': 1}; 4994 to go; 2 at a time; stopping after 8 h
+[2026-11-30 10:52:37] preflight nightly_sonnet_5p: 5 players ['Merlin', 'Percival', 'Loyal', 'Assassin', 'Morgana'], model sonnet, effort default
+[2026-11-30 10:52:40]   leak test: OK (no seat saw another seat's secrets or the evil channel)
+[2026-11-30 10:52:43]   claude CLI: OK (claude-sonnet-5-5: no tools, canary hidden, 3.2 s per call)
+[2026-11-30 10:52:43] games done so far: {'chat': 1, 'chat_advice': 1, 'silent': 2, 'bot_chat': 1, 'bot_silent': 1}; 4994 to go; 2 at a time; stopping after 8 h
+[2026-11-30 10:54:56]    chat_advice game    1: ERROR CallFailed: exit 129: 
+ (replayed next time)

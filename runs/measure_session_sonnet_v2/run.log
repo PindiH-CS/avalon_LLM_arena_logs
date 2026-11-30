@@ -1,0 +1,6 @@
+[2026-11-30 11:19:50] preflight measure_session_sonnet_v2: 5 players ['Merlin', 'Percival', 'Loyal', 'Assassin', 'Morgana'], model sonnet, effort default
+[2026-11-30 11:19:52]   leak test: OK (no seat saw another seat's secrets or the evil channel)
+[2026-11-30 11:19:55]   claude CLI: OK (claude-sonnet-5-5: no tools, canary hidden, 3.3 s per call)
+[2026-11-30 11:19:55] games done so far: {'measure_session_sonnet_v2': 0}; 1 to go; 1 at a time; stopping after 10 h
+[2026-11-30 11:22:56] measure_session_sonnet_v2 game    0: evil wins (assassin_hit), 61 calls, 0 fallbacks, 3.02 min   [run so far: good 0 · evil 1]
+[2026-11-30 11:22:56] all deals done. games per condition: {'measure_session_sonnet_v2': 1}. Raise deal_ids (new run_id) for more.

@@ -1,0 +1,9 @@
+{
+ "smoke_haiku_5p": {"status": "test", "notes": "First full game: Haiku, 5 players, stateless memory."},
+ "measure_session_sonnet": {"status": "measurement", "notes": "Usage of session memory on deal 0 (first version)."},
+ "measure_session_sonnet_v2": {"status": "measurement", "notes": "Usage of session memory on deal 0, one answer format for every decision."},
+ "nightly_sonnet_5p": {"status": "archived", "notes": "First nightly mix, stateless memory; stopped by a usage-limit bug. Superseded by session memory."},
+ "11_30_sonnet_1hr": {"status": "test", "notes": "Nightly mix, stateless memory; stopped by hand after 5 games."},
+ "11_30_usage_test_sonnet": {"status": "measurement", "notes": "Nightly mix, session memory; 10 games used to calibrate usage (about 8% of a 5-hour limit per list-price dollar)."},
+ "11_30_test_run": {"status": "experiment", "notes": "Nightly mix (chat, chat + estimate, silent, bot + chat, bot silent), Sonnet, 5 players, session memory."}
+}

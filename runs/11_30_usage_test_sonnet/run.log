@@ -1,0 +1,19 @@
+[2026-11-30 11:36:31] preflight 11_30_usage_test_sonnet: 5 players ['Merlin', 'Percival', 'Loyal', 'Assassin', 'Morgana'], model sonnet, effort default
+[2026-11-30 11:36:42]   leak test: OK (no seat saw another seat's secrets or the evil channel)
+[2026-11-30 11:36:47]   claude CLI: OK (claude-sonnet-5-5: no tools, canary hidden, 4.9 s per call)
+[2026-11-30 11:36:47] games done so far: {'chat': 0, 'chat_advice': 0, 'silent': 0, 'bot_chat': 0, 'bot_silent': 0}; 10 to go; 2 at a time; stopping after 1 h
+[2026-11-30 11:40:31]    chat_advice game    0: evil wins (assassin_hit), 62 calls, 0 fallbacks, 3.72 min   [run so far: good 0 · evil 1]
+[2026-11-30 11:40:43]           chat game    0: evil wins (assassin_hit), 62 calls, 0 fallbacks, 3.92 min   [run so far: good 0 · evil 2]
+[2026-11-30 11:42:05]         silent game    0: evil wins (assassin_hit), 44 calls, 0 fallbacks, 1.58 min   [run so far: good 0 · evil 3]
+[2026-11-30 11:43:08]     bot_silent game    0: evil wins (assassin_hit), 25 calls, 0 fallbacks, 1.05 min   [run so far: good 0 · evil 4]
+[2026-11-30 11:43:53]       bot_chat game    0: evil wins (assassin_hit), 47 calls, 0 fallbacks, 3.18 min   [run so far: good 0 · evil 5]
+[2026-11-30 11:45:26]         silent game    1: evil wins (assassin_hit), 39 calls, 0 fallbacks, 1.55 min   [run so far: good 0 · evil 6]
+[2026-11-30 11:46:40]    chat_advice game    1: good wins (assassin_miss), 59 calls, 0 fallbacks, 3.53 min   [run so far: good 1 · evil 6]
+[2026-11-30 11:47:59]     bot_silent game    1: good wins (assassin_miss), 31 calls, 0 fallbacks, 1.32 min   [run so far: good 2 · evil 6]
+[2026-11-30 11:48:14]       bot_chat game    1: evil wins (assassin_hit), 48 calls, 0 fallbacks, 2.79 min   [run so far: good 2 · evil 7]
+[2026-11-30 11:51:26]           chat game    1: good wins (assassin_miss), 70 calls, 0 fallbacks, 3.45 min   [run so far: good 3 · evil 7]
+[2026-11-30 11:51:26] all deals done. games per condition: {'chat': 2, 'chat_advice': 2, 'silent': 2, 'bot_chat': 2, 'bot_silent': 2}. Raise deal_ids (new run_id) for more.
+[2026-11-30 17:21:35] preflight 11_30_usage_test_sonnet: 5 players ['Merlin', 'Percival', 'Loyal', 'Assassin', 'Morgana'], model sonnet, effort default
+[2026-11-30 17:21:39]   leak test: OK (no seat saw another seat's secrets or the evil channel)
+[2026-11-30 17:21:44]   claude CLI: OK (claude-sonnet-5-5: no tools, canary hidden, 4.2 s per call)
+[2026-11-30 17:21:44] games done so far: {'chat': 2, 'chat_advice': 2, 'silent': 2, 'bot_chat': 2, 'bot_silent': 2}; 30 to go; 2 at a time; stopping after 1.5 h
