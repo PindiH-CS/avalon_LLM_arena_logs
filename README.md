@@ -13,7 +13,7 @@ The arena code lives in a separate repository (`PA_dataset/llm_arena`); this rep
 | `runs/<run>/prompts/<condition>/<Role>.md` | Example system prompt per role |
 | `runs_meta.json` | Hand-written run labels and notes, read by the export |
 
-Seats are numbered from 1, as the players saw them. Field-by-field description: [SCHEMA.md](SCHEMA.md).
+Seats are numbered from 1, as the players saw them. Field-by-field description: [SCHEMA.md](SCHEMA.md). A planned chat-room viewer: [docs/VIEWER_SPEC.md](docs/VIEWER_SPEC.md).
 
 **Run status.** `experiment` runs are the ones to analyse; `measurement` runs measured usage on a few games;
 `test` and `archived` runs are early or superseded setups (for example stateless memory) and are kept for the record.
