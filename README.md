@@ -23,7 +23,7 @@ Seats are numbered from 1, as the players saw them. Field-by-field description: 
 ```python
 import pandas as pd
 g = pd.read_csv("games.csv", dtype={"game_id": str})
-votes = pd.read_csv("runs/11_30_test_run/votes.csv", dtype={"game_id": str})
+votes = pd.read_csv("runs/experiment_sonnet/votes.csv", dtype={"game_id": str})
 g = g[g.status == "experiment"]
 print(g.groupby("condition").winner.value_counts(normalize=True).unstack())
 ```

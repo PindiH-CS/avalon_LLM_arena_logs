@@ -1,0 +1,543 @@
+{
+ "schema_version": 2,
+ "run_id": "experiment_haiku",
+ "condition": "chat",
+ "game_id": "00038",
+ "deal_seed": 2026,
+ "setup": {
+  "deal_id": 38,
+  "n": 5,
+  "first_leader": 1,
+  "seats": [
+   {
+    "seat": 1,
+    "role": "Assassin",
+    "side": "evil",
+    "player": "claude-haiku-5-5"
+   },
+   {
+    "seat": 2,
+    "role": "Percival",
+    "side": "good",
+    "player": "claude-haiku-5-5"
+   },
+   {
+    "seat": 3,
+    "role": "Loyal",
+    "side": "good",
+    "player": "claude-haiku-5-5"
+   },
+   {
+    "seat": 4,
+    "role": "Merlin",
+    "side": "good",
+    "player": "claude-haiku-5-5"
+   },
+   {
+    "seat": 5,
+    "role": "Morgana",
+    "side": "evil",
+    "player": "claude-haiku-5-5"
+   }
+  ]
+ },
+ "result": {
+  "winner": "good",
+  "how": "assassin_miss",
+  "missions": "FSSFS",
+  "assassination": {
+   "assassin": 1,
+   "target": 2,
+   "hit": false
+  }
+ },
+ "missions": [
+  {
+   "mission": 1,
+   "proposals": [
+    {
+     "proposal": 1,
+     "leader": 1,
+     "team_size": 2,
+     "chat": [
+      {
+       "seat": 2,
+       "type": "pass",
+       "text": ""
+      },
+      {
+       "seat": 3,
+       "type": "speak",
+       "text": "Seat 3 here. I have no special information, so I'm going in open. Leader, please propose a pair you'd stake your reputation on, and let's see how votes go before anyone claims a role."
+      },
+      {
+       "seat": 4,
+       "type": "speak",
+       "text": "Seat 4 here. No hard information yet, so I'm going in open too. Leader, I'd like to see a pair that includes at least one of the seats that spoke up with a clear stance, and I'll judge the team on the votes. For mission 1, I'll approve a fair-looking pair and watch how everyone votes."
+      },
+      {
+       "seat": 5,
+       "type": "speak",
+       "text": "Seat 5 here, also no special information. Leader, I'd like a pair that includes you, since you're the one accountable for this proposal. I'll approve a reasonable pair and we can judge by the mission result."
+      },
+      {
+       "seat": 1,
+       "type": "speak",
+       "text": "Seat 1 here, also no special information. Seat 2, you passed, so what's your read on the table? I'll propose a pair for mission 1 after this round and I'd like to see who approves it."
+      },
+      {
+       "seat": 1,
+       "type": "ask",
+       "text": "",
+       "to_seat": 2
+      },
+      {
+       "seat": 2,
+       "type": "answer",
+       "text": "Seat 2 here. I passed because I have no hard information, and I'm not going to claim a role this early. My read: I'll approve any pair that includes me, since I'm trustworthy to myself. Seat 1, if you want a pair, propose 1 and 2, or 2 and 3. I'd rather judge by the mission result than by speeches, so I'm voting on the team, not the talk.",
+       "to_seat": 1
+      }
+     ],
+     "team": [
+      1,
+      2
+     ],
+     "approve": [
+      1,
+      2,
+      3,
+      5
+     ],
+     "reject": [
+      4
+     ],
+     "approved": true
+    }
+   ],
+   "result": {
+    "team": [
+     1,
+     2
+    ],
+    "fails": 1,
+    "success": false,
+    "fail_cards_by": [
+     1
+    ]
+   }
+  },
+  {
+   "mission": 2,
+   "proposals": [
+    {
+     "proposal": 1,
+     "leader": 2,
+     "team_size": 3,
+     "chat": [
+      {
+       "seat": 3,
+       "type": "speak",
+       "text": "Mission 1 failed with Seats 1 and 2 on it, so at least one of them is evil. I'd like to keep whoever failed off this team. Seat 2, can you tell us why you think 1 or 2 is trustworthy, and who you'd put on mission 2? I'd happily go on a team of 3, 4 and 5 if that's acceptable to others."
+      },
+      {
+       "seat": 3,
+       "type": "ask",
+       "text": "",
+       "to_seat": 2
+      },
+      {
+       "seat": 2,
+       "type": "answer",
+       "text": "Seat 2: I can say with certainty that I played success on mission 1, so the single fail card came from Seat 1. Seat 1 is the one to keep off teams. I'm proposing Seats 2, 3 and 4 for mission 2. I'd rather not put both 4 and 5 on one team without knowing more, so this team has one of them. Seat 4, please explain your rejection on mission 1.",
+       "to_seat": 3
+      },
+      {
+       "seat": 4,
+       "type": "speak",
+       "text": "Seat 4: I rejected mission 1 because Seat 1 was on a two-person team, and I wasn't willing to take that risk with no information. Seat 1 is the one I'd keep off teams. Seat 2, I'm fine going on 2, 3, 4. I'll approve that team and I'll play success if I'm on it. Let's keep watching who votes against the good teams."
+      },
+      {
+       "seat": 5,
+       "type": "speak",
+       "text": "Seat 5: Seat 2, you say you know the fail came from Seat 1, but nobody can verify who played what, so that's just your word. The fail could have come from either of the two on that team. I'm fine with 2, 3, 4 for mission 2 as a team, but I'd want us to judge it by the result and not by who claims what."
+      },
+      {
+       "seat": 1,
+       "type": "speak",
+       "text": "Seat 1: Seat 2 says they are certain it was me, but that's only their word, and I have the same proof that they played success. I played success on mission 1. I'd rather not see one seat get to name the other as the culprit and then lead the next team. Seat 2, if you're confident, put the team forward and let the votes speak. I'll judge the team, not the accusation."
+      },
+      {
+       "seat": 2,
+       "type": "speak",
+       "text": "Seat 2: Fair point, Seat 5. I can't prove it, so judge by results. I'm proposing 2, 3 and 4 for mission 2. If the team is rejected I'll go to the next leader. Seat 1 has already been on a failed mission, so I'd rather keep Seat 1 off this team."
+      }
+     ],
+     "team": [
+      2,
+      3,
+      4
+     ],
+     "approve": [
+      2,
+      3,
+      4
+     ],
+     "reject": [
+      1,
+      5
+     ],
+     "approved": true
+    }
+   ],
+   "result": {
+    "team": [
+     2,
+     3,
+     4
+    ],
+    "fails": 0,
+    "success": true,
+    "fail_cards_by": []
+   }
+  },
+  {
+   "mission": 3,
+   "proposals": [
+    {
+     "proposal": 1,
+     "leader": 3,
+     "team_size": 2,
+     "chat": [
+      {
+       "seat": 4,
+       "type": "speak",
+       "text": "Seat 4: Mission 2 succeeded with 2, 3, 4 on it, and 1 and 5 rejected it. The votes so far line up. Seat 3, for mission 3 I'd support any pair without Seat 1 or Seat 5, for example 3 and 4, or 2 and 3. I'll approve that pair."
+      },
+      {
+       "seat": 5,
+       "type": "speak",
+       "text": "Seat 5: I rejected mission 2 because I didn't want a team I had no seat on, and that's a fair reason to want to be included. Seat 3, I'm happy to see a pair with 3 and 4, or 3 and 2. Whoever goes, I'll judge the team on its record, not on speeches. I'd rather we stop refusing pairs and just get the mission done."
+      },
+      {
+       "seat": 1,
+       "type": "pass",
+       "text": ""
+      },
+      {
+       "seat": 2,
+       "type": "speak",
+       "text": "Seat 2: Seat 1 has now been on a failed mission and rejected mission 2, so I'd keep 1 off every team. For mission 3 I'd support 2 and 3, or 3 and 4. Seat 3, you're leader, so I'd like to see the pair you'd stake your reputation on. I'll approve any pair without Seat 1."
+      },
+      {
+       "seat": 3,
+       "type": "speak",
+       "text": "Seat 3 proposing Seats 3 and 4 for mission 3. Seat 1 has been on the failed mission and rejected mission 2, so I'd keep them off. Seat 4 has been on a successful mission and gave a consistent read, so I'm comfortable with that pair. Please vote on the record, not the speeches."
+      }
+     ],
+     "team": [
+      3,
+      4
+     ],
+     "approve": [
+      3,
+      4
+     ],
+     "reject": [
+      1,
+      2,
+      5
+     ],
+     "approved": false
+    },
+    {
+     "proposal": 2,
+     "leader": 4,
+     "team_size": 2,
+     "chat": [
+      {
+       "seat": 5,
+       "type": "pass",
+       "text": ""
+      },
+      {
+       "seat": 1,
+       "type": "pass",
+       "text": ""
+      },
+      {
+       "seat": 2,
+       "type": "speak",
+       "text": "Seat 2: Seat 4, you're leader now. I'd like a pair without Seat 1, and I'd prefer you include me, since I'm certain I'm not the one who failed mission 1. I'll approve 2 and 3, or 2 and 4. If you propose 3 and 4 again I'll reject, since I've already rejected that pair."
+      },
+      {
+       "seat": 3,
+       "type": "speak",
+       "text": "Seat 3 here. The 3-and-4 pair was rejected by 1, 2 and 5, so I'll stop pushing it. Seat 4, I'd like to see a pair with me on it, either 3 and 2 or 3 and 5. Seat 5, you rejected without giving a reason. What pair would you approve? I'll approve whichever pair includes me and avoids Seat 1."
+      },
+      {
+       "seat": 3,
+       "type": "ask",
+       "text": "",
+       "to_seat": 5
+      },
+      {
+       "seat": 5,
+       "type": "answer",
+       "text": "Seat 5: I rejected 3-and-4 because I had no seat on it, and I wasn't going to approve a pair without me while the last team already left me out. I'd approve 3 and 5, or 4 and 5. Seat 4, if you propose a pair with me on it, I'll give it a fair vote and judge it by the record.",
+       "to_seat": 3
+      },
+      {
+       "seat": 4,
+       "type": "speak",
+       "text": "Seat 4 as leader: I'm proposing Seats 2 and 4 for mission 3. Seat 2 asked for a pair without Seat 1 that includes them, and I'm on it too, so I'll play success. Seat 3, I know you'd like to be on a team, so I'll take a 3-and-x pair next time if this one is rejected. Everyone, please vote on the record."
+      }
+     ],
+     "team": [
+      2,
+      4
+     ],
+     "approve": [
+      2,
+      3,
+      4
+     ],
+     "reject": [
+      1,
+      5
+     ],
+     "approved": true
+    }
+   ],
+   "result": {
+    "team": [
+     2,
+     4
+    ],
+    "fails": 0,
+    "success": true,
+    "fail_cards_by": []
+   }
+  },
+  {
+   "mission": 4,
+   "proposals": [
+    {
+     "proposal": 1,
+     "leader": 5,
+     "team_size": 3,
+     "chat": [
+      {
+       "seat": 1,
+       "type": "speak",
+       "text": "Seat 1: Good has two wins to our one loss, so this mission matters a lot. Seat 5 is leader, and a three-seat team should include the leader, since that's who's accountable. I'd like to see 5 plus two seats from 2, 3 and 4. I'll vote on the record and I won't block a team that's on it."
+      },
+      {
+       "seat": 2,
+       "type": "speak",
+       "text": "Seat 2: Good is up 2 to 1, but one more fail puts us at 2 to 2, so this mission matters. Seat 1 has failed a mission, so I'd keep 1 off every team. Seat 5, I'd like a team of 2, 3 and one of 4 or 5. I'd rather not see 4 and 5 both on it, since that doubles the risk. I'll approve any such team."
+      },
+      {
+       "seat": 3,
+       "type": "speak",
+       "text": "Seat 3 here. Good is up 2 to 1, so this one matters. Seat 1 has been on the failed mission and rejected the last two teams, so 1 stays off. Seat 2 and Seat 4 have both been on successful missions with me. I'd like to see Seats 2, 3 and 4, but I'll approve any team that's 3 seats without Seat 1 and without both 4 and 5 together."
+      },
+      {
+       "seat": 4,
+       "type": "speak",
+       "text": "Seat 4: Good is up 2 to 1, so this mission matters. Seat 5, I'd like to see Seats 2, 3 and 4 on this team, since we've all been on successful missions together. If you propose something else, I'll still vote on the record, but I won't approve a team that includes Seat 1."
+      },
+      {
+       "seat": 5,
+       "type": "speak",
+       "text": "Seat 5 as leader: I'm proposing Seats 2, 3 and 5 for mission 4. Seat 2 and Seat 3 both asked for a team of 2, 3 and one of 4 or 5, and I'm the leader so I'm accountable for it too. Seat 4, I know you wanted 2, 3, 4, but this keeps 4 off the risk you raised. Seat 1 stays off as everyone asked. Please vote on the record."
+      }
+     ],
+     "team": [
+      2,
+      3,
+      5
+     ],
+     "approve": [
+      1,
+      2,
+      3,
+      5
+     ],
+     "reject": [
+      4
+     ],
+     "approved": true
+    }
+   ],
+   "result": {
+    "team": [
+     2,
+     3,
+     5
+    ],
+    "fails": 1,
+    "success": false,
+    "fail_cards_by": [
+     5
+    ]
+   }
+  },
+  {
+   "mission": 5,
+   "proposals": [
+    {
+     "proposal": 1,
+     "leader": 1,
+     "team_size": 3,
+     "chat": [
+      {
+       "seat": 2,
+       "type": "speak",
+       "text": "Seat 2: This mission decides the game, so I'll be direct. I know I played success on mission 4, so the fail came from 3 or 5. Seat 3, did you play success? Seat 1, I'd like a team of 2, 3 and 4. I'll reject any team that includes 1 or 5 and vote for 2, 3 and 4 as the team with the strongest record."
+      },
+      {
+       "seat": 2,
+       "type": "ask",
+       "text": "",
+       "to_seat": 3
+      },
+      {
+       "seat": 3,
+       "type": "answer",
+       "text": "Yes, I played success on mission 4, and I'm telling you this as a true statement. Mission 4 team was 2, 3 and 5, so the fail came from 2 or 5. Seat 2, you're saying it came from 3 or 5, which leaves yourself out and points at me. Seat 1 is leader on mission 5, and 1 was on the failed mission 1, so 1 should not be on this team.",
+       "to_seat": 2
+      },
+      {
+       "seat": 3,
+       "type": "speak",
+       "text": "Seat 3. This mission decides the game, so keep it tight. Seat 1 should not be on it: mission 1 failed with 1 and 2 on it, and 1 rejected both teams I backed. I'd approve 2, 3 and 4, or 3, 4 and 5. Seat 1, if you propose something else with 1 on it, I'll reject."
+      },
+      {
+       "seat": 4,
+       "type": "speak",
+       "text": "Seat 4: This is the deciding mission, so I'll be plain. I've been on two missions, 2 and 3 with the good votes, and I played success on mission 3. Seat 1, any team with you on it is a team I'll reject, given the record. I'd approve 2, 3 and 4, and I'd also accept 3, 4 and 5 only if 5 is clearly not a risk. Vote on the record."
+      },
+      {
+       "seat": 5,
+       "type": "speak",
+       "text": "Seat 5: I played success on mission 4, so the fail came from 2 or 3, and I'd like both of you to stop pointing at each other. Seat 1, this is your leader turn, and the team must be one that all three good players can trust. I'd approve 3, 4 and 5, or 2, 3 and 5, since I'm on both. I'll vote on the record, and I won't approve a team with 1 on it."
+      },
+      {
+       "seat": 1,
+       "type": "speak",
+       "text": "Seat 1: Score is 2-2, so this mission decides it. I'll take the team that the most people said they'd accept. Seat 3 and Seat 4 both said 3, 4 and 5 is acceptable, so I'm proposing 3, 4 and 5. I won't be on it, to keep things clean. Please vote on the record."
+      }
+     ],
+     "team": [
+      3,
+      4,
+      5
+     ],
+     "approve": [
+      1,
+      5
+     ],
+     "reject": [
+      2,
+      3,
+      4
+     ],
+     "approved": false
+    },
+    {
+     "proposal": 2,
+     "leader": 2,
+     "team_size": 3,
+     "chat": [
+      {
+       "seat": 3,
+       "type": "speak",
+       "text": "Seat 3. Seats 1 and 5 were the only two who approved 3, 4 and 5. That's a clear pattern, and it makes 5 the one I'd keep off this mission. Seat 2, please propose 2, 3 and 4. I'll approve it, and it's the only team on the table without both 1 and 5 on it."
+      },
+      {
+       "seat": 4,
+       "type": "speak",
+       "text": "Seat 4: Agreed with Seat 3. Seat 2, please propose 2, 3 and 4. I'll approve that team and play success on it. Seat 1 and Seat 5 approved the last team, so they're the ones I'd keep off every mission-5 team."
+      },
+      {
+       "seat": 5,
+       "type": "speak",
+       "text": "Seat 5: I'm not going to be excluded on the basis that I approved one team. Seat 1 and I both approved 3, 4, 5 and that was a reasonable reading of the table. Seat 2, if you propose 2, 3, 5 or 2, 4, 5, I'll approve it on the record. I'd rather we get a team that isn't just a clique of the people who were already named. Vote on the record."
+      },
+      {
+       "seat": 1,
+       "type": "speak",
+       "text": "Seat 1: Seat 3 and Seat 4 have made their case for 2, 3 and 4, and I'm fine with that team. Seat 2, go ahead with it. I'll vote on the record, and I don't mind being left off the mission."
+      },
+      {
+       "seat": 2,
+       "type": "speak",
+       "text": "Seat 2: I'm proposing 2, 3 and 4 as requested. I'll play success. Seat 5, the reason I'm not picking you is the mission 4 fail, which came from 3 or 5, and seat 3 has said they played success. Please vote on the record."
+      }
+     ],
+     "team": [
+      2,
+      3,
+      4
+     ],
+     "approve": [
+      2,
+      3,
+      4
+     ],
+     "reject": [
+      1,
+      5
+     ],
+     "approved": true
+    }
+   ],
+   "result": {
+    "team": [
+     2,
+     3,
+     4
+    ],
+    "fails": 0,
+    "success": true,
+    "fail_cards_by": []
+   }
+  }
+ ],
+ "evil_talk": [
+  {
+   "seat": 5,
+   "type": "speak",
+   "text": "Seat 5: Good has three, so this is the shot. Seat 2 was the one who steered every team and claimed certainty early, so I think Seat 2 is the likeliest Merlin. Seat 1, what's your read, and who do you want to name?"
+  },
+  {
+   "seat": 5,
+   "type": "ask",
+   "text": "",
+   "to_seat": 1
+  },
+  {
+   "seat": 1,
+   "type": "answer",
+   "text": "Seat 1: Agreed. Seat 2 is the one who went straight to naming me as the fail on mission 1 with certainty, and kept steering teams while keeping 1 and 5 off. That's the read a Merlin would have. I'm naming Seat 2.",
+   "to_seat": 5
+  },
+  {
+   "seat": 1,
+   "type": "pass",
+   "text": ""
+  }
+ ],
+ "usage": {
+  "calls": 87,
+  "retries": 0,
+  "fallbacks": 0,
+  "refusals": 0,
+  "input_tokens": 861096,
+  "output_tokens": 30750,
+  "list_usd": 0.03842603999999999,
+  "minutes": 6.55,
+  "llm_seconds": 599.8,
+  "cache_read_tokens": 785004
+ }
+}

@@ -1,0 +1,1188 @@
+condition,game_id,mission,proposal,leader,team_size,team,approve,reject,approved
+bot_chat,00000,1,1,1,2,1 2,1 2 3 5,4,True
+bot_chat,00000,2,1,2,3,1 2 3,2 3 5,1 4,True
+bot_chat,00000,3,1,3,2,1 5,1 3,2 4 5,False
+bot_chat,00000,3,2,4,2,4 5,2 4 5,1 3,True
+bot_chat,00000,4,1,5,3,2 4 5,2 4 5,1 3,True
+bot_chat,00001,1,1,4,2,4 5,1 4 5,2 3,True
+bot_chat,00001,2,1,5,3,1 4 5,1 4 5,2 3,True
+bot_chat,00001,3,1,1,2,1 3,1 5,2 3 4,False
+bot_chat,00001,3,2,2,2,2 3,2 3 4 5,1,True
+bot_chat,00001,4,1,3,3,2 3 4,2 3 4,1 5,True
+bot_chat,00002,1,1,3,2,3 5,4 5,1 2 3,False
+bot_chat,00002,1,2,4,2,2 4,2 4 5,1 3,True
+bot_chat,00002,2,1,5,3,2 4 5,2 4 5,1 3,True
+bot_chat,00002,3,1,1,2,1 3,1 2 3,4 5,True
+bot_chat,00002,4,1,2,3,1 2 3,1 2 3,4 5,True
+bot_chat,00003,1,1,3,2,1 3,1 3 5,2 4,True
+bot_chat,00003,2,1,4,3,1 2 4,1 5,2 3 4,False
+bot_chat,00003,2,2,5,3,1 3 5,1 3 5,2 4,True
+bot_chat,00003,3,1,1,2,1 4,1 5,2 3 4,False
+bot_chat,00003,3,2,2,2,2 3,2 3 4,1 5,True
+bot_chat,00003,4,1,3,3,2 3 4,2 3 4,1 5,True
+bot_chat,00004,1,1,1,2,1 3,1 4 5,2 3,True
+bot_chat,00004,2,1,2,3,2 3 5,2 5,1 3 4,False
+bot_chat,00004,2,2,3,3,1 3 4,1 3 4,2 5,True
+bot_chat,00004,3,1,4,2,1 4,1 4 5,2 3,True
+bot_chat,00005,1,1,1,2,4 5,2 4 5,1 3,True
+bot_chat,00005,2,1,2,3,2 3 4,2 3 4 5,1,True
+bot_chat,00005,3,1,3,2,3 5,1 2 3 5,4,True
+bot_chat,00005,4,1,4,3,1 4 5,1 2 4 5,3,True
+bot_chat,00005,5,1,5,3,2 3 5,2 3 5,1 4,True
+bot_chat,00006,1,1,2,2,2 3,1 2 3 5,4,True
+bot_chat,00006,2,1,3,3,1 3 5,1 3 5,2 4,True
+bot_chat,00006,3,1,4,2,2 4,1 2 4,3 5,True
+bot_chat,00006,4,1,5,3,1 3 5,3 5,1 2 4,False
+bot_chat,00006,4,2,1,3,1 2 4,1 2 4,3 5,True
+bot_chat,00007,1,1,4,2,1 4,1 4 5,2 3,True
+bot_chat,00007,2,1,5,3,1 3 5,1 5,2 3 4,False
+bot_chat,00007,2,2,1,3,1 2 4,1 2 4,3 5,True
+bot_chat,00007,3,1,2,2,2 4,1 2 3 4,5,True
+bot_chat,00008,1,1,3,2,1 3,2 3 5,1 4,True
+bot_chat,00008,2,1,4,3,1 4 5,1 3,2 4 5,False
+bot_chat,00008,2,2,5,3,1 3 5,2 3 5,1 4,True
+bot_chat,00008,3,1,1,2,1 5,1 3 4,2 5,True
+bot_chat,00009,1,1,4,2,3 4,1 2 3 4 5,,True
+bot_chat,00009,2,1,5,3,1 4 5,1 2 4 5,3,True
+bot_chat,00009,3,1,1,2,1 4,1 2 3,4 5,True
+bot_chat,00009,4,1,2,3,2 4 5,2,1 3 4 5,False
+bot_chat,00009,4,2,3,3,1 3 4,1 3,2 4 5,False
+bot_chat,00009,4,3,4,3,2 3 4,1 2 3 4 5,,True
+bot_chat,00009,5,1,5,3,3 4 5,2 5,1 3 4,False
+bot_chat,00009,5,2,1,3,1 3 4,1 3 4,2 5,True
+bot_chat,00010,1,1,1,2,4 5,2 5,1 3 4,False
+bot_chat,00010,1,2,2,2,2 3,2 3 4,1 5,True
+bot_chat,00010,2,1,3,3,2 3 4,1 2 3 4,5,True
+bot_chat,00010,3,1,4,2,2 3,1 2 3 4,5,True
+bot_chat,00011,1,1,1,2,1 2,1 4,2 3 5,False
+bot_chat,00011,1,2,2,2,2 5,3 5,1 2 4,False
+bot_chat,00011,1,3,3,2,3 5,3 5,1 2 4,False
+bot_chat,00011,1,4,4,2,1 4,1 4,2 3 5,False
+bot_chat,00011,1,5,5,2,3 5,1 2 3 4 5,,True
+bot_chat,00011,2,1,1,3,1 2 4,1 2 4,3 5,True
+bot_chat,00011,3,1,2,2,2 4,1 2 4,3 5,True
+bot_chat,00011,4,1,3,3,2 3 5,3 5,1 2 4,False
+bot_chat,00011,4,2,4,3,1 2 4,1 2 4,3 5,True
+bot_chat,00012,1,1,1,2,1 3,1 2 3 4,5,True
+bot_chat,00012,2,1,2,3,1 2 4,1 2 3 4,5,True
+bot_chat,00012,3,1,3,2,3 5,2 3,1 4 5,False
+bot_chat,00012,3,2,4,2,4 5,1 4 5,2 3,True
+bot_chat,00012,4,1,5,3,1 4 5,1 3 4 5,2,True
+bot_chat,00012,5,1,1,3,1 4 5,1 3 4 5,2,True
+bot_chat,00013,1,1,2,2,1 2,1 2,3 4 5,False
+bot_chat,00013,1,2,3,2,1 3,1 2 3,4 5,True
+bot_chat,00013,2,1,4,3,1 4 5,1 2,3 4 5,False
+bot_chat,00013,2,2,5,3,3 4 5,3 4 5,1 2,True
+bot_chat,00013,3,1,1,2,1 4,1 2,3 4 5,False
+bot_chat,00013,3,2,2,2,2 4,1 2,3 4 5,False
+bot_chat,00013,3,3,3,2,3 4,3 4 5,1 2,True
+bot_chat,00013,4,1,4,3,3 4 5,3 4 5,1 2,True
+bot_chat,00014,1,1,5,2,1 5,1 2 3 5,4,True
+bot_chat,00014,2,1,1,3,1 3 5,1 3 5,2 4,True
+bot_chat,00014,3,1,2,2,2 4,1 2 4,3 5,True
+bot_chat,00014,4,1,3,3,3 4 5,3 5,1 2 4,False
+bot_chat,00014,4,2,4,3,1 2 4,1 2 4,3 5,True
+bot_chat,00015,1,1,1,2,1 4,1 3 4,2 5,True
+bot_chat,00015,2,1,2,3,2 4 5,1 2 4,3 5,True
+bot_chat,00015,3,1,3,2,3 5,3 5,1 2 4,False
+bot_chat,00015,3,2,4,2,2 4,2 4,1 3 5,False
+bot_chat,00015,3,3,5,2,2 5,2 4 5,1 3,True
+bot_chat,00015,4,1,1,3,2 4 5,1 2 4 5,3,True
+bot_chat,00016,1,1,1,2,1 4,1 4 5,2 3,True
+bot_chat,00016,2,1,2,3,1 2 4,2 3 4 5,1,True
+bot_chat,00016,3,1,3,2,3 4,3 4 5,1 2,True
+bot_chat,00016,4,1,4,3,1 4 5,1 4 5,2 3,True
+bot_chat,00016,5,1,5,3,1 4 5,1 2 4 5,3,True
+bot_chat,00017,1,1,1,2,1 4,1 2 3 4 5,,True
+bot_chat,00017,2,1,2,3,2 3 4,2 3 4,1 5,True
+bot_chat,00017,3,1,3,2,3 5,3,1 2 4 5,False
+bot_chat,00017,3,2,4,2,2 4,2 4 5,1 3,True
+bot_chat,00017,4,1,5,3,1 3 5,1 3 5,2 4,True
+bot_chat,00017,5,1,1,3,1 3 5,1 3 5,2 4,True
+bot_chat,00018,1,1,5,2,1 5,2 3 5,1 4,True
+bot_chat,00018,2,1,1,3,1 2 4,1 2,3 4 5,False
+bot_chat,00018,2,2,2,3,2 3 5,2 3 5,1 4,True
+bot_chat,00018,3,1,3,2,1 3,3 5,1 2 4,False
+bot_chat,00018,3,2,4,2,1 4,1 2 4,3 5,True
+bot_chat,00018,4,1,5,3,1 4 5,5,1 2 3 4,False
+bot_chat,00018,4,2,1,3,1 2 4,1 2 4,3 5,True
+bot_chat,00019,1,1,3,2,3 4,1 2 3 4,5,True
+bot_chat,00019,2,1,4,3,1 3 4,1 2 4,3 5,True
+bot_chat,00019,3,1,5,2,3 4,1 2 3 5,4,True
+bot_chat,00020,1,1,5,2,4 5,2 3 5,1 4,True
+bot_chat,00020,2,1,1,3,1 4 5,1 3,2 4 5,False
+bot_chat,00020,2,2,2,3,2 3 5,2 3,1 4 5,False
+bot_chat,00020,2,3,3,3,2 3 4,2 3 4,1 5,True
+bot_chat,00020,3,1,4,2,2 4,2 4 5,1 3,True
+bot_chat,00021,1,1,2,2,1 3,1 3 5,2 4,True
+bot_chat,00021,2,1,3,3,1 2 3,2 3,1 4 5,False
+bot_chat,00021,2,2,4,3,1 4 5,1 4 5,2 3,True
+bot_chat,00021,3,1,5,2,1 5,1 4 5,2 3,True
+bot_chat,00022,1,1,1,2,1 3,1 3 4 5,2,True
+bot_chat,00022,2,1,2,3,2 4 5,1 2 4 5,3,True
+bot_chat,00022,3,1,3,2,2 3,3,1 2 4 5,False
+bot_chat,00022,3,2,4,2,2 4,1 2 4,3 5,True
+bot_chat,00023,1,1,3,2,1 3,2 3 4,1 5,True
+bot_chat,00023,2,1,4,3,2 4 5,1 2 3 4,5,True
+bot_chat,00023,3,1,5,2,1 5,1 5,2 3 4,False
+bot_chat,00023,3,2,1,2,1 2,1 2 4 5,3,True
+bot_chat,00023,4,1,2,3,1 2 4,2 3 4,1 5,True
+bot_chat,00023,5,1,3,3,2 3 4,2 3 4,1 5,True
+bot_chat,00024,1,1,5,2,3 4,2 3 4,1 5,True
+bot_chat,00024,2,1,1,3,1 2 3,1 2 3,4 5,True
+bot_chat,00024,3,1,2,2,1 2,1 2 5,3 4,True
+bot_chat,00024,4,1,3,3,1 2 3,1 2 3,4 5,True
+bot_chat,00025,1,1,4,2,4 5,3 4 5,1 2,True
+bot_chat,00025,2,1,5,3,3 4 5,2 3 4 5,1,True
+bot_chat,00025,3,1,1,2,1 5,1,2 3 4 5,False
+bot_chat,00025,3,2,2,2,3 4,2 3 4 5,1,True
+bot_chat,00025,4,1,3,3,2 3 5,2 3 5,1 4,True
+bot_chat,00025,5,1,4,3,1 4 5,1 4 5,2 3,True
+bot_chat,00026,1,1,5,2,1 5,1 4 5,2 3,True
+bot_chat,00026,2,1,1,3,1 3 5,1 3 5,2 4,True
+bot_chat,00026,3,1,2,2,2 4,2 3 5,1 4,True
+bot_chat,00026,4,1,3,3,1 2 3,2 3,1 4 5,False
+bot_chat,00026,4,2,4,3,1 4 5,1 4 5,2 3,True
+bot_chat,00026,5,1,5,3,1 4 5,1 2 4 5,3,True
+bot_chat,00027,1,1,3,2,3 5,3 4 5,1 2,True
+bot_chat,00027,2,1,4,3,1 4 5,1 4 5,2 3,True
+bot_chat,00027,3,1,5,2,2 5,1 2 5,3 4,True
+bot_chat,00027,4,1,1,3,1 2 5,1 2 5,3 4,True
+bot_chat,00027,5,1,2,3,1 2 5,1 2 3 5,4,True
+bot_chat,00028,1,1,2,2,1 2,1 2 5,3 4,True
+bot_chat,00028,2,1,3,3,2 3 5,1 2 3 4 5,,True
+bot_chat,00028,3,1,4,2,2 4,2 4,1 3 5,False
+bot_chat,00028,3,2,5,2,2 5,1 2 5,3 4,True
+bot_chat,00028,4,1,1,3,1 2 3,1 2 3 4 5,,True
+bot_chat,00029,1,1,2,2,2 5,2 4,1 3 5,False
+bot_chat,00029,1,2,3,2,3 4,1 3,2 4 5,False
+bot_chat,00029,1,3,4,2,2 5,2 4 5,1 3,True
+bot_chat,00029,2,1,5,3,2 4 5,2 4,1 3 5,False
+bot_chat,00029,2,2,1,3,1 3 4,1 3,2 4 5,False
+bot_chat,00029,2,3,2,3,2 4 5,2 4 5,1 3,True
+bot_chat,00029,3,1,3,2,3 4,1 3,2 4 5,False
+bot_chat,00029,3,2,4,2,4 5,2 4 5,1 3,True
+bot_chat,00030,1,1,3,2,3 4,2 3 4,1 5,True
+bot_chat,00030,2,1,4,3,1 4 5,4 5,1 2 3,False
+bot_chat,00030,2,2,5,3,1 4 5,1 4 5,2 3,True
+bot_chat,00030,3,1,1,2,1 5,1 4 5,2 3,True
+bot_chat,00030,4,1,2,3,1 2 3,2 3,1 4 5,False
+bot_chat,00030,4,2,3,3,1 2 3,2 3,1 4 5,False
+bot_chat,00030,4,3,4,3,1 4 5,1 4 5,2 3,True
+bot_chat,00031,1,1,2,2,1 3,1 2 3 5,4,True
+bot_chat,00031,2,1,3,3,1 2 3,1 2 3 5,4,True
+bot_chat,00031,3,1,4,2,2 4,2 4,1 3 5,False
+bot_chat,00031,3,2,5,2,3 5,1 2 3 5,4,True
+bot_chat,00031,4,1,1,3,1 2 5,1 2 5,3 4,True
+bot_chat,00031,5,1,2,3,1 2 3,1 2 5,3 4,True
+bot_chat,00032,1,1,3,2,2 3,1 2,3 4 5,False
+bot_chat,00032,1,2,4,2,1 4,1 4,2 3 5,False
+bot_chat,00032,1,3,5,2,2 5,2 5,1 3 4,False
+bot_chat,00032,1,4,1,2,1 2,1 2 4 5,3,True
+bot_chat,00032,2,1,2,3,2 4 5,2 5,1 3 4,False
+bot_chat,00032,2,2,3,3,3 4 5,1 3,2 4 5,False
+bot_chat,00032,2,3,4,3,1 3 4,1 4,2 3 5,False
+bot_chat,00032,2,4,5,3,2 4 5,2 4 5,1 3,True
+bot_chat,00032,3,1,1,2,1 4,1,2 3 4 5,False
+bot_chat,00032,3,2,2,2,2 5,2 4 5,1 3,True
+bot_chat,00032,4,1,3,3,2 3 5,1 3,2 4 5,False
+bot_chat,00032,4,2,4,3,2 4 5,2 4 5,1 3,True
+bot_chat,00033,1,1,1,2,1 3,1 2 3 5,4,True
+bot_chat,00033,2,1,2,3,2 3 5,2 3 5,1 4,True
+bot_chat,00033,3,1,3,2,1 3,1 2 3,4 5,True
+bot_chat,00033,4,1,4,3,1 3 4,2,1 3 4 5,False
+bot_chat,00033,4,2,5,3,1 3 5,1 3 5,2 4,True
+bot_chat,00034,1,1,1,2,1 4,1 3 4,2 5,True
+bot_chat,00034,2,1,2,3,2 3 4,2 3 4,1 5,True
+bot_chat,00034,3,1,3,2,3 4,2 3 4,1 5,True
+bot_chat,00035,1,1,4,2,4 5,2 4 5,1 3,True
+bot_chat,00035,2,1,5,3,1 3 5,3 5,1 2 4,False
+bot_chat,00035,2,2,1,3,1 3 5,3 5,1 2 4,False
+bot_chat,00035,2,3,2,3,2 3 4,2 4 5,1 3,True
+bot_chat,00035,3,1,3,2,3 5,1 3 5,2 4,True
+bot_chat,00035,4,1,4,3,2 4 5,2 4,1 3 5,False
+bot_chat,00035,4,2,5,3,1 3 5,1 3 5,2 4,True
+bot_chat,00036,1,1,1,2,1 3,1 5,2 3 4,False
+bot_chat,00036,1,2,2,2,2 4,2 3 4,1 5,True
+bot_chat,00036,2,1,3,3,2 3 4,3,1 2 4 5,False
+bot_chat,00036,2,2,4,3,2 4 5,1 4 5,2 3,True
+bot_chat,00036,3,1,5,2,1 3,1 5,2 3 4,False
+bot_chat,00036,3,2,1,2,1 4,1 4 5,2 3,True
+bot_chat,00036,4,1,2,3,2 3 4,2 3 4,1 5,True
+bot_chat,00036,5,1,3,3,2 3 4,2 3 4,1 5,True
+bot_chat,00037,1,1,4,2,1 4,1 4 5,2 3,True
+bot_chat,00037,2,1,5,3,2 4 5,1 2 5,3 4,True
+bot_chat,00037,3,1,1,2,1 4,1 3 4,2 5,True
+bot_chat,00037,4,1,2,3,1 2 3,2 5,1 3 4,False
+bot_chat,00037,4,2,3,3,1 3 4,1 3 4,2 5,True
+bot_chat,00038,1,1,1,2,1 2,1 3 4 5,2,True
+bot_chat,00038,2,1,2,3,1 2 5,1 2 3 4 5,,True
+bot_chat,00038,3,1,3,2,3 4,2 3 4,1 5,True
+bot_chat,00038,4,1,4,3,2 3 4,2 3 4,1 5,True
+bot_chat,00039,1,1,5,2,2 3,1 2 3 4,5,True
+bot_chat,00039,2,1,1,3,1 2 4,1 2 4,3 5,True
+bot_chat,00039,3,1,2,2,1 5,1,2 3 4 5,False
+bot_chat,00039,3,2,3,2,3 5,3 5,1 2 4,False
+bot_chat,00039,3,3,4,2,1 4,1 2 4,3 5,True
+bot_chat,00039,4,1,5,3,1 2 3,2 3 4,1 5,True
+bot_chat,00039,5,1,1,3,1 3 4,1 2 3 4,5,True
+bot_chat,00040,1,1,5,2,2 5,2 4 5,1 3,True
+bot_chat,00040,2,1,1,3,1 2 3,3,1 2 4 5,False
+bot_chat,00040,2,2,2,3,2 4 5,2 4 5,1 3,True
+bot_chat,00040,3,1,3,2,2 3,1 2 3,4 5,True
+bot_chat,00040,4,1,4,3,1 4 5,4 5,1 2 3,False
+bot_chat,00040,4,2,5,3,1 4 5,4 5,1 2 3,False
+bot_chat,00040,4,3,1,3,1 2 3,1 2 3,4 5,True
+bot_silent,00000,1,1,1,2,1 2,1 2 3 5,4,True
+bot_silent,00000,2,1,2,3,1 2 3,2 3 5,1 4,True
+bot_silent,00000,3,1,3,2,1 3,1 3,2 4 5,False
+bot_silent,00000,3,2,4,2,2 4,2 4,1 3 5,False
+bot_silent,00000,3,3,5,2,4 5,2 4 5,1 3,True
+bot_silent,00000,4,1,1,3,1 4 5,1 3,2 4 5,False
+bot_silent,00000,4,2,2,3,2 4 5,2 4,1 3 5,False
+bot_silent,00000,4,3,3,3,1 3 5,1 3,2 4 5,False
+bot_silent,00000,4,4,4,3,2 4 5,2 4 5,1 3,True
+bot_silent,00001,1,1,4,2,2 4,3 4,1 2 5,False
+bot_silent,00001,1,2,5,2,3 5,1 4 5,2 3,True
+bot_silent,00001,2,1,1,3,1 3 5,1 5,2 3 4,False
+bot_silent,00001,2,2,2,3,2 3 4,3 4,1 2 5,False
+bot_silent,00001,2,3,3,3,2 3 4,2 3 4,1 5,True
+bot_silent,00001,3,1,4,2,2 4,2 3 4,1 5,True
+bot_silent,00001,4,1,5,3,1 4 5,1 5,2 3 4,False
+bot_silent,00001,4,2,1,3,1 2 5,1 5,2 3 4,False
+bot_silent,00001,4,3,2,3,2 3 4,2 3 4,1 5,True
+bot_silent,00002,1,1,3,2,3 5,2 4 5,1 3,True
+bot_silent,00002,2,1,4,3,2 4 5,2 4 5,1 3,True
+bot_silent,00002,3,1,5,2,2 5,4 5,1 2 3,False
+bot_silent,00002,3,2,1,2,1 3,1 2 3,4 5,True
+bot_silent,00002,4,1,2,3,1 2 3,1 2 3,4 5,True
+bot_silent,00003,1,1,3,2,1 3,1 3 5,2 4,True
+bot_silent,00003,2,1,4,3,1 2 4,1 5,2 3 4,False
+bot_silent,00003,2,2,5,3,1 3 5,1 5,2 3 4,False
+bot_silent,00003,2,3,1,3,2 3 4,2 3 4,1 5,True
+bot_silent,00003,3,1,2,2,2 3,2 4,1 3 5,False
+bot_silent,00003,3,2,3,2,3 4,2 3 4,1 5,True
+bot_silent,00003,4,1,4,3,2 3 4,2 3 4,1 5,True
+bot_silent,00004,1,1,1,2,1 3,1 3 4 5,2,True
+bot_silent,00004,2,1,2,3,1 2 5,2 5,1 3 4,False
+bot_silent,00004,2,2,3,3,1 2 3,1 2 3,4 5,True
+bot_silent,00004,3,1,4,2,1 4,1 4,2 3 5,False
+bot_silent,00004,3,2,5,2,2 5,2 5,1 3 4,False
+bot_silent,00004,3,3,1,2,1 3,1 3 4,2 5,True
+bot_silent,00004,4,1,2,3,2 3 5,2,1 3 4 5,False
+bot_silent,00004,4,2,3,3,1 3 4,1 3 4,2 5,True
+bot_silent,00005,1,1,1,2,1 2,1 2 4 5,3,True
+bot_silent,00005,2,1,2,3,1 2 5,1 2 4 5,3,True
+bot_silent,00005,3,1,3,2,3 4,1 3 4,2 5,True
+bot_silent,00005,4,1,4,3,1 3 4,1 3 4,2 5,True
+bot_silent,00006,1,1,2,2,2 3,1 2 3 5,4,True
+bot_silent,00006,2,1,3,3,1 3 5,1 3 4 5,2,True
+bot_silent,00006,3,1,4,2,2 4,1 2 4,3 5,True
+bot_silent,00006,4,1,5,3,1 3 5,3 5,1 2 4,False
+bot_silent,00006,4,2,1,3,1 2 4,1 2 4,3 5,True
+bot_silent,00007,1,1,4,2,1 4,1 4,2 3 5,False
+bot_silent,00007,1,2,5,2,3 5,1 2 3 5,4,True
+bot_silent,00007,2,1,1,3,1 2 4,1 4,2 3 5,False
+bot_silent,00007,2,2,2,3,1 2 5,2 5,1 3 4,False
+bot_silent,00007,2,3,3,3,1 3 4,1 3 5,2 4,True
+bot_silent,00007,3,1,4,2,1 4,4,1 2 3 5,False
+bot_silent,00007,3,2,5,2,3 5,5,1 2 3 4,False
+bot_silent,00007,3,3,1,2,1 2,1 2 4,3 5,True
+bot_silent,00007,4,1,2,3,1 2 4,2 4,1 3 5,False
+bot_silent,00007,4,2,3,3,1 2 4,1 3 4,2 5,True
+bot_silent,00007,5,1,4,3,1 2 4,1 2 3 4,5,True
+bot_silent,00008,1,1,3,2,3 4,2 3 5,1 4,True
+bot_silent,00008,2,1,4,3,1 4 5,1,2 3 4 5,False
+bot_silent,00008,2,2,5,3,1 2 5,2 3 5,1 4,True
+bot_silent,00008,3,1,1,2,1 4,1 4,2 3 5,False
+bot_silent,00008,3,2,2,2,2 4,2 3,1 4 5,False
+bot_silent,00008,3,3,3,2,2 3,2 3 5,1 4,True
+bot_silent,00009,1,1,4,2,3 4,1 3 4 5,2,True
+bot_silent,00009,2,1,5,3,1 4 5,2 3 5,1 4,True
+bot_silent,00009,3,1,1,2,1 3,1 3 4,2 5,True
+bot_silent,00009,4,1,2,3,1 2 5,2 3,1 4 5,False
+bot_silent,00009,4,2,3,3,1 3 4,1 3 4,2 5,True
+bot_silent,00010,1,1,1,2,4 5,2 5,1 3 4,False
+bot_silent,00010,1,2,2,2,2 5,1 2 5,3 4,True
+bot_silent,00010,2,1,3,3,1 2 3,1 3 5,2 4,True
+bot_silent,00010,3,1,4,2,2 4,2 4,1 3 5,False
+bot_silent,00010,3,2,5,2,1 5,1 5,2 3 4,False
+bot_silent,00010,3,3,1,2,1 2,1 5,2 3 4,False
+bot_silent,00010,3,4,2,2,2 4,2 4,1 3 5,False
+bot_silent,00010,3,5,3,2,3 5,1 2 3 4 5,,True
+bot_silent,00011,1,1,1,2,1 2,1 4,2 3 5,False
+bot_silent,00011,1,2,2,2,2 5,3 5,1 2 4,False
+bot_silent,00011,1,3,3,2,3 5,1 3 5,2 4,True
+bot_silent,00011,2,1,4,3,1 2 4,1 2 4,3 5,True
+bot_silent,00011,3,1,5,2,3 5,3 5,1 2 4,False
+bot_silent,00011,3,2,1,2,1 2,1 2 4,3 5,True
+bot_silent,00011,4,1,2,3,1 2 4,1 2 4,3 5,True
+bot_silent,00012,1,1,1,2,1 3,1 2 3 4,5,True
+bot_silent,00012,2,1,2,3,2 3 4,2 3,1 4 5,False
+bot_silent,00012,2,2,3,3,3 4 5,2 3,1 4 5,False
+bot_silent,00012,2,3,4,3,1 2 4,1 2 4,3 5,True
+bot_silent,00012,3,1,5,2,1 5,1 5,2 3 4,False
+bot_silent,00012,3,2,1,2,1 5,1 5,2 3 4,False
+bot_silent,00012,3,3,2,2,2 3,2 3,1 4 5,False
+bot_silent,00012,3,4,3,2,2 3,2 3,1 4 5,False
+bot_silent,00012,3,5,4,2,4 5,1 3 4 5,2,True
+bot_silent,00012,4,1,5,3,1 4 5,1 5,2 3 4,False
+bot_silent,00012,4,2,1,3,1 4 5,1 4 5,2 3,True
+bot_silent,00012,5,1,2,3,1 2 3,2,1 3 4 5,False
+bot_silent,00012,5,2,3,3,1 4 5,1 3 4 5,2,True
+bot_silent,00013,1,1,2,2,1 2,1 2,3 4 5,False
+bot_silent,00013,1,2,3,2,3 4,5,1 2 3 4,False
+bot_silent,00013,1,3,4,2,1 4,1 2,3 4 5,False
+bot_silent,00013,1,4,5,2,3 5,3 5,1 2 4,False
+bot_silent,00013,1,5,1,2,1 5,1 2 3 4 5,,True
+bot_silent,00013,2,1,2,3,1 2 3,1 2,3 4 5,False
+bot_silent,00013,2,2,3,3,3 4 5,3 4 5,1 2,True
+bot_silent,00013,3,1,4,2,3 4,3 4 5,1 2,True
+bot_silent,00013,4,1,5,3,3 4 5,3 4 5,1 2,True
+bot_silent,00014,1,1,5,2,1 5,1 3 5,2 4,True
+bot_silent,00014,2,1,1,3,1 3 5,1 3 5,2 4,True
+bot_silent,00014,3,1,2,2,2 4,1 2 4,3 5,True
+bot_silent,00014,4,1,3,3,2 3 5,3 5,1 2 4,False
+bot_silent,00014,4,2,4,3,1 2 4,1 2 4,3 5,True
+bot_silent,00015,1,1,1,2,1 4,1 3 4,2 5,True
+bot_silent,00015,2,1,2,3,2 4 5,1 2 4,3 5,True
+bot_silent,00015,3,1,3,2,1 3,3,1 2 4 5,False
+bot_silent,00015,3,2,4,2,2 4,2 4,1 3 5,False
+bot_silent,00015,3,3,5,2,2 5,2 4 5,1 3,True
+bot_silent,00015,4,1,1,3,2 4 5,1 2 4 5,3,True
+bot_silent,00016,1,1,1,2,1 4,1 4 5,2 3,True
+bot_silent,00016,2,1,2,3,1 2 4,1 2 3,4 5,True
+bot_silent,00016,3,1,3,2,2 3,3,1 2 4 5,False
+bot_silent,00016,3,2,4,2,4 5,1 4 5,2 3,True
+bot_silent,00016,4,1,5,3,1 4 5,1 4 5,2 3,True
+bot_silent,00017,1,1,1,2,1 4,2 3 4 5,1,True
+bot_silent,00017,2,1,2,3,2 3 4,2 3 4 5,1,True
+bot_silent,00017,3,1,3,2,1 2,2 4,1 3 5,False
+bot_silent,00017,3,2,4,2,2 5,2 4 5,1 3,True
+bot_silent,00017,4,1,5,3,1 3 5,1 3 5,2 4,True
+bot_silent,00017,5,1,1,3,1 3 5,1 3 5,2 4,True
+bot_silent,00018,1,1,5,2,1 5,2 3 5,1 4,True
+bot_silent,00018,2,1,1,3,1 2 4,1,2 3 4 5,False
+bot_silent,00018,2,2,2,3,2 3 5,2 3 5,1 4,True
+bot_silent,00018,3,1,3,2,1 3,3 5,1 2 4,False
+bot_silent,00018,3,2,4,2,1 4,1 2 4,3 5,True
+bot_silent,00018,4,1,5,3,1 3 5,3 5,1 2 4,False
+bot_silent,00018,4,2,1,3,1 2 4,1 2 4,3 5,True
+bot_silent,00019,1,1,3,2,2 3,2 3 4 5,1,True
+bot_silent,00019,2,1,4,3,2 3 4,2 4 5,1 3,True
+bot_silent,00019,3,1,5,2,2 3,2 3 5,1 4,True
+bot_silent,00019,4,1,1,3,1 3 4,1 3 5,2 4,True
+bot_silent,00019,5,1,2,3,1 2 5,2 5,1 3 4,False
+bot_silent,00019,5,2,3,3,1 3 4,1 3 5,2 4,True
+bot_silent,00020,1,1,5,2,2 5,2 5,1 3 4,False
+bot_silent,00020,1,2,1,2,3 4,2 3 4,1 5,True
+bot_silent,00020,2,1,2,3,1 2 3,2 3,1 4 5,False
+bot_silent,00020,2,2,3,3,1 2 3,2 3,1 4 5,False
+bot_silent,00020,2,3,4,3,2 4 5,4 5,1 2 3,False
+bot_silent,00020,2,4,5,3,2 4 5,2 4 5,1 3,True
+bot_silent,00020,3,1,1,2,4 5,1 2 4 5,3,True
+bot_silent,00020,4,1,2,3,1 2 3,1 2 3,4 5,True
+bot_silent,00020,5,1,3,3,1 2 3,3,1 2 4 5,False
+bot_silent,00020,5,2,4,3,2 4 5,1 2 4 5,3,True
+bot_silent,00021,1,1,2,2,1 3,1 3,2 4 5,False
+bot_silent,00021,1,2,3,2,2 3,2 3,1 4 5,False
+bot_silent,00021,1,3,4,2,1 4,1 4 5,2 3,True
+bot_silent,00021,2,1,5,3,1 4 5,1 4 5,2 3,True
+bot_silent,00021,3,1,1,2,1 4,1 4 5,2 3,True
+bot_silent,00022,1,1,1,2,1 2,1 2 3 4 5,,True
+bot_silent,00022,2,1,2,3,1 2 4,1 2 3 4 5,,True
+bot_silent,00022,3,1,3,2,2 5,2 3,1 4 5,False
+bot_silent,00022,3,2,4,2,1 4,1 4 5,2 3,True
+bot_silent,00022,4,1,5,3,2 3 5,2 3 5,1 4,True
+bot_silent,00022,5,1,1,3,1 3 4,1 4,2 3 5,False
+bot_silent,00022,5,2,2,3,2 3 5,2 3 5,1 4,True
+bot_silent,00023,1,1,3,2,3 4,2 3 4,1 5,True
+bot_silent,00023,2,1,4,3,2 3 4,2 3 4,1 5,True
+bot_silent,00023,3,1,5,2,2 5,2 3 5,1 4,True
+bot_silent,00023,4,1,1,3,1 2 5,1 2 5,3 4,True
+bot_silent,00024,1,1,5,2,3 4,2 3 4,1 5,True
+bot_silent,00024,2,1,1,3,1 2 3,1 3,2 4 5,False
+bot_silent,00024,2,2,2,3,1 2 5,2 4 5,1 3,True
+bot_silent,00024,3,1,3,2,1 3,1 3 5,2 4,True
+bot_silent,00024,4,1,4,3,1 4 5,4 5,1 2 3,False
+bot_silent,00024,4,2,5,3,1 3 5,4 5,1 2 3,False
+bot_silent,00024,4,3,1,3,1 2 3,1 2,3 4 5,False
+bot_silent,00024,4,4,2,3,1 2 3,1 2 3,4 5,True
+bot_silent,00024,5,1,3,3,1 2 3,1 2 3 5,4,True
+bot_silent,00025,1,1,4,2,1 4,1 4 5,2 3,True
+bot_silent,00025,2,1,5,3,1 4 5,1 5,2 3 4,False
+bot_silent,00025,2,2,1,3,1 4 5,1 4 5,2 3,True
+bot_silent,00025,3,1,2,2,2 3,2 3,1 4 5,False
+bot_silent,00025,3,2,3,2,1 3,2 3,1 4 5,False
+bot_silent,00025,3,3,4,2,4 5,1 4 5,2 3,True
+bot_silent,00026,1,1,5,2,1 5,1 4 5,2 3,True
+bot_silent,00026,2,1,1,3,1 4 5,1 4 5,2 3,True
+bot_silent,00026,3,1,2,2,2 4,2 3,1 4 5,False
+bot_silent,00026,3,2,3,2,2 3,2 3,1 4 5,False
+bot_silent,00026,3,3,4,2,1 4,1 4 5,2 3,True
+bot_silent,00027,1,1,3,2,3 5,3 4 5,1 2,True
+bot_silent,00027,2,1,4,3,3 4 5,4 5,1 2 3,False
+bot_silent,00027,2,2,5,3,1 4 5,4 5,1 2 3,False
+bot_silent,00027,2,3,1,3,1 2 4,1 2 4,3 5,True
+bot_silent,00027,3,1,2,2,2 5,2,1 3 4 5,False
+bot_silent,00027,3,2,3,2,4 5,3 4 5,1 2,True
+bot_silent,00028,1,1,2,2,2 3,2 3,1 4 5,False
+bot_silent,00028,1,2,3,2,3 5,1 2 3 5,4,True
+bot_silent,00028,2,1,4,3,2 3 5,1 2 4 5,3,True
+bot_silent,00028,3,1,5,2,1 5,1 3 4 5,2,True
+bot_silent,00028,4,1,1,3,1 2 5,1 5,2 3 4,False
+bot_silent,00028,4,2,2,3,2 3 4,2 3 4,1 5,True
+bot_silent,00028,5,1,3,3,2 3 4,2 3 4,1 5,True
+bot_silent,00029,1,1,2,2,2 3,1 2 3,4 5,True
+bot_silent,00029,2,1,3,3,1 2 3,1 2 3,4 5,True
+bot_silent,00029,3,1,4,2,4 5,2 4 5,1 3,True
+bot_silent,00029,4,1,5,3,2 4 5,2 4,1 3 5,False
+bot_silent,00029,4,2,1,3,1 2 3,1 3,2 4 5,False
+bot_silent,00029,4,3,2,3,2 4 5,2 4 5,1 3,True
+bot_silent,00030,1,1,3,2,2 3,2 3,1 4 5,False
+bot_silent,00030,1,2,4,2,1 4,4 5,1 2 3,False
+bot_silent,00030,1,3,5,2,4 5,4 5,1 2 3,False
+bot_silent,00030,1,4,1,2,1 4,4 5,1 2 3,False
+bot_silent,00030,1,5,2,2,2 3,1 2 3 4 5,,True
+bot_silent,00030,2,1,3,3,1 2 3,2 3,1 4 5,False
+bot_silent,00030,2,2,4,3,1 4 5,1 4 5,2 3,True
+bot_silent,00030,3,1,5,2,4 5,1 4 5,2 3,True
+bot_silent,00030,4,1,1,3,1 4 5,1 4 5,2 3,True
+bot_silent,00031,1,1,2,2,2 3,2 3,1 4 5,False
+bot_silent,00031,1,2,3,2,2 3,2 3 4,1 5,True
+bot_silent,00031,2,1,4,3,2 3 4,2 3 4,1 5,True
+bot_silent,00031,3,1,5,2,1 5,1 2 4 5,3,True
+bot_silent,00031,4,1,1,3,1 2 5,1 5,2 3 4,False
+bot_silent,00031,4,2,2,3,3 4 5,1 2 5,3 4,True
+bot_silent,00031,5,1,3,3,2 3 4,2 3 4,1 5,True
+bot_silent,00032,1,1,3,2,2 3,1 2,3 4 5,False
+bot_silent,00032,1,2,4,2,1 4,1 4,2 3 5,False
+bot_silent,00032,1,3,5,2,4 5,2 4 5,1 3,True
+bot_silent,00032,2,1,1,3,1 2 3,1,2 3 4 5,False
+bot_silent,00032,2,2,2,3,2 4 5,2 4 5,1 3,True
+bot_silent,00032,3,1,3,2,4 5,2 3 4 5,1,True
+bot_silent,00033,1,1,1,2,1 3,1 3 5,2 4,True
+bot_silent,00033,2,1,2,3,2 3 4,2,1 3 4 5,False
+bot_silent,00033,2,2,3,3,1 3 5,1 3 5,2 4,True
+bot_silent,00033,3,1,4,2,1 3,1 3 5,2 4,True
+bot_silent,00034,1,1,1,2,1 2,1 3,2 4 5,False
+bot_silent,00034,1,2,2,2,2 3,2 3,1 4 5,False
+bot_silent,00034,1,3,3,2,3 4,2 3 4,1 5,True
+bot_silent,00034,2,1,4,3,2 3 4,2 3 4,1 5,True
+bot_silent,00034,3,1,5,2,2 4,2 3 4 5,1,True
+bot_silent,00035,1,1,4,2,2 4,2 4 5,1 3,True
+bot_silent,00035,2,1,5,3,1 3 5,1 3 5,2 4,True
+bot_silent,00035,3,1,1,2,1 5,1 3 5,2 4,True
+bot_silent,00035,4,1,2,3,2 3 4,2 4,1 3 5,False
+bot_silent,00035,4,2,3,3,1 3 5,1 3 5,2 4,True
+bot_silent,00036,1,1,1,2,1 2,1 5,2 3 4,False
+bot_silent,00036,1,2,2,2,2 4,3 4,1 2 5,False
+bot_silent,00036,1,3,3,2,3 4,3 4,1 2 5,False
+bot_silent,00036,1,4,4,2,1 4,1 4 5,2 3,True
+bot_silent,00036,2,1,5,3,1 3 5,1 5,2 3 4,False
+bot_silent,00036,2,2,1,3,1 2 5,1 5,2 3 4,False
+bot_silent,00036,2,3,2,3,2 3 4,2 3 4,1 5,True
+bot_silent,00036,3,1,3,2,2 3,2 3 4,1 5,True
+bot_silent,00036,4,1,4,3,2 3 4,2 3 4,1 5,True
+bot_silent,00037,1,1,4,2,3 4,1 4,2 3 5,False
+bot_silent,00037,1,2,5,2,1 5,1 2 5,3 4,True
+bot_silent,00037,2,1,1,3,1 2 4,1 2 5,3 4,True
+bot_silent,00037,3,1,2,2,2 5,2 5,1 3 4,False
+bot_silent,00037,3,2,3,2,3 4,1 3 4,2 5,True
+bot_silent,00037,4,1,4,3,1 3 4,1 3 4,2 5,True
+bot_silent,00037,5,1,5,3,1 2 5,2 5,1 3 4,False
+bot_silent,00037,5,2,1,3,1 3 4,1 3 4,2 5,True
+bot_silent,00038,1,1,1,2,1 5,1 2 3 4 5,,True
+bot_silent,00038,2,1,2,3,2 3 4,2 3 4,1 5,True
+bot_silent,00038,3,1,3,2,2 3,2 3 4,1 5,True
+bot_silent,00038,4,1,4,3,2 4 5,1 5,2 3 4,False
+bot_silent,00038,4,2,5,3,1 3 5,1 5,2 3 4,False
+bot_silent,00038,4,3,1,3,1 2 5,1 5,2 3 4,False
+bot_silent,00038,4,4,2,3,2 3 4,2 3 4,1 5,True
+bot_silent,00039,1,1,5,2,1 5,1 5,2 3 4,False
+bot_silent,00039,1,2,1,2,1 2,1 2 4,3 5,True
+bot_silent,00039,2,1,2,3,2 3 4,2 4,1 3 5,False
+bot_silent,00039,2,2,3,3,1 3 4,1 2 3 4,5,True
+bot_silent,00039,3,1,4,2,2 4,2 4,1 3 5,False
+bot_silent,00039,3,2,5,2,1 5,1 5,2 3 4,False
+bot_silent,00039,3,3,1,2,1 5,1 5,2 3 4,False
+bot_silent,00039,3,4,2,2,1 2,2 4,1 3 5,False
+bot_silent,00039,3,5,3,2,2 3,1 3,2 4 5,False
+bot_silent,00040,1,1,5,2,1 5,2 4 5,1 3,True
+bot_silent,00040,2,1,1,3,1 2 3,2 3,1 4 5,False
+bot_silent,00040,2,2,2,3,2 3 5,2 4 5,1 3,True
+bot_silent,00040,3,1,3,2,1 3,1 3,2 4 5,False
+bot_silent,00040,3,2,4,2,3 4,4 5,1 2 3,False
+bot_silent,00040,3,3,5,2,1 5,2 4 5,1 3,True
+bot_silent,00040,4,1,1,3,1 2 3,1 3,2 4 5,False
+bot_silent,00040,4,2,2,3,2 4 5,2 4 5,1 3,True
+bot_silent,00040,5,1,3,3,1 2 3,1 2 3,4 5,True
+chat,00000,1,1,1,2,1 4,1 2 3 5,4,True
+chat,00000,2,1,2,3,2 3 5,1 2 3 5,4,True
+chat,00000,3,1,3,2,2 3,1 3,2 4 5,False
+chat,00000,3,2,4,2,4 5,2 4 5,1 3,True
+chat,00000,4,1,5,3,2 4 5,2 4 5,1 3,True
+chat,00000,5,1,1,3,1 3 5,1 3,2 4 5,False
+chat,00000,5,2,2,3,2 4 5,2 4 5,1 3,True
+chat,00001,1,1,4,2,2 4,1 2 3 4,5,True
+chat,00001,2,1,5,3,1 3 5,1 5,2 3 4,False
+chat,00001,2,2,1,3,2 3 4,1 2 3,4 5,True
+chat,00001,3,1,2,2,2 3,2 3,1 4 5,False
+chat,00001,3,2,3,2,3 4,1 2 3 5,4,True
+chat,00002,1,1,3,2,2 3,1 2 3 5,4,True
+chat,00002,2,1,4,3,2 4 5,4 5,1 2 3,False
+chat,00002,2,2,5,3,1 2 5,2 4 5,1 3,True
+chat,00002,3,1,1,2,1 3,1 3,2 4 5,False
+chat,00002,3,2,2,2,2 3,1 2 3,4 5,True
+chat,00002,4,1,3,3,1 2 3,1 2 3,4 5,True
+chat,00003,1,1,3,2,3 4,1 2 3 4 5,,True
+chat,00003,2,1,4,3,1 2 4,1 3 4 5,2,True
+chat,00003,3,1,5,2,3 5,1 3 4 5,2,True
+chat,00003,4,1,1,3,1 3 5,1 3 4 5,2,True
+chat,00003,5,1,2,3,2 3 4,2 3 4,1 5,True
+chat,00004,1,1,1,2,1 3,1 2 4 5,3,True
+chat,00004,2,1,2,3,2 3 4,2 4 5,1 3,True
+chat,00004,3,1,3,2,3 5,2 3 5,1 4,True
+chat,00004,4,1,4,3,1 2 4,2 4 5,1 3,True
+chat,00005,1,1,1,2,1 3,1 2 3 4,5,True
+chat,00005,2,1,2,3,2 4 5,2 4 5,1 3,True
+chat,00005,3,1,3,2,1 3,1 3 4,2 5,True
+chat,00005,4,1,4,3,1 3 4,1 3 4,2 5,True
+chat,00006,1,1,2,2,2 4,1 2,3 4 5,False
+chat,00006,1,2,3,2,1 3,1 3 5,2 4,True
+chat,00006,2,1,4,3,1 2 4,1 2 4,3 5,True
+chat,00006,3,1,5,2,1 3,3 5,1 2 4,False
+chat,00006,3,2,1,2,1 4,1 2 4,3 5,True
+chat,00007,1,1,4,2,1 4,1 3 4 5,2,True
+chat,00007,2,1,5,3,1 3 5,1 3 5,2 4,True
+chat,00007,3,1,1,2,1 4,1 2 4,3 5,True
+chat,00007,4,1,2,3,1 2 4,1 2 4,3 5,True
+chat,00008,1,1,3,2,1 3,2 3 5,1 4,True
+chat,00008,2,1,4,3,2 4 5,2 3 4,1 5,True
+chat,00008,3,1,5,2,2 5,2 3 4 5,1,True
+chat,00008,4,1,1,3,1 4 5,1 4 5,2 3,True
+chat,00009,1,1,4,2,4 5,2 4 5,1 3,True
+chat,00009,2,1,5,3,2 4 5,2 4 5,1 3,True
+chat,00009,3,1,1,2,1 3,1 3 4,2 5,True
+chat,00009,4,1,2,3,2 4 5,2 5,1 3 4,False
+chat,00009,4,2,3,3,1 3 4,1 3 4,2 5,True
+chat,00010,1,1,1,2,1 3,1 2 5,3 4,True
+chat,00010,2,1,2,3,1 2 5,1 2 5,3 4,True
+chat,00010,3,1,3,2,2 3,1 2 3 4,5,True
+chat,00010,4,1,4,3,2 3 4,1 2 3 4,5,True
+chat,00011,1,1,1,2,1 2,1 2 3 4,5,True
+chat,00011,2,1,2,3,1 2 3,1 2 3 5,4,True
+chat,00011,3,1,3,2,1 3,1 2 3 5,4,True
+chat,00011,4,1,4,3,1 2 4,1 2 4,3 5,True
+chat,00012,1,1,1,2,1 3,1 2 3 4,5,True
+chat,00012,2,1,2,3,2 3 4,2 3 4,1 5,True
+chat,00012,3,1,3,2,2 3,2 3,1 4 5,False
+chat,00012,3,2,4,2,1 4,1 4 5,2 3,True
+chat,00012,4,1,5,3,1 4 5,1 4 5,2 3,True
+chat,00013,1,1,2,2,2 4,1 2 4,3 5,True
+chat,00013,2,1,3,3,1 3 5,1 2 3 4,5,True
+chat,00013,3,1,4,2,2 4,1 2 3 4,5,True
+chat,00013,4,1,5,3,3 4 5,4 5,1 2 3,False
+chat,00013,4,2,1,3,1 2 4,1 2 4,3 5,True
+chat,00013,5,1,2,3,1 2 3,1 2,3 4 5,False
+chat,00013,5,2,3,3,3 4 5,3 4 5,1 2,True
+chat,00014,1,1,5,2,2 5,1 2 3 5,4,True
+chat,00014,2,1,1,3,1 2 3,1 2 3 5,4,True
+chat,00014,3,1,2,2,1 2,1 2 4 5,3,True
+chat,00015,1,1,1,2,1 2,1 3 4,2 5,True
+chat,00015,2,1,2,3,2 4 5,1 2 4 5,3,True
+chat,00015,3,1,3,2,3 5,1 3 5,2 4,True
+chat,00015,4,1,4,3,2 4 5,2 4 5,1 3,True
+chat,00016,1,1,1,2,1 4,1 2 3 5,4,True
+chat,00016,2,1,2,3,2 3 4,2 3 4 5,1,True
+chat,00016,3,1,3,2,1 3,2 3 5,1 4,True
+chat,00016,4,1,4,3,2 4 5,2 3 4 5,1,True
+chat,00016,5,1,5,3,2 3 5,2 3 5,1 4,True
+chat,00017,1,1,1,2,1 4,1 2 4 5,3,True
+chat,00017,2,1,2,3,2 4 5,2 4 5,1 3,True
+chat,00017,3,1,3,2,1 3,3 5,1 2 4,False
+chat,00017,3,2,4,2,1 4,1 2 4,3 5,True
+chat,00017,4,1,5,3,1 3 5,3 5,1 2 4,False
+chat,00017,4,2,1,3,1 2 4,1 2 4,3 5,True
+chat,00017,5,1,2,3,3 4 5,2 4,1 3 5,False
+chat,00017,5,2,3,3,1 3 5,1 3 5,2 4,True
+chat,00018,1,1,5,2,1 5,2 3 5,1 4,True
+chat,00018,2,1,1,3,1 2 4,1 4,2 3 5,False
+chat,00018,2,2,2,3,2 3 5,2 3 5,1 4,True
+chat,00018,3,1,3,2,3 4,3 5,1 2 4,False
+chat,00018,3,2,4,2,1 4,1 2 4,3 5,True
+chat,00018,4,1,5,3,1 4 5,3 5,1 2 4,False
+chat,00018,4,2,1,3,1 2 4,1 2 4,3 5,True
+chat,00019,1,1,3,2,3 4,1 3 4,2 5,True
+chat,00019,2,1,4,3,1 3 4,1 2 3 4,5,True
+chat,00019,3,1,5,2,2 5,2 5,1 3 4,False
+chat,00019,3,2,1,2,1 3,1 3 4,2 5,True
+chat,00020,1,1,5,2,4 5,2 4 5,1 3,True
+chat,00020,2,1,1,3,1 3 4,1 3 4,2 5,True
+chat,00020,3,1,2,2,2 5,2 5,1 3 4,False
+chat,00020,3,2,3,2,3 4,1 3,2 4 5,False
+chat,00020,3,3,4,2,4 5,4 5,1 2 3,False
+chat,00020,3,4,5,2,2 5,2 4 5,1 3,True
+chat,00020,4,1,1,3,1 2 3,1 3,2 4 5,False
+chat,00020,4,2,2,3,2 4 5,2 4 5,1 3,True
+chat,00021,1,1,2,2,2 4,1 2 3,4 5,True
+chat,00021,2,1,3,3,1 2 3,1 2 3,4 5,True
+chat,00021,3,1,4,2,4 5,1 2 4 5,3,True
+chat,00021,4,1,5,3,1 4 5,1 4 5,2 3,True
+chat,00022,1,1,1,2,1 3,1 4 5,2 3,True
+chat,00022,2,1,2,3,2 4 5,1 2 4 5,3,True
+chat,00022,3,1,3,2,2 3,3,1 2 4 5,False
+chat,00022,3,2,4,2,1 5,1 4 5,2 3,True
+chat,00022,4,1,5,3,2 3 5,3 5,1 2 4,False
+chat,00022,4,2,1,3,2 3 4,1 2 4,3 5,True
+chat,00023,1,1,3,2,1 3,2 3 4,1 5,True
+chat,00023,2,1,4,3,1 3 4,2 3 4,1 5,True
+chat,00023,3,1,5,2,1 2,2 5,1 3 4,False
+chat,00023,3,2,1,2,1 5,1 2 5,3 4,True
+chat,00023,4,1,2,3,1 2 5,1 2 5,3 4,True
+chat,00024,1,1,5,2,1 5,2 3 4 5,1,True
+chat,00024,2,1,1,3,1 2 3,1 2 3,4 5,True
+chat,00024,3,1,2,2,2 3,1 2 3,4 5,True
+chat,00025,1,1,4,2,3 4,2 3 4 5,1,True
+chat,00025,2,1,5,3,1 2 5,2 3 5,1 4,True
+chat,00025,3,1,1,2,1 5,1,2 3 4 5,False
+chat,00025,3,2,2,2,2 5,2 3 5,1 4,True
+chat,00026,1,1,5,2,4 5,2 3 4 5,1,True
+chat,00026,2,1,1,3,1 2 3,1 2 3 5,4,True
+chat,00026,3,1,2,2,2 5,2 3 5,1 4,True
+chat,00026,4,1,3,3,1 2 3,2 3,1 4 5,False
+chat,00026,4,2,4,3,1 4 5,1 4 5,2 3,True
+chat,00026,5,1,5,3,1 4 5,1 4 5,2 3,True
+chat,00027,1,1,3,2,3 4,3 4 5,1 2,True
+chat,00027,2,1,4,3,2 3 5,1 3 4 5,2,True
+chat,00027,3,1,5,2,1 5,2 5,1 3 4,False
+chat,00027,3,2,1,2,1 2,1 2,3 4 5,False
+chat,00027,3,3,2,2,1 2,1 2,3 4 5,False
+chat,00027,3,4,3,2,4 5,3 4,1 2 5,False
+chat,00027,3,5,4,2,3 4,1 2 3 4 5,,True
+chat,00028,1,1,2,2,2 3,2 3 4 5,1,True
+chat,00028,2,1,3,3,3 4 5,1 2 3 5,4,True
+chat,00028,3,1,4,2,2 4,2 4,1 3 5,False
+chat,00028,3,2,5,2,3 5,1 2 3 5,4,True
+chat,00028,4,1,1,3,1 2 3,1 2 3 5,4,True
+chat,00028,5,1,2,3,2 3 4,2 3 4 5,1,True
+chat,00029,1,1,2,2,2 5,1 2 3 4 5,,True
+chat,00029,2,1,3,3,1 3 5,1 3 5,2 4,True
+chat,00029,3,1,4,2,2 4,1 2 4 5,3,True
+chat,00029,4,1,5,3,2 4 5,2 4 5,1 3,True
+chat,00030,1,1,3,2,1 3,1 2 3,4 5,True
+chat,00030,2,1,4,3,1 2 4,1 2 3 4,5,True
+chat,00030,3,1,5,2,4 5,2 5,1 3 4,False
+chat,00030,3,2,1,2,1 2,1 2 3,4 5,True
+chat,00031,1,1,2,2,2 4,2 3 4,1 5,True
+chat,00031,2,1,3,3,3 4 5,1 3 4 5,2,True
+chat,00031,3,1,4,2,1 4,1 4 5,2 3,True
+chat,00031,4,1,5,3,2 3 5,1 3 5,2 4,True
+chat,00032,1,1,3,2,3 4,1 2 3 4,5,True
+chat,00032,2,1,4,3,1 3 4,1 2 3 4,5,True
+chat,00032,3,1,5,2,2 5,2 5,1 3 4,False
+chat,00032,3,2,1,2,1 4,1 3,2 4 5,False
+chat,00032,3,3,2,2,2 5,2 3 5,1 4,True
+chat,00032,4,1,3,3,2 3 4,1 3,2 4 5,False
+chat,00032,4,2,4,3,2 4 5,2 4 5,1 3,True
+chat,00033,1,1,1,2,1 5,1 2 4 5,3,True
+chat,00033,2,1,2,3,1 2 4,2 4 5,1 3,True
+chat,00033,3,1,3,2,3 5,1 3,2 4 5,False
+chat,00033,3,2,4,2,4 5,2 4,1 3 5,False
+chat,00033,3,3,5,2,4 5,2 4 5,1 3,True
+chat,00033,4,1,1,3,1 3 5,1 3,2 4 5,False
+chat,00033,4,2,2,3,2 3 4,2 4,1 3 5,False
+chat,00033,4,3,3,3,1 3 5,1 3 5,2 4,True
+chat,00033,5,1,4,3,1 3 4,2 4,1 3 5,False
+chat,00033,5,2,5,3,1 3 5,1 3 5,2 4,True
+chat,00034,1,1,1,2,1 3,1 3 5,2 4,True
+chat,00034,2,1,2,3,2 3 4,2,1 3 4 5,False
+chat,00034,2,2,3,3,1 3 5,1 3 5,2 4,True
+chat,00034,3,1,4,2,2 4,2 4,1 3 5,False
+chat,00034,3,2,5,2,3 5,1 3 5,2 4,True
+chat,00034,4,1,1,3,3 4 5,1 5,2 3 4,False
+chat,00034,4,2,2,3,2 3 4,2 3,1 4 5,False
+chat,00034,4,3,3,3,2 3 4,2 3 4,1 5,True
+chat,00034,5,1,4,3,2 3 4,2 3 4,1 5,True
+chat,00035,1,1,4,2,1 4,2 4 5,1 3,True
+chat,00035,2,1,5,3,1 3 5,3 5,1 2 4,False
+chat,00035,2,2,1,3,1 2 3,2 4 5,1 3,True
+chat,00035,3,1,2,2,4 5,2 4 5,1 3,True
+chat,00035,4,1,3,3,1 3 5,3,1 2 4 5,False
+chat,00035,4,2,4,3,1 4 5,1 2 4 5,3,True
+chat,00035,5,1,5,3,2 4 5,2 4 5,1 3,True
+chat,00036,1,1,1,2,1 4,1 2 4 5,3,True
+chat,00036,2,1,2,3,2 4 5,1 2 4 5,3,True
+chat,00036,3,1,3,2,3 4,3 4,1 2 5,False
+chat,00036,3,2,4,2,1 4,1 4 5,2 3,True
+chat,00036,4,1,5,3,1 3 4,1 2 4 5,3,True
+chat,00036,5,1,1,3,1 2 3,1 2 5,3 4,True
+chat,00037,1,1,4,2,3 4,1 2 3 4,5,True
+chat,00037,2,1,5,3,2 3 5,2 3 5,1 4,True
+chat,00037,3,1,1,2,1 4,1 3 4,2 5,True
+chat,00037,4,1,2,3,2 4 5,2 5,1 3 4,False
+chat,00037,4,2,3,3,1 3 4,1 2 3 4,5,True
+chat,00038,1,1,1,2,1 2,1 2 3 5,4,True
+chat,00038,2,1,2,3,2 3 4,2 3 4,1 5,True
+chat,00038,3,1,3,2,3 4,3 4,1 2 5,False
+chat,00038,3,2,4,2,2 4,2 3 4,1 5,True
+chat,00038,4,1,5,3,2 3 5,1 2 3 5,4,True
+chat,00038,5,1,1,3,3 4 5,1 5,2 3 4,False
+chat,00038,5,2,2,3,2 3 4,2 3 4,1 5,True
+chat,00039,1,1,5,2,1 5,1 5,2 3 4,False
+chat,00039,1,2,1,2,1 3,1 3 5,2 4,True
+chat,00039,2,1,2,3,2 3 4,2 4,1 3 5,False
+chat,00039,2,2,3,3,1 3 5,1 3 5,2 4,True
+chat,00039,3,1,4,2,2 4,2 4,1 3 5,False
+chat,00039,3,2,5,2,1 3,1 3 5,2 4,True
+chat,00040,1,1,5,2,2 5,2 4 5,1 3,True
+chat,00040,2,1,1,3,1 2 4,1 2 4 5,3,True
+chat,00040,3,1,2,2,2 5,2 4 5,1 3,True
+chat,00040,4,1,3,3,1 2 3,1 2 3,4 5,True
+chat_advice,00000,1,1,1,2,1 2,1 2 3 5,4,True
+chat_advice,00000,2,1,2,3,1 2 5,1 2 3 5,4,True
+chat_advice,00000,3,1,3,2,3 4,1 3 5,2 4,True
+chat_advice,00000,4,1,4,3,2 4 5,4,1 2 3 5,False
+chat_advice,00000,4,2,5,3,2 4 5,4 5,1 2 3,False
+chat_advice,00000,4,3,1,3,1 3 5,1 3,2 4 5,False
+chat_advice,00000,4,4,2,3,2 4 5,2 4 5,1 3,True
+chat_advice,00000,5,1,3,3,2 4 5,2 4 5,1 3,True
+chat_advice,00001,1,1,4,2,4 5,1 2 4 5,3,True
+chat_advice,00001,2,1,5,3,1 2 5,1 2 5,3 4,True
+chat_advice,00001,3,1,1,2,1 3,1 5,2 3 4,False
+chat_advice,00001,3,2,2,2,2 4,2 3 4,1 5,True
+chat_advice,00001,4,1,3,3,2 3 4,2 3 4,1 5,True
+chat_advice,00002,1,1,3,2,3 4,3 4 5,1 2,True
+chat_advice,00002,2,1,4,3,1 3 4,2 3 4 5,1,True
+chat_advice,00002,3,1,5,2,4 5,4 5,1 2 3,False
+chat_advice,00002,3,2,1,2,1 3,1 2 3,4 5,True
+chat_advice,00003,1,1,3,2,1 3,1 3 4 5,2,True
+chat_advice,00003,2,1,4,3,1 3 4,1 3 4 5,2,True
+chat_advice,00003,3,1,5,2,2 5,1 5,2 3 4,False
+chat_advice,00003,3,2,1,2,1 3,1 3 5,2 4,True
+chat_advice,00003,4,1,2,3,2 3 4,2 3 4,1 5,True
+chat_advice,00003,5,1,3,3,3 4 5,1 3 5,2 4,True
+chat_advice,00004,1,1,1,2,1 4,1 2 4 5,3,True
+chat_advice,00004,2,1,2,3,1 2 4,2 4 5,1 3,True
+chat_advice,00004,3,1,3,2,3 4,1 3 4,2 5,True
+chat_advice,00005,1,1,1,2,1 3,1 3 4 5,2,True
+chat_advice,00005,2,1,2,3,2 4 5,2 5,1 3 4,False
+chat_advice,00005,2,2,3,3,1 3 4,1 3,2 4 5,False
+chat_advice,00005,2,3,4,3,1 4 5,1 2 3 4 5,,True
+chat_advice,00005,3,1,5,2,3 5,2 5,1 3 4,False
+chat_advice,00005,3,2,1,2,3 4,1 3 4,2 5,True
+chat_advice,00005,4,1,2,3,2 3 4,2 4 5,1 3,True
+chat_advice,00005,5,1,3,3,1 3 4,1 3,2 4 5,False
+chat_advice,00005,5,2,4,3,1 2 4,2 4 5,1 3,True
+chat_advice,00006,1,1,2,2,2 4,1 2 4 5,3,True
+chat_advice,00006,2,1,3,3,1 3 5,1 3 5,2 4,True
+chat_advice,00006,3,1,4,2,2 4,1 2 4,3 5,True
+chat_advice,00006,4,1,5,3,1 3 5,3 5,1 2 4,False
+chat_advice,00006,4,2,1,3,1 2 4,1 2 4,3 5,True
+chat_advice,00007,1,1,4,2,1 4,1 3 4 5,2,True
+chat_advice,00007,2,1,5,3,3 4 5,1 3 5,2 4,True
+chat_advice,00007,3,1,1,2,1 4,1 4,2 3 5,False
+chat_advice,00007,3,2,2,2,2 3,2 3 5,1 4,True
+chat_advice,00007,4,1,3,3,1 3 5,3 5,1 2 4,False
+chat_advice,00007,4,2,4,3,1 2 4,1 2 4,3 5,True
+chat_advice,00007,5,1,5,3,1 3 5,3 5,1 2 4,False
+chat_advice,00007,5,2,1,3,1 2 4,1 2 4,3 5,True
+chat_advice,00008,1,1,3,2,3 4,2 3 4 5,1,True
+chat_advice,00008,2,1,4,3,2 3 4,2 3 4 5,1,True
+chat_advice,00008,3,1,5,2,1 5,1 4 5,2 3,True
+chat_advice,00008,4,1,1,3,1 4 5,1 4 5,2 3,True
+chat_advice,00009,1,1,4,2,4 5,2 3 4 5,1,True
+chat_advice,00009,2,1,5,3,2 3 5,2 3 5,1 4,True
+chat_advice,00009,3,1,1,2,1 3,1 3,2 4 5,False
+chat_advice,00009,3,2,2,2,1 4,1 3 4 5,2,True
+chat_advice,00009,4,1,3,3,1 3 4,1 3 4,2 5,True
+chat_advice,00010,1,1,1,2,1 3,1 2 3 5,4,True
+chat_advice,00010,2,1,2,3,1 2 3,1 2 3 5,4,True
+chat_advice,00010,3,1,3,2,2 3,2 3 4 5,1,True
+chat_advice,00011,1,1,1,2,1 2,1 4,2 3 5,False
+chat_advice,00011,1,2,2,2,2 5,2 3 5,1 4,True
+chat_advice,00011,2,1,3,3,2 3 5,2 3 5,1 4,True
+chat_advice,00011,3,1,4,2,2 4,1 2 4,3 5,True
+chat_advice,00011,4,1,5,3,1 2 4,1 2 4,3 5,True
+chat_advice,00012,1,1,1,2,1 3,1 2 3 4,5,True
+chat_advice,00012,2,1,2,3,1 2 3,2 3,1 4 5,False
+chat_advice,00012,2,2,3,3,2 3 4,2 3 4,1 5,True
+chat_advice,00012,3,1,4,2,1 4,4 5,1 2 3,False
+chat_advice,00012,3,2,5,2,4 5,4 5,1 2 3,False
+chat_advice,00012,3,3,1,2,1 5,1 4 5,2 3,True
+chat_advice,00012,4,1,2,3,1 2 4,2 3,1 4 5,False
+chat_advice,00012,4,2,3,3,1 4 5,1 4 5,2 3,True
+chat_advice,00013,1,1,2,2,2 5,1 2 4,3 5,True
+chat_advice,00013,2,1,3,3,1 3 4,1 2 3 4,5,True
+chat_advice,00013,3,1,4,2,3 4,4 5,1 2 3,False
+chat_advice,00013,3,2,5,2,4 5,3 4 5,1 2,True
+chat_advice,00014,1,1,5,2,3 5,1 3 5,2 4,True
+chat_advice,00014,2,1,1,3,1 2 4,1 2 4,3 5,True
+chat_advice,00014,3,1,2,2,2 4,1 2 4,3 5,True
+chat_advice,00014,4,1,3,3,1 3 5,3 5,1 2 4,False
+chat_advice,00014,4,2,4,3,1 2 4,1 2 4,3 5,True
+chat_advice,00015,1,1,1,2,1 2,1 3 4,2 5,True
+chat_advice,00015,2,1,2,3,2 4 5,2 4 5,1 3,True
+chat_advice,00015,3,1,3,2,3 5,1 3 5,2 4,True
+chat_advice,00015,4,1,4,3,2 4 5,1 2 4 5,3,True
+chat_advice,00016,1,1,1,2,1 4,1 2 4 5,3,True
+chat_advice,00016,2,1,2,3,1 2 3,2 3,1 4 5,False
+chat_advice,00016,2,2,3,3,1 3 5,1 2 3 5,4,True
+chat_advice,00016,3,1,4,2,4 5,1 4 5,2 3,True
+chat_advice,00017,1,1,1,2,1 5,1 2 3 5,4,True
+chat_advice,00017,2,1,2,3,2 4 5,2 4 5,1 3,True
+chat_advice,00017,3,1,3,2,1 3,1 3 5,2 4,True
+chat_advice,00017,4,1,4,3,1 2 4,2 4,1 3 5,False
+chat_advice,00017,4,2,5,3,1 3 5,1 3 5,2 4,True
+chat_advice,00018,1,1,5,2,2 5,2 3 5,1 4,True
+chat_advice,00018,2,1,1,3,1 2 4,1 2 4,3 5,True
+chat_advice,00018,3,1,2,2,2 4,1 2,3 4 5,False
+chat_advice,00018,3,2,3,2,1 3,3 5,1 2 4,False
+chat_advice,00018,3,3,4,2,1 4,1 2 4,3 5,True
+chat_advice,00019,1,1,3,2,3 4,1 2 3 4,5,True
+chat_advice,00019,2,1,4,3,1 2 4,2 4 5,1 3,True
+chat_advice,00019,3,1,5,2,4 5,2 4 5,1 3,True
+chat_advice,00019,4,1,1,3,1 3 4,1,2 3 4 5,False
+chat_advice,00019,4,2,2,3,2 3 4,2 4 5,1 3,True
+chat_advice,00020,1,1,5,2,4 5,1 2 3 5,4,True
+chat_advice,00020,2,1,1,3,1 2 3,1 2 3,4 5,True
+chat_advice,00020,3,1,2,2,4 5,2 4 5,1 3,True
+chat_advice,00020,4,1,3,3,3 4 5,1 3,2 4 5,False
+chat_advice,00020,4,2,4,3,2 4 5,2 4 5,1 3,True
+chat_advice,00021,1,1,2,2,2 4,1 2 3 4,5,True
+chat_advice,00021,2,1,3,3,1 3 5,1 2 3 4 5,,True
+chat_advice,00021,3,1,4,2,4 5,1 4 5,2 3,True
+chat_advice,00022,1,1,1,2,1 2,1 4 5,2 3,True
+chat_advice,00022,2,1,2,3,2 4 5,1 2 4 5,3,True
+chat_advice,00022,3,1,3,2,2 3,3,1 2 4 5,False
+chat_advice,00022,3,2,4,2,1 4,1 4 5,2 3,True
+chat_advice,00022,4,1,5,3,2 3 5,2 3 5,1 4,True
+chat_advice,00023,1,1,3,2,1 3,1 2 3 4,5,True
+chat_advice,00023,2,1,4,3,1 2 4,1 2 3 4,5,True
+chat_advice,00023,3,1,5,2,2 5,2 5,1 3 4,False
+chat_advice,00023,3,2,1,2,1 5,1 5,2 3 4,False
+chat_advice,00023,3,3,2,2,2 5,2 5,1 3 4,False
+chat_advice,00023,3,4,3,2,3 4,3 4,1 2 5,False
+chat_advice,00023,3,5,4,2,1 4,1 2 3 4 5,,True
+chat_advice,00024,1,1,5,2,1 5,2 4 5,1 3,True
+chat_advice,00024,2,1,1,3,1 2 3,1 2 3,4 5,True
+chat_advice,00024,3,1,2,2,1 2,1 2,3 4 5,False
+chat_advice,00024,3,2,3,2,2 3,1 3,2 4 5,False
+chat_advice,00024,3,3,4,2,2 4,3 4 5,1 2,True
+chat_advice,00024,4,1,5,3,1 3 5,3 4 5,1 2,True
+chat_advice,00025,1,1,4,2,4 5,1 2 4 5,3,True
+chat_advice,00025,2,1,5,3,1 4 5,1 4 5,2 3,True
+chat_advice,00025,3,1,1,2,1 4,1 5,2 3 4,False
+chat_advice,00025,3,2,2,2,2 3,2 3,1 4 5,False
+chat_advice,00025,3,3,3,2,2 4,2 3 4 5,1,True
+chat_advice,00025,4,1,4,3,1 4 5,1 4 5,2 3,True
+chat_advice,00026,1,1,5,2,2 5,2 3 5,1 4,True
+chat_advice,00026,2,1,1,3,1 2 5,1 2 3 5,4,True
+chat_advice,00026,3,1,2,2,2 3,2 3 5,1 4,True
+chat_advice,00026,4,1,3,3,1 3 5,2 3,1 4 5,False
+chat_advice,00026,4,2,4,3,1 4 5,1 4 5,2 3,True
+chat_advice,00027,1,1,3,2,1 3,3 4 5,1 2,True
+chat_advice,00027,2,1,4,3,1 3 4,3 4 5,1 2,True
+chat_advice,00027,3,1,5,2,2 5,2 5,1 3 4,False
+chat_advice,00027,3,2,1,2,1 2,1 2,3 4 5,False
+chat_advice,00027,3,3,2,2,2 5,1 2 3 5,4,True
+chat_advice,00027,4,1,3,3,2 3 5,3 4 5,1 2,True
+chat_advice,00027,5,1,4,3,2 4 5,3 4 5,1 2,True
+chat_advice,00028,1,1,2,2,2 3,1 2 4 5,3,True
+chat_advice,00028,2,1,3,3,1 3 4,1 3 5,2 4,True
+chat_advice,00028,3,1,4,2,3 4,4,1 2 3 5,False
+chat_advice,00028,3,2,5,2,1 5,1 5,2 3 4,False
+chat_advice,00028,3,3,1,2,1 2,1 5,2 3 4,False
+chat_advice,00028,3,4,2,2,2 3,2 3 4,1 5,True
+chat_advice,00029,1,1,2,2,2 5,1 2 3 4 5,,True
+chat_advice,00029,2,1,3,3,1 3 4,1 3,2 4 5,False
+chat_advice,00029,2,2,4,3,2 4 5,2 4 5,1 3,True
+chat_advice,00029,3,1,5,2,2 5,2 4 5,1 3,True
+chat_advice,00030,1,1,3,2,1 3,2 3,1 4 5,False
+chat_advice,00030,1,2,4,2,1 4,1 4 5,2 3,True
+chat_advice,00030,2,1,5,3,1 4 5,1 4 5,2 3,True
+chat_advice,00030,3,1,1,2,1 4,1 4 5,2 3,True
+chat_advice,00031,1,1,2,2,2 3,1 2 3 4 5,,True
+chat_advice,00031,2,1,3,3,1 3 4,1 3 4 5,2,True
+chat_advice,00031,3,1,4,2,4 5,1 4 5,2 3,True
+chat_advice,00031,4,1,5,3,1 4 5,1 4 5,2 3,True
+chat_advice,00031,5,1,1,3,1 2 3,1 5,2 3 4,False
+chat_advice,00031,5,2,2,3,2 3 4,2 4,1 3 5,False
+chat_advice,00031,5,3,3,3,2 3 4,2 3 4 5,1,True
+chat_advice,00032,1,1,3,2,1 3,1 2 3,4 5,True
+chat_advice,00032,2,1,4,3,2 4 5,1 2 4 5,3,True
+chat_advice,00032,3,1,5,2,2 5,2 4 5,1 3,True
+chat_advice,00032,4,1,1,3,1 2 3,1 3,2 4 5,False
+chat_advice,00032,4,2,2,3,2 4 5,1 2 4 5,3,True
+chat_advice,00033,1,1,1,2,1 3,1 2 3,4 5,True
+chat_advice,00033,2,1,2,3,2 4 5,2 4,1 3 5,False
+chat_advice,00033,2,2,3,3,2 3 5,2 3 4 5,1,True
+chat_advice,00033,3,1,4,2,3 4,2 4,1 3 5,False
+chat_advice,00033,3,2,5,2,3 5,1 5,2 3 4,False
+chat_advice,00033,3,3,1,2,1 3,1 2 3 5,4,True
+chat_advice,00033,4,1,2,3,1 2 4,2 4,1 3 5,False
+chat_advice,00033,4,2,3,3,1 3 5,1 3 5,2 4,True
+chat_advice,00034,1,1,1,2,1 3,1 3 4 5,2,True
+chat_advice,00034,2,1,2,3,2 3 4,2 3 4,1 5,True
+chat_advice,00034,3,1,3,2,3 4,2 3 4,1 5,True
+chat_advice,00035,1,1,4,2,1 4,2 4 5,1 3,True
+chat_advice,00035,2,1,5,3,1 4 5,2 4 5,1 3,True
+chat_advice,00035,3,1,1,2,1 3,1 3 5,2 4,True
+chat_advice,00035,4,1,2,3,2 3 4,2 4,1 3 5,False
+chat_advice,00035,4,2,3,3,1 3 5,1 3 5,2 4,True
+chat_advice,00036,1,1,1,2,1 2,1 2 5,3 4,True
+chat_advice,00036,2,1,2,3,1 2 5,1 2 5,3 4,True
+chat_advice,00036,3,1,3,2,3 4,3,1 2 4 5,False
+chat_advice,00036,3,2,4,2,2 4,2 3 4,1 5,True
+chat_advice,00036,4,1,5,3,2 4 5,1 2 5,3 4,True
+chat_advice,00036,5,1,1,3,1 2 4,1 2 5,3 4,True
+chat_advice,00037,1,1,4,2,1 4,1 2 4,3 5,True
+chat_advice,00037,2,1,5,3,2 4 5,1 2 5,3 4,True
+chat_advice,00037,3,1,1,2,1 3,1 2 3 4,5,True
+chat_advice,00037,4,1,2,3,1 3 5,2 3 5,1 4,True
+chat_advice,00037,5,1,3,3,1 3 4,1 3 4,2 5,True
+chat_advice,00038,1,1,1,2,3 4,1 2 3 4,5,True
+chat_advice,00038,2,1,2,3,2 3 4,2 3 4,1 5,True
+chat_advice,00038,3,1,3,2,3 4,3 4,1 2 5,False
+chat_advice,00038,3,2,4,2,2 4,2 4,1 3 5,False
+chat_advice,00038,3,3,5,2,2 5,1 2 5,3 4,True
+chat_advice,00038,4,1,1,3,1 2 5,1 5,2 3 4,False
+chat_advice,00038,4,2,2,3,2 3 4,2 3 4,1 5,True
+chat_advice,00039,1,1,5,2,3 5,1 2 5,3 4,True
+chat_advice,00039,2,1,1,3,1 3 5,1 3 5,2 4,True
+chat_advice,00039,3,1,2,2,2 3,2 4,1 3 5,False
+chat_advice,00039,3,2,3,2,3 5,1 3 5,2 4,True
+chat_advice,00040,1,1,5,2,3 5,2 4 5,1 3,True
+chat_advice,00040,2,1,1,3,1 2 3,1 3,2 4 5,False
+chat_advice,00040,2,2,2,3,2 4 5,2 4 5,1 3,True
+chat_advice,00040,3,1,3,2,1 3,1 2 3,4 5,True
+chat_advice,00040,4,1,4,3,1 3 4,4,1 2 3 5,False
+chat_advice,00040,4,2,5,3,1 2 3,1 2 3 5,4,True
+silent,00000,1,1,1,2,1 3,1 3 5,2 4,True
+silent,00000,2,1,2,3,2 4 5,2 4 5,1 3,True
+silent,00000,3,1,3,2,1 3,1 3,2 4 5,False
+silent,00000,3,2,4,2,4 5,2 4 5,1 3,True
+silent,00000,4,1,5,3,2 4 5,2 4 5,1 3,True
+silent,00001,1,1,4,2,2 4,2 3 4,1 5,True
+silent,00001,2,1,5,3,1 3 5,1 5,2 3 4,False
+silent,00001,2,2,1,3,1 2 5,1 5,2 3 4,False
+silent,00001,2,3,2,3,2 3 4,2 3 4,1 5,True
+silent,00001,3,1,3,2,2 3,2 3 4,1 5,True
+silent,00002,1,1,3,2,2 3,1 2 3,4 5,True
+silent,00002,2,1,4,3,1 4 5,4 5,1 2 3,False
+silent,00002,2,2,5,3,1 4 5,4 5,1 2 3,False
+silent,00002,2,3,1,3,1 2 3,1 2 3,4 5,True
+silent,00002,3,1,2,2,2 3,1 2 3,4 5,True
+silent,00003,1,1,3,2,1 3,1 3 4 5,2,True
+silent,00003,2,1,4,3,2 4 5,1 4 5,2 3,True
+silent,00003,3,1,5,2,1 5,1 5,2 3 4,False
+silent,00003,3,2,1,2,1 5,1 5,2 3 4,False
+silent,00003,3,3,2,2,2 3,2,1 3 4 5,False
+silent,00003,3,4,3,2,3 4,2 3 4,1 5,True
+silent,00003,4,1,4,3,3 4 5,1 4 5,2 3,True
+silent,00004,1,1,1,2,1 3,1 4,2 3 5,False
+silent,00004,1,2,2,2,2 5,2 4 5,1 3,True
+silent,00004,2,1,3,3,1 3 4,1 3 4,2 5,True
+silent,00004,3,1,4,2,1 4,1 3 4,2 5,True
+silent,00004,4,1,5,3,1 2 5,2 5,1 3 4,False
+silent,00004,4,2,1,3,1 3 4,1 3 4,2 5,True
+silent,00005,1,1,1,2,1 3,1 3 4,2 5,True
+silent,00005,2,1,2,3,2 4 5,2 5,1 3 4,False
+silent,00005,2,2,3,3,1 3 4,1 3 4,2 5,True
+silent,00005,3,1,4,2,1 4,1 3 4,2 5,True
+silent,00006,1,1,2,2,2 4,1 2,3 4 5,False
+silent,00006,1,2,3,2,1 3,1 3 5,2 4,True
+silent,00006,2,1,4,3,1 2 4,1 2 4,3 5,True
+silent,00006,3,1,5,2,3 5,3 5,1 2 4,False
+silent,00006,3,2,1,2,1 2,1 2,3 4 5,False
+silent,00006,3,3,2,2,2 4,1 2,3 4 5,False
+silent,00006,3,4,3,2,1 3,3 5,1 2 4,False
+silent,00006,3,5,4,2,2 4,1 2 4,3 5,True
+silent,00006,4,1,5,3,3 4 5,3 5,1 2 4,False
+silent,00006,4,2,1,3,1 2 4,1 2 4,3 5,True
+silent,00007,1,1,4,2,1 4,1 2 4,3 5,True
+silent,00007,2,1,5,3,2 3 5,2 3 5,1 4,True
+silent,00007,3,1,1,2,1 4,1 2 4,3 5,True
+silent,00007,4,1,2,3,1 2 4,2 4,1 3 5,False
+silent,00007,4,2,3,3,1 3 5,3 5,1 2 4,False
+silent,00007,4,3,4,3,1 2 4,1 2 4,3 5,True
+silent,00008,1,1,3,2,3 4,2 3 4 5,1,True
+silent,00008,2,1,4,3,3 4 5,2 3 4 5,1,True
+silent,00008,3,1,5,2,4 5,1 4 5,2 3,True
+silent,00009,1,1,4,2,3 4,1 3 4,2 5,True
+silent,00009,2,1,5,3,1 2 5,2 5,1 3 4,False
+silent,00009,2,2,1,3,1 3 4,1 3 4,2 5,True
+silent,00009,3,1,2,2,2 5,2 5,1 3 4,False
+silent,00009,3,2,3,2,1 3,1 3 4,2 5,True
+silent,00010,1,1,1,2,1 5,1 2 5,3 4,True
+silent,00010,2,1,2,3,2 3 4,2 3 4,1 5,True
+silent,00010,3,1,3,2,3 4,2 3 4,1 5,True
+silent,00010,4,1,4,3,2 3 4,2 3 4,1 5,True
+silent,00011,1,1,1,2,1 2,1 2 4,3 5,True
+silent,00011,2,1,2,3,1 2 4,2 4,1 3 5,False
+silent,00011,2,2,3,3,1 3 5,3 5,1 2 4,False
+silent,00011,2,3,4,3,1 2 4,1 2 4,3 5,True
+silent,00011,3,1,5,2,3 5,3 5,1 2 4,False
+silent,00011,3,2,1,2,1 2,1 2 4,3 5,True
+silent,00012,1,1,1,2,1 3,1 2 3 4,5,True
+silent,00012,2,1,2,3,2 3 4,2 3,1 4 5,False
+silent,00012,2,2,3,3,3 4 5,2 3 4 5,1,True
+silent,00012,3,1,4,2,2 4,2 3 4,1 5,True
+silent,00013,1,1,2,2,2 3,1 2 3 4,5,True
+silent,00013,2,1,3,3,1 2 3,1 2 3 4,5,True
+silent,00013,3,1,4,2,4 5,3 4 5,1 2,True
+silent,00013,4,1,5,3,3 4 5,3 4 5,1 2,True
+silent,00014,1,1,5,2,3 5,1 3 5,2 4,True
+silent,00014,2,1,1,3,1 2 4,1 2 4,3 5,True
+silent,00014,3,1,2,2,2 4,1 2 4,3 5,True
+silent,00014,4,1,3,3,1 3 5,3 5,1 2 4,False
+silent,00014,4,2,4,3,1 2 4,1 2 4,3 5,True
+silent,00015,1,1,1,2,1 3,1 3 4,2 5,True
+silent,00015,2,1,2,3,2 4 5,2 4 5,1 3,True
+silent,00015,3,1,3,2,1 3,1 3,2 4 5,False
+silent,00015,3,2,4,2,4 5,2 4 5,1 3,True
+silent,00015,4,1,5,3,2 4 5,2 4 5,1 3,True
+silent,00016,1,1,1,2,1 4,1 5,2 3 4,False
+silent,00016,1,2,2,2,2 3,2 3 5,1 4,True
+silent,00016,2,1,3,3,2 3 4,2 3,1 4 5,False
+silent,00016,2,2,4,3,1 4 5,1 4 5,2 3,True
+silent,00016,3,1,5,2,1 5,1 4 5,2 3,True
+silent,00016,4,1,1,3,1 4 5,1 4 5,2 3,True
+silent,00017,1,1,1,2,1 4,1 2 4 5,3,True
+silent,00017,2,1,2,3,1 2 4,1 2 4 5,3,True
+silent,00017,3,1,3,2,1 3,3,1 2 4 5,False
+silent,00017,3,2,4,2,2 4,2 4 5,1 3,True
+silent,00017,4,1,5,3,1 3 5,1 3 5,2 4,True
+silent,00017,5,1,1,3,1 3 5,1 3 5,2 4,True
+silent,00018,1,1,5,2,3 5,2 3 5,1 4,True
+silent,00018,2,1,1,3,1 2 4,1 2 4,3 5,True
+silent,00018,3,1,2,2,2 4,1 2 4,3 5,True
+silent,00018,4,1,3,3,1 3 5,3 5,1 2 4,False
+silent,00018,4,2,4,3,1 2 4,1 2 4,3 5,True
+silent,00019,1,1,3,2,2 3,2 3 4 5,1,True
+silent,00019,2,1,4,3,2 3 4,2 4 5,1 3,True
+silent,00019,3,1,5,2,2 5,2 4 5,1 3,True
+silent,00019,4,1,1,3,1 3 4,1 3 4,2 5,True
+silent,00020,1,1,5,2,2 5,2 4 5,1 3,True
+silent,00020,2,1,1,3,1 2 3,1 2 3,4 5,True
+silent,00020,3,1,2,2,2 5,2 5,1 3 4,False
+silent,00020,3,2,3,2,1 3,1 3,2 4 5,False
+silent,00020,3,3,4,2,4 5,2 4 5,1 3,True
+silent,00020,4,1,5,3,2 4 5,2 4 5,1 3,True
+silent,00021,1,1,2,2,2 3,1 2 3,4 5,True
+silent,00021,2,1,3,3,2 3 4,2 3,1 4 5,False
+silent,00021,2,2,4,3,1 4 5,1 4 5,2 3,True
+silent,00021,3,1,5,2,4 5,1 4 5,2 3,True
+silent,00021,4,1,1,3,1 4 5,1 4 5,2 3,True
+silent,00022,1,1,1,2,1 4,1 4 5,2 3,True
+silent,00022,2,1,2,3,2 3 5,2 3 5,1 4,True
+silent,00022,3,1,3,2,3 5,2 3 5,1 4,True
+silent,00022,4,1,4,3,1 4 5,1 4,2 3 5,False
+silent,00022,4,2,5,3,2 3 5,2 3 5,1 4,True
+silent,00023,1,1,3,2,3 4,1 2 3 4,5,True
+silent,00023,2,1,4,3,1 3 4,3 4,1 2 5,False
+silent,00023,2,2,5,3,1 2 5,1 2 5,3 4,True
+silent,00023,3,1,1,2,1 2,1 2 5,3 4,True
+silent,00023,4,1,2,3,1 2 5,1 2 5,3 4,True
+silent,00024,1,1,5,2,4 5,2 3 4 5,1,True
+silent,00024,2,1,1,3,1 2 3,1 2 3,4 5,True
+silent,00024,3,1,2,2,1 2,1 2 3,4 5,True
+silent,00024,4,1,3,3,1 2 3,1 2 3,4 5,True
+silent,00025,1,1,4,2,4 5,1 4 5,2 3,True
+silent,00025,2,1,5,3,1 4 5,1 4 5,2 3,True
+silent,00025,3,1,1,2,1 4,1 4 5,2 3,True
+silent,00026,1,1,5,2,1 5,1 4 5,2 3,True
+silent,00026,2,1,1,3,1 3 5,1 2 3 5,4,True
+silent,00026,3,1,2,2,2 3,2 3,1 4 5,False
+silent,00026,3,2,3,2,3 4,2 3,1 4 5,False
+silent,00026,3,3,4,2,4 5,1 4 5,2 3,True
+silent,00026,4,1,5,3,1 4 5,1 4 5,2 3,True
+silent,00027,1,1,3,2,1 3,1 3 4 5,2,True
+silent,00027,2,1,4,3,3 4 5,3 4,1 2 5,False
+silent,00027,2,2,5,3,2 4 5,1 3 4 5,2,True
+silent,00027,3,1,1,2,1 5,1 2,3 4 5,False
+silent,00027,3,2,2,2,1 2,1 2,3 4 5,False
+silent,00027,3,3,3,2,1 3,3 4,1 2 5,False
+silent,00027,3,4,4,2,2 4,3 4,1 2 5,False
+silent,00027,3,5,5,2,4 5,1 2 3 4 5,,True
+silent,00028,1,1,2,2,2 3,2 3 4,1 5,True
+silent,00028,2,1,3,3,2 3 4,2 3 4,1 5,True
+silent,00028,3,1,4,2,2 4,2 3 4,1 5,True
+silent,00029,1,1,2,2,2 3,1 2 3 5,4,True
+silent,00029,2,1,3,3,1 3 4,1 3 5,2 4,True
+silent,00029,3,1,4,2,2 4,4,1 2 3 5,False
+silent,00029,3,2,5,2,2 5,2 4 5,1 3,True
+silent,00029,4,1,1,3,1 2 3,1 3,2 4 5,False
+silent,00029,4,2,2,3,2 4 5,2 4,1 3 5,False
+silent,00029,4,3,3,3,1 3 5,1 3,2 4 5,False
+silent,00029,4,4,4,3,2 4 5,2 4 5,1 3,True
+silent,00030,1,1,3,2,1 3,1 2 3,4 5,True
+silent,00030,2,1,4,3,1 2 4,1 2 3,4 5,True
+silent,00030,3,1,5,2,4 5,5,1 2 3 4,False
+silent,00030,3,2,1,2,1 5,1 5,2 3 4,False
+silent,00030,3,3,2,2,1 2,2 3,1 4 5,False
+silent,00030,3,4,3,2,1 3,2 3,1 4 5,False
+silent,00030,3,5,4,2,1 5,1 4 5,2 3,True
+silent,00030,4,1,5,3,1 4 5,1 4 5,2 3,True
+silent,00030,5,1,1,3,1 4 5,1 4 5,2 3,True
+silent,00031,1,1,2,2,2 3,2 3,1 4 5,False
+silent,00031,1,2,3,2,1 3,1 3 5,2 4,True
+silent,00031,2,1,4,3,1 2 4,1 4 5,2 3,True
+silent,00031,3,1,5,2,1 5,1 5,2 3 4,False
+silent,00031,3,2,1,2,1 2,1 5,2 3 4,False
+silent,00031,3,3,2,2,2 4,2 3,1 4 5,False
+silent,00031,3,4,3,2,2 3,2 3 4,1 5,True
+silent,00031,4,1,4,3,2 3 4,2 4,1 3 5,False
+silent,00031,4,2,5,3,1 3 5,1 5,2 3 4,False
+silent,00031,4,3,1,3,1 2 4,1 5,2 3 4,False
+silent,00031,4,4,2,3,2 3 4,2 3 4,1 5,True
+silent,00031,5,1,3,3,2 3 4,2 3 4,1 5,True
+silent,00032,1,1,3,2,1 3,1 2 3,4 5,True
+silent,00032,2,1,4,3,2 4 5,2 4 5,1 3,True
+silent,00032,3,1,5,2,2 5,2 5,1 3 4,False
+silent,00032,3,2,1,2,1 3,1 3,2 4 5,False
+silent,00032,3,3,2,2,2 4,2 4 5,1 3,True
+silent,00032,4,1,3,3,1 3 4,1 3,2 4 5,False
+silent,00032,4,2,4,3,2 4 5,2 4 5,1 3,True
+silent,00033,1,1,1,2,1 3,1 5,2 3 4,False
+silent,00033,1,2,2,2,2 4,2 3 4 5,1,True
+silent,00033,2,1,3,3,1 3 5,1 3 5,2 4,True
+silent,00033,3,1,4,2,2 4,2 4,1 3 5,False
+silent,00033,3,2,5,2,1 5,1 3 5,2 4,True
+silent,00033,4,1,1,3,1 3 5,1 3 5,2 4,True
+silent,00034,1,1,1,2,1 2,1 3 4 5,2,True
+silent,00034,2,1,2,3,2 3 4,2,1 3 4 5,False
+silent,00034,2,2,3,3,3 4 5,1 3 5,2 4,True
+silent,00034,3,1,4,2,2 4,2 4,1 3 5,False
+silent,00034,3,2,5,2,1 5,1 4 5,2 3,True
+silent,00035,1,1,4,2,2 4,2 4 5,1 3,True
+silent,00035,2,1,5,3,1 3 5,1 3 5,2 4,True
+silent,00035,3,1,1,2,1 3,1 3 5,2 4,True
+silent,00035,4,1,2,3,2 3 4,2 4,1 3 5,False
+silent,00035,4,2,3,3,1 3 5,1 3 5,2 4,True
+silent,00036,1,1,1,2,1 2,1 2 5,3 4,True
+silent,00036,2,1,2,3,2 3 4,2 3,1 4 5,False
+silent,00036,2,2,3,3,2 3 4,2 3,1 4 5,False
+silent,00036,2,3,4,3,1 4 5,1 4 5,2 3,True
+silent,00036,3,1,5,2,1 5,1 5,2 3 4,False
+silent,00036,3,2,1,2,3 5,1 5,2 3 4,False
+silent,00036,3,3,2,2,2 3,2 3 4,1 5,True
+silent,00036,4,1,3,3,2 3 4,2 3 4,1 5,True
+silent,00036,5,1,4,3,2 3 4,2 3 4,1 5,True
+silent,00037,1,1,4,2,1 4,1 3 4,2 5,True
+silent,00037,2,1,5,3,2 3 5,1 2 3 5,4,True
+silent,00037,3,1,1,2,1 4,1 3 4,2 5,True
+silent,00037,4,1,2,3,2 3 5,2 5,1 3 4,False
+silent,00037,4,2,3,3,1 3 4,1 3 4,2 5,True
+silent,00038,1,1,1,2,1 2,1 2 3 5,4,True
+silent,00038,2,1,2,3,2 3 4,2 3 4,1 5,True
+silent,00038,3,1,3,2,3 4,2 3 4,1 5,True
+silent,00038,4,1,4,3,2 3 4,2 3 4,1 5,True
+silent,00039,1,1,5,2,3 5,1 3 5,2 4,True
+silent,00039,2,1,1,3,1 3 5,1 3 5,2 4,True
+silent,00039,3,1,2,2,2 4,2 4,1 3 5,False
+silent,00039,3,2,3,2,3 5,1 3 5,2 4,True
+silent,00040,1,1,5,2,4 5,2 4 5,1 3,True
+silent,00040,2,1,1,3,1 2 3,1 2 3,4 5,True
+silent,00040,3,1,2,2,1 2,1 2 3,4 5,True
+silent,00040,4,1,3,3,1 2 3,1 2 3,4 5,True

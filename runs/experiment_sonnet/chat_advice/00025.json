@@ -1,0 +1,261 @@
+{
+ "schema_version": 2,
+ "run_id": "experiment_sonnet",
+ "condition": "chat_advice",
+ "game_id": "00025",
+ "deal_seed": 2026,
+ "setup": {
+  "deal_id": 25,
+  "n": 5,
+  "first_leader": 4,
+  "seats": [
+   {
+    "seat": 1,
+    "role": "Merlin",
+    "side": "good",
+    "player": "claude-sonnet-5-5"
+   },
+   {
+    "seat": 2,
+    "role": "Morgana",
+    "side": "evil",
+    "player": "claude-sonnet-5-5"
+   },
+   {
+    "seat": 3,
+    "role": "Assassin",
+    "side": "evil",
+    "player": "claude-sonnet-5-5"
+   },
+   {
+    "seat": 4,
+    "role": "Percival",
+    "side": "good",
+    "player": "claude-sonnet-5-5"
+   },
+   {
+    "seat": 5,
+    "role": "Loyal",
+    "side": "good",
+    "player": "claude-sonnet-5-5"
+   }
+  ]
+ },
+ "result": {
+  "winner": "good",
+  "how": "assassin_miss",
+  "missions": "SSS",
+  "assassination": {
+   "assassin": 3,
+   "target": 5,
+   "hit": false
+  }
+ },
+ "missions": [
+  {
+   "mission": 1,
+   "proposals": [
+    {
+     "proposal": 1,
+     "leader": 4,
+     "team_size": 2,
+     "chat": [
+      {
+       "seat": 5,
+       "type": "pass",
+       "text": ""
+      },
+      {
+       "seat": 1,
+       "type": "pass",
+       "text": ""
+      },
+      {
+       "seat": 2,
+       "type": "speak",
+       "text": "No info yet, so I'm fine with any reasonable team. I'd like to see 4 include themselves and pick one other. Seat 4, who do you trust?"
+      },
+      {
+       "seat": 3,
+       "type": "speak",
+       "text": "No info yet. Seat 4, I'd agree with including yourself since you know you're good or not. Pick anyone as partner, I'm fine with it. Let's keep it simple and judge by mission result."
+      },
+      {
+       "seat": 4,
+       "type": "speak",
+       "text": "I'll include myself and one partner. Seats 1 and 2 both seem reasonable so far; I'll pick based on this round. Judging by results and votes."
+      }
+     ],
+     "team": [
+      1,
+      4
+     ],
+     "approve": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "reject": [],
+     "approved": true
+    }
+   ],
+   "result": {
+    "team": [
+     1,
+     4
+    ],
+    "fails": 0,
+    "success": true,
+    "fail_cards_by": []
+   }
+  },
+  {
+   "mission": 2,
+   "proposals": [
+    {
+     "proposal": 1,
+     "leader": 5,
+     "team_size": 3,
+     "chat": [
+      {
+       "seat": 1,
+       "type": "speak",
+       "text": "Mission 1 passed with me and 4, so I'd trust 4 and myself. I'd like a team of 1, 4 and 5 — Seat 5, include yourself. That keeps us with known-clean members plus the leader."
+      },
+      {
+       "seat": 2,
+       "type": "speak",
+       "text": "Seat 1 pushing a team that is mostly their own clean pair is a bit pushy. Mission 1 passing doesn't prove both were good, since evil may pass early. I'd like a fresh member on the team. Seat 5, maybe 5, 4 and me or 3?"
+      },
+      {
+       "seat": 3,
+       "type": "speak",
+       "text": "I'm happy to go on a team. Seat 5, I'd take 5, 3 and one of 1 or 4. Fresh eyes help, and I know I'm clean. Whatever you pick, I'll likely approve."
+      },
+      {
+       "seat": 4,
+       "type": "pass",
+       "text": ""
+      },
+      {
+       "seat": 5,
+       "type": "speak",
+       "text": "I'll include myself since I know I'm good. I'm thinking 5, 1 and 4 is safest since M1 passed, but a fresh look has value too. Leaning 5, 4 and 3 or 1. Will decide now."
+      }
+     ],
+     "team": [
+      1,
+      4,
+      5
+     ],
+     "approve": [
+      1,
+      4,
+      5
+     ],
+     "reject": [
+      2,
+      3
+     ],
+     "approved": true
+    }
+   ],
+   "result": {
+    "team": [
+     1,
+     4,
+     5
+    ],
+    "fails": 0,
+    "success": true,
+    "fail_cards_by": []
+   }
+  },
+  {
+   "mission": 3,
+   "proposals": [
+    {
+     "proposal": 1,
+     "leader": 1,
+     "team_size": 2,
+     "chat": [
+      {
+       "seat": 2,
+       "type": "speak",
+       "text": "Seats 3 and I rejected last time, and we haven't been on a team yet. That's the unknown pair, so a fair test is to put one of us on. I'd suggest 2 and 4 or 2 and 1. Seat 1, I'll go with you."
+      },
+      {
+       "seat": 3,
+       "type": "speak",
+       "text": "Seat 2 and I rejected because that team was all the same trio again. I'd like to see a mixed team now. Seat 1, maybe 1 and 3, or 1 and 2. Either way we get fresh info."
+      },
+      {
+       "seat": 4,
+       "type": "speak",
+       "text": "Two clean successes. I'm good, so I'd like Seat 1 and me again, or 4 and 5. No need to risk unknowns when we need one more success. I'll approve that."
+      },
+      {
+       "seat": 5,
+       "type": "speak",
+       "text": "Two clean missions with 1, 4 and me. Seats 2 and 3 are likely the evil pair. Seat 1, I'd take 1 and 4 or 1 and me. Keep 2 and 3 off."
+      },
+      {
+       "seat": 1,
+       "type": "speak",
+       "text": "We need one more success, so I'll go with 1 and 4, who've been clean. Seats 2 and 3, no offense, there's no need to gamble on unknowns now."
+      }
+     ],
+     "team": [
+      1,
+      4
+     ],
+     "approve": [
+      1,
+      4,
+      5
+     ],
+     "reject": [
+      2,
+      3
+     ],
+     "approved": true
+    }
+   ],
+   "result": {
+    "team": [
+     1,
+     4
+    ],
+    "fails": 0,
+    "success": true,
+    "fail_cards_by": []
+   }
+  }
+ ],
+ "evil_talk": [
+  {
+   "seat": 2,
+   "type": "speak",
+   "text": "I think Seat 5 is Merlin. They said outright that 2 and 3 were the evil pair, which is exactly right, and they steered teams to avoid us. Seat 1 pushed hard too, but that looked like Percival or a servant. Seat 4 stayed quiet. I vote 5."
+  },
+  {
+   "seat": 3,
+   "type": "speak",
+   "text": "Agreed. Seat 5 named us exactly and steered teams, so Seat 5 is the likely Merlin. I'll shoot 5."
+  }
+ ],
+ "usage": {
+  "calls": 36,
+  "retries": 0,
+  "fallbacks": 0,
+  "refusals": 0,
+  "input_tokens": 156571,
+  "output_tokens": 4490,
+  "list_usd": 0.13906519999999997,
+  "minutes": 1.95,
+  "llm_seconds": 182.60000000000002,
+  "cache_read_tokens": 136372
+ }
+}

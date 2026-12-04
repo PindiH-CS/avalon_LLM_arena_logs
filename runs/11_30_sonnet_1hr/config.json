@@ -4,7 +4,7 @@
  "status": "test",
  "notes": "Nightly mix, stateless memory; stopped by hand after 5 games.",
  "created": "2026-11-30 10:56:39",
- "source_commit_at_export": "b2ed155",
+ "source_commit_at_export": "9b8b2ad",
  "conditions": {
   "bot_chat": {
    "settings": {

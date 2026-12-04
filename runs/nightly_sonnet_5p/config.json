@@ -4,7 +4,7 @@
  "status": "archived",
  "notes": "First nightly mix, stateless memory; stopped by a usage-limit bug. Superseded by session memory.",
  "created": "2026-11-30 01:56:17",
- "source_commit_at_export": "b2ed155",
+ "source_commit_at_export": "9b8b2ad",
  "conditions": {
   "bot_chat": {
    "settings": {

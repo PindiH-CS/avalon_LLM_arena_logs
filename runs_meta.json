@@ -5,5 +5,7 @@
  "nightly_sonnet_5p": {"status": "archived", "notes": "First nightly mix, stateless memory; stopped by a usage-limit bug. Superseded by session memory."},
  "11_30_sonnet_1hr": {"status": "test", "notes": "Nightly mix, stateless memory; stopped by hand after 5 games."},
  "11_30_usage_test_sonnet": {"status": "measurement", "notes": "Nightly mix, session memory; 10 games used to calibrate usage (about 8% of a 5-hour limit per list-price dollar)."},
- "11_30_test_run": {"status": "experiment", "notes": "Nightly mix (chat, chat + estimate, silent, bot + chat, bot silent), Sonnet, 5 players, session memory."}
+ "experiment_sonnet": {"status": "experiment", "notes": "Nightly mix (chat, chat + estimate, silent, bot + chat, bot silent), 5 players, session memory, deal_seed 2026; all seats Sonnet."},
+ "experiment_haiku": {"status": "experiment", "notes": "Nightly mix (chat, chat + estimate, silent, bot + chat, bot silent), 5 players, session memory, deal_seed 2026; all seats Haiku."},
+ "experiment_mixed": {"status": "experiment", "notes": "Nightly mix (chat, chat + estimate, silent, bot + chat, bot silent), 5 players, session memory, deal_seed 2026; 3 Sonnet and 2 Haiku seats per table."}
 }

@@ -4,7 +4,7 @@
  "status": "test",
  "notes": "First full game: Haiku, 5 players, stateless memory.",
  "created": "2026-11-30 01:18:00",
- "source_commit_at_export": "b2ed155",
+ "source_commit_at_export": "9b8b2ad",
  "conditions": {
   "main": {
    "settings": {

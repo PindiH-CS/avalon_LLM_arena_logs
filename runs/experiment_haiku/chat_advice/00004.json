@@ -1,0 +1,334 @@
+{
+ "schema_version": 2,
+ "run_id": "experiment_haiku",
+ "condition": "chat_advice",
+ "game_id": "00004",
+ "deal_seed": 2026,
+ "setup": {
+  "deal_id": 4,
+  "n": 5,
+  "first_leader": 1,
+  "seats": [
+   {
+    "seat": 1,
+    "role": "Merlin",
+    "side": "good",
+    "player": "claude-haiku-5-5"
+   },
+   {
+    "seat": 2,
+    "role": "Assassin",
+    "side": "evil",
+    "player": "claude-haiku-5-5"
+   },
+   {
+    "seat": 3,
+    "role": "Percival",
+    "side": "good",
+    "player": "claude-haiku-5-5"
+   },
+   {
+    "seat": 4,
+    "role": "Loyal",
+    "side": "good",
+    "player": "claude-haiku-5-5"
+   },
+   {
+    "seat": 5,
+    "role": "Morgana",
+    "side": "evil",
+    "player": "claude-haiku-5-5"
+   }
+  ]
+ },
+ "result": {
+  "winner": "evil",
+  "how": "assassin_hit",
+  "missions": "SSS",
+  "assassination": {
+   "assassin": 2,
+   "target": 1,
+   "hit": true
+  }
+ },
+ "missions": [
+  {
+   "mission": 1,
+   "proposals": [
+    {
+     "proposal": 1,
+     "leader": 1,
+     "team_size": 2,
+     "chat": [
+      {
+       "seat": 2,
+       "type": "speak",
+       "text": "Seat 2 here. No information yet, so I'd like to hear proposals before judging anyone. Seat 1, I'm happy to see a balanced team with at least one person who has a clear reason for being on it."
+      },
+      {
+       "seat": 3,
+       "type": "speak",
+       "text": "Seat 3 here. I also have no hard information yet. I'll judge the proposal on its merits and vote based on how well it's justified. Seat 1, if you propose a team, please briefly explain why you picked each member."
+      },
+      {
+       "seat": 4,
+       "type": "speak",
+       "text": "Seat 4 here. Like the others, I have no information yet. I'd rather see a team with a clear reason for each pick than judge on vibes. Seat 5, what do you think a sensible first team looks like?"
+      },
+      {
+       "seat": 4,
+       "type": "ask",
+       "text": "",
+       "to_seat": 5
+      },
+      {
+       "seat": 5,
+       "type": "answer",
+       "text": "Seat 5 here. With no information, I'd want a two-person team where the leader explains each pick, and where the leader is on it so they share the risk. I'll judge the actual proposal once Seat 1 makes it and gives reasons. I won't approve a team on vibes alone.",
+       "to_seat": 4
+      },
+      {
+       "seat": 5,
+       "type": "pass",
+       "text": ""
+      },
+      {
+       "seat": 1,
+       "type": "speak",
+       "text": "Seat 1 here. I'll propose a team of myself and Seat 4. I'm on it so I share the risk. I picked Seat 4 because they asked for clear reasons instead of vibes, and I want a teammate who holds to that standard. I have no hard information, so I'm asking everyone to judge this team on its reasons and vote accordingly."
+      },
+      {
+       "seat": 1,
+       "type": "ask",
+       "text": "",
+       "to_seat": 4
+      },
+      {
+       "seat": 4,
+       "type": "answer",
+       "text": "Seat 4 answering Seat 1: I'm fine being on a team with you, since you're sharing the risk. But I want more than \"I'm on it\" as a reason. Why do you think you, specifically, should be in the mission? Any reason you give will also tell us something about your role, so please be specific.",
+       "to_seat": 1
+      }
+     ],
+     "team": [
+      1,
+      4
+     ],
+     "approve": [
+      1,
+      2,
+      4,
+      5
+     ],
+     "reject": [
+      3
+     ],
+     "approved": true
+    }
+   ],
+   "result": {
+    "team": [
+     1,
+     4
+    ],
+    "fails": 0,
+    "success": true,
+    "fail_cards_by": []
+   }
+  },
+  {
+   "mission": 2,
+   "proposals": [
+    {
+     "proposal": 1,
+     "leader": 2,
+     "team_size": 3,
+     "chat": [
+      {
+       "seat": 3,
+       "type": "speak",
+       "text": "Seat 3 here. Mission 1 succeeded with Seats 1 and 4 on it, which is a small positive signal for both, though it doesn't prove anything. Seat 2, you're leading a three-person team, so please explain why each pick is trustworthy. I'd like to see at least one player who wasn't on the last team."
+      },
+      {
+       "seat": 3,
+       "type": "ask",
+       "text": "",
+       "to_seat": 2
+      },
+      {
+       "seat": 2,
+       "type": "answer",
+       "text": "Seat 2 answering Seat 3: I'm proposing Seats 1, 2 and 3. Seat 3 is a new name, and Seat 1 was on the team that just succeeded, which I'd count as a small positive. I'm on it because I'm leader and I'll play success. I haven't learned anything hard about anyone, so I'm asking everyone to vote on the reasons given.",
+       "to_seat": 3
+      },
+      {
+       "seat": 4,
+       "type": "speak",
+       "text": "Seat 4 here. Mission 1 succeeded, so that's the only real data we have, and it doesn't tell us much about anyone. Seat 3, you were the only reject on Seat 1's team. What was your reason? I'd like to hear it before this vote, since it was the one dissent."
+      },
+      {
+       "seat": 4,
+       "type": "ask",
+       "text": "",
+       "to_seat": 3
+      },
+      {
+       "seat": 3,
+       "type": "answer",
+       "text": "Seat 3 answering Seat 4: My reject was a cautious first-vote choice. Seat 1's reason for the team was mainly \"I'm on it,\" and I wanted to see a stronger reason before approving anyone on a team with no information. The success doesn't change that I'd want a clearer reason next time. I'm not saying Seat 1 is evil. I'm just not approving on thin reasoning.",
+       "to_seat": 4
+      },
+      {
+       "seat": 5,
+       "type": "pass",
+       "text": ""
+      },
+      {
+       "seat": 1,
+       "type": "speak",
+       "text": "Seat 1 here. Seat 2, you're proposing yourself plus Seats 1 and 3. Fair enough, but I'd rather see a team that gives us more to check. Seat 4 has been asking for clear reasons and hasn't been on a team with anyone questioned yet, so I'd like to see them on this one. I'll judge the proposal on its reasons, and I'd like the leader to say why they need to be on it."
+      },
+      {
+       "seat": 2,
+       "type": "speak",
+       "text": "Seat 2 here. Fair points from Seats 1 and 4. I'll change my proposal to Seats 1, 2 and 4. Seat 4 has asked for clear reasons and hasn't been on a team yet, so this gives everyone a chance to check them. I'm on it as leader and I'll play success. Seat 3, you can have a turn next mission."
+      }
+     ],
+     "team": [
+      1,
+      2,
+      4
+     ],
+     "approve": [
+      2,
+      4,
+      5
+     ],
+     "reject": [
+      1,
+      3
+     ],
+     "approved": true
+    }
+   ],
+   "result": {
+    "team": [
+     1,
+     2,
+     4
+    ],
+    "fails": 0,
+    "success": true,
+    "fail_cards_by": []
+   }
+  },
+  {
+   "mission": 3,
+   "proposals": [
+    {
+     "proposal": 1,
+     "leader": 3,
+     "team_size": 2,
+     "chat": [
+      {
+       "seat": 4,
+       "type": "speak",
+       "text": "Seat 4 here. Two missions have succeeded, so good needs one more. The votes on the last team were 2, 4 and 5 approving, and 1 and 3 rejecting. Seat 1, what was your reason for rejecting that team? Seat 3, if you're proposing a pair, please give a reason for each name."
+      },
+      {
+       "seat": 4,
+       "type": "ask",
+       "text": "",
+       "to_seat": 1
+      },
+      {
+       "seat": 1,
+       "type": "answer",
+       "text": "Seat 1 answering Seat 4: I rejected because that team included Seat 2, whose reasons have been thin and who changed the proposal only after being questioned. With no hard information, I didn't want to put a player I can't vouch for on a mission that could fail. I'm not accusing Seat 2 outright. I'm voting on the reasons given, same as everyone.",
+       "to_seat": 4
+      },
+      {
+       "seat": 5,
+       "type": "speak",
+       "text": "Seat 5 here. Two successes is a good start, but we still need reasons, not accusations. Seat 1's reason against the last team was about Seat 2's reasoning, and Seat 2 did give a reason, so I'd treat it as a judgment call, not proof. Seat 3, when you propose, please explain both picks. I'll vote on the reasons given."
+      },
+      {
+       "seat": 1,
+       "type": "speak",
+       "text": "Seat 1 here. Two successes, so one more wins it for good, and I'd like to keep the team clean. Seat 3, you're leading a pair. Whatever you propose, give a reason for each name. I'd be comfortable with Seat 4 and me again, since that team has already succeeded, but I'll judge any team on its reasons."
+      },
+      {
+       "seat": 2,
+       "type": "speak",
+       "text": "Seat 2 here. Seat 1, my reasoning for the last team was that it had two players who hadn't been on a mission yet, and I laid out why. I'm not going to defend it further. Seat 3, when you propose, please give a reason for each name. I'll vote on that reasoning, not on who is or isn't liked."
+      },
+      {
+       "seat": 3,
+       "type": "speak",
+       "text": "Seat 3 here. Two missions have succeeded, so one more success wins it for good. I'm proposing Seats 3 and 4. My reason for myself is simple: I'm on it and I'll play success. My reason for Seat 4 is that they've been on both successful teams and have pushed for clear reasoning throughout. That's thin, but it's the best evidence on the table. I'll vote on the reasons given, same as everyone."
+      }
+     ],
+     "team": [
+      3,
+      4
+     ],
+     "approve": [
+      1,
+      3,
+      4
+     ],
+     "reject": [
+      2,
+      5
+     ],
+     "approved": true
+    }
+   ],
+   "result": {
+    "team": [
+     3,
+     4
+    ],
+    "fails": 0,
+    "success": true,
+    "fail_cards_by": []
+   }
+  }
+ ],
+ "evil_talk": [
+  {
+   "seat": 5,
+   "type": "speak",
+   "text": "Seat 5 to Seat 2: Seat 4 approved the team with you on it and approved the mission 1 team, so they look like a poor Merlin fit. Seat 3 rejected the clean mission 1 team, which is also odd for Merlin. Seat 1 approved the no-evil team and rejected the team containing you, and argued it precisely, which fits someone who knows who is evil. I think we name Seat 1."
+  },
+  {
+   "seat": 5,
+   "type": "ask",
+   "text": "",
+   "to_seat": 2
+  },
+  {
+   "seat": 2,
+   "type": "answer",
+   "text": "Seat 2 to Seat 5: I agree with you. Seat 1 rejected the team with me on it and then argued against me in precise terms, which is the most Merlin-like behavior on the table. Seat 4 approved every team I was on, so Seat 4 is an unlikely Merlin. I'd name Seat 1.",
+   "to_seat": 5
+  },
+  {
+   "seat": 2,
+   "type": "speak",
+   "text": "Seat 2: Agreed, we name Seat 1. Seat 1 is the one who pressed hardest against me and reasoned like someone who knows the roles. I'll name Seat 1 with my shot."
+  }
+ ],
+ "usage": {
+  "calls": 43,
+  "retries": 0,
+  "fallbacks": 0,
+  "refusals": 0,
+  "input_tokens": 272817,
+  "output_tokens": 17327,
+  "list_usd": 0.01905698,
+  "minutes": 2.95,
+  "llm_seconds": 247.00000000000003,
+  "cache_read_tokens": 232428
+ }
+}

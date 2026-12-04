@@ -4,7 +4,7 @@
  "status": "measurement",
  "notes": "Nightly mix, session memory; 10 games used to calibrate usage (about 8% of a 5-hour limit per list-price dollar).",
  "created": "2026-11-30 11:36:31",
- "source_commit_at_export": "b2ed155",
+ "source_commit_at_export": "9b8b2ad",
  "conditions": {
   "bot_chat": {
    "settings": {

@@ -1,0 +1,348 @@
+{
+ "schema_version": 2,
+ "run_id": "experiment_mixed",
+ "condition": "chat_advice",
+ "game_id": "00018",
+ "deal_seed": 2026,
+ "setup": {
+  "deal_id": 18,
+  "n": 5,
+  "first_leader": 5,
+  "seats": [
+   {
+    "seat": 1,
+    "role": "Merlin",
+    "side": "good",
+    "player": "claude-haiku-5-5"
+   },
+   {
+    "seat": 2,
+    "role": "Loyal",
+    "side": "good",
+    "player": "claude-sonnet-5-5"
+   },
+   {
+    "seat": 3,
+    "role": "Assassin",
+    "side": "evil",
+    "player": "claude-sonnet-5-5"
+   },
+   {
+    "seat": 4,
+    "role": "Percival",
+    "side": "good",
+    "player": "claude-haiku-5-5"
+   },
+   {
+    "seat": 5,
+    "role": "Morgana",
+    "side": "evil",
+    "player": "claude-sonnet-5-5"
+   }
+  ]
+ },
+ "result": {
+  "winner": "evil",
+  "how": "missions",
+  "missions": "FFF",
+  "assassination": null
+ },
+ "missions": [
+  {
+   "mission": 1,
+   "proposals": [
+    {
+     "proposal": 1,
+     "leader": 5,
+     "team_size": 2,
+     "chat": [
+      {
+       "seat": 1,
+       "type": "speak",
+       "text": "Seat 1 here. No information yet, so I'd rather not guess. I'm happy to go on a mission-1 team and would like to see the leader stay open to different pairs. Seat 2, what's your read so far?"
+      },
+      {
+       "seat": 1,
+       "type": "ask",
+       "text": "",
+       "to_seat": 2
+      },
+      {
+       "seat": 2,
+       "type": "answer",
+       "text": "No info yet either, Seat 1. I'm a plain loyal servant with nothing to share. Seat 5, I'm fine with any reasonable pair; including yourself is fine by me. Let's just see how mission 1 goes and read the votes.",
+       "to_seat": 1
+      },
+      {
+       "seat": 2,
+       "type": "pass",
+       "text": ""
+      },
+      {
+       "seat": 3,
+       "type": "pass",
+       "text": ""
+      },
+      {
+       "seat": 4,
+       "type": "speak",
+       "text": "Seat 4 here. No info yet, so I'm not going to push a name. For mission 1 I'd like a pair we can all sanity-check after the result. Seat 5, if you put yourself on the team, tell us who you're pairing with and why. I'll vote on the team itself, not on who proposes it."
+      },
+      {
+       "seat": 5,
+       "type": "speak",
+       "text": "Seat 5 here. No info, so I'll keep it simple: I'll take myself and Seat 1 for mission 1. Seat 1 volunteered and spoke openly. We can judge by the result and votes."
+      }
+     ],
+     "team": [
+      1,
+      5
+     ],
+     "approve": [
+      2,
+      3,
+      5
+     ],
+     "reject": [
+      1,
+      4
+     ],
+     "approved": true
+    }
+   ],
+   "result": {
+    "team": [
+     1,
+     5
+    ],
+    "fails": 1,
+    "success": false,
+    "fail_cards_by": [
+     5
+    ]
+   }
+  },
+  {
+   "mission": 2,
+   "proposals": [
+    {
+     "proposal": 1,
+     "leader": 1,
+     "team_size": 3,
+     "chat": [
+      {
+       "seat": 2,
+       "type": "speak",
+       "text": "Mission 1 had Seats 1 and 5, and one failed, so at least one of them is evil. I know I'm clean. Seat 1, I'd like you to include me and then split the risk: one of 3 or 4, and not both 1 and 5 together. What's your plan?"
+      },
+      {
+       "seat": 2,
+       "type": "ask",
+       "text": "",
+       "to_seat": 1
+      },
+      {
+       "seat": 1,
+       "type": "answer",
+       "text": "Seat 1: Fair question, Seat 2. I'll propose Seats 1, 2 and 4 for mission 2. I'm not putting 5 on a team again after that fail, and 3 hasn't shown anything to earn a spot. Seat 4, if you think someone else should be swapped in, say so now.",
+       "to_seat": 2
+      },
+      {
+       "seat": 3,
+       "type": "speak",
+       "text": "Seat 3: I'm clean and happy to be tested. Seat 1 rejected the first team and 5 is suspicious, so 1 is likely fine. 1, 2, 4 is reasonable, but if it succeeds we learn little. I'd be fine either way."
+      },
+      {
+       "seat": 4,
+       "type": "speak",
+       "text": "Seat 4: I'm clean too. Mission 1 failed with 1 and 5 together, so one of them is evil. I'd rather not see 1 and 5 on a team together again. Seat 1, I'm fine with 1, 2, 4 if you want it, but I'd prefer 2, 3, 4 so the 1/5 question stays open. I'll vote on the team as proposed."
+      },
+      {
+       "seat": 5,
+       "type": "speak",
+       "text": "Seat 5: I played success only if I'm clean, and I am clean, so Seat 1 is the one I'd watch. I'd rather not have 1 leading a team with themselves on it. Seat 1, why include yourself on a team after a fail you were part of? 2, 3, 4 is the cleanest test, so I'd back that."
+      },
+      {
+       "seat": 1,
+       "type": "speak",
+       "text": "Seat 1: I'm putting myself on the team because I know I'm clean, and I can't be the one who leaves a team without a good member. I'm proposing 1, 2, 4. Seat 5, the 1-and-5 fail was on a team you were on, so please don't turn this into an argument about me. Seat 3 and 5 both want 2, 3, 4, and I'm not doing that."
+      },
+      {
+       "seat": 1,
+       "type": "ask",
+       "text": "",
+       "to_seat": 4
+      },
+      {
+       "seat": 4,
+       "type": "answer",
+       "text": "Seat 4: Seat 1, fair enough, you can propose 1, 2, 4. I'm clean and I'll play success. I'm not going to argue the team with you. My vote depends on the team, not on who's leading it. Seat 1, you rejected the 1-and-5 team on your own turn, so tell us what you were thinking then.",
+       "to_seat": 1
+      }
+     ],
+     "team": [
+      1,
+      2,
+      4
+     ],
+     "approve": [
+      1,
+      2
+     ],
+     "reject": [
+      3,
+      4,
+      5
+     ],
+     "approved": false
+    },
+    {
+     "proposal": 2,
+     "leader": 2,
+     "team_size": 3,
+     "chat": [
+      {
+       "seat": 3,
+       "type": "speak",
+       "text": "Seat 3: I'd suggest 2, 3, 4 — it splits 1 and 5 apart, and I'm happy to be tested. Seat 2, you're leading, so you can pick that."
+      },
+      {
+       "seat": 4,
+       "type": "speak",
+       "text": "Seat 4: Seat 2, I'd back 2, 3, 4 as you lead. It keeps 1 and 5 off the team, and 1 is the seat that just pushed a team with itself on it after a fail. I'll approve 2, 3, 4 and I'll play success."
+      },
+      {
+       "seat": 5,
+       "type": "speak",
+       "text": "Seat 5: I agree with 2, 3, 4. It keeps 1 and 5 apart and gives a clean read. Seat 2, please go with it."
+      },
+      {
+       "seat": 1,
+       "type": "speak",
+       "text": "Seat 1: Seat 2, I'll reject 2, 3, 4. Seats 3 and 5 are both pushing it hard, and that's a bad sign for a mission. I still think 1, 2, 4 is the cleanest team, and I'd like to keep it. If you want someone else, tell us who, but I won't approve a team that includes both 3 and 5's preferred pairing."
+      },
+      {
+       "seat": 2,
+       "type": "speak",
+       "text": "I'll go with 2, 3, 4. It keeps 1 and 5 apart, and three of you asked for it. If it fails, one of 3 or 4 is evil, and that tells us a lot. Please approve so we don't burn proposals."
+      }
+     ],
+     "team": [
+      2,
+      3,
+      4
+     ],
+     "approve": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "reject": [
+      1
+     ],
+     "approved": true
+    }
+   ],
+   "result": {
+    "team": [
+     2,
+     3,
+     4
+    ],
+    "fails": 1,
+    "success": false,
+    "fail_cards_by": [
+     3
+    ]
+   }
+  },
+  {
+   "mission": 3,
+   "proposals": [
+    {
+     "proposal": 1,
+     "leader": 3,
+     "team_size": 2,
+     "chat": [
+      {
+       "seat": 4,
+       "type": "speak",
+       "text": "Seat 4: Two fails now, so one more fail and evil wins. We have to get three clean missions from here. Mission 2 failed with 2, 3, 4, so one of 2 or 3 is evil. Seat 1 has pushed 1, 2, 4 and rejected a team that split 1 and 5. I'd like a team that leaves 1 off. Seat 3, I'd suggest 4 and 5 for this mission. I'll approve a team that leaves 1 off and includes [cut]"
+      },
+      {
+       "seat": 5,
+       "type": "speak",
+       "text": "Seat 5: One more fail ends it, so I'll be plain. Seat 4's 4 and 5 is fine with me; I'm clean and will play success. Seat 3, I'd keep 1 off since 1 keeps pushing the same team. Pick 4 and 5 or 3 and 4."
+      },
+      {
+       "seat": 1,
+       "type": "speak",
+       "text": "Seat 1: Two fails, so this mission matters. Seat 3, you're leading, and you were on the mission that failed, so I'd like a team without you. I'd back 1 and 4, or 1 and 2. Seat 4, you've been consistent and clean-sounding; if you're happy, let's make it 1 and 4. I'll reject any team with 3 or 5 on it."
+      },
+      {
+       "seat": 1,
+       "type": "ask",
+       "text": "",
+       "to_seat": 4
+      },
+      {
+       "seat": 4,
+       "type": "answer",
+       "text": "Seat 4: No, Seat 1. I won't put a team with you on it. Mission 1 failed with you and 5 together, and you then pushed 1, 2, 4 and rejected the split pair. I'm not taking a risk on 1 with two fails already. I'd rather go with 4 and 5, or 3 and 4 if Seat 3 wants it. I'll reject any team with 1 on it.",
+       "to_seat": 1
+      },
+      {
+       "seat": 2,
+       "type": "speak",
+       "text": "Logic: one evil is in {1,5}, one in {3,4}. Seats 4 and 5 keep pushing the pair 4 and 5, and that pair could be both evil. That's too risky when one fail ends the game. I'm good, so I should be on the team. Seat 3, take me with you (2 and 3), or 1 and 2. Please keep 4 and 5 off."
+      },
+      {
+       "seat": 3,
+       "type": "speak",
+       "text": "Seat 3: I'll go with 4 and 5. Seat 4 suggested it, 5 agreed, and it keeps 1 off. I'll be on the other side and will approve."
+      }
+     ],
+     "team": [
+      4,
+      5
+     ],
+     "approve": [
+      3,
+      4,
+      5
+     ],
+     "reject": [
+      1,
+      2
+     ],
+     "approved": true
+    }
+   ],
+   "result": {
+    "team": [
+     4,
+     5
+    ],
+    "fails": 1,
+    "success": false,
+    "fail_cards_by": [
+     5
+    ]
+   }
+  }
+ ],
+ "evil_talk": [],
+ "usage": {
+  "calls": 51,
+  "retries": 0,
+  "fallbacks": 0,
+  "refusals": 0,
+  "input_tokens": 325555,
+  "output_tokens": 14548,
+  "list_usd": 0.15976921000000002,
+  "minutes": 3.15,
+  "llm_seconds": 274.5999999999999,
+  "cache_read_tokens": 282976
+ }
+}
